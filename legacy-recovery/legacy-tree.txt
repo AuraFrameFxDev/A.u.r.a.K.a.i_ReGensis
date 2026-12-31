@@ -1,0 +1,3068 @@
+.github/
+  workflows/
+    build-check.yml  [2603 bytes]
+    ci.yml  [2373 bytes]
+    Genesis Protocol.yml  [1946 bytes]
+    main.yml  [649 bytes]
+    pr-checks.yml  [4733 bytes]
+    secmon.yml  [1500 bytes]
+  .gitlab-ci.yml  [3629 bytes]
+  dependabot.yml  [4053 bytes]
+.jules/
+  bolt.md  [6576 bytes]
+.vscode/
+  settings.json  [187 bytes]
+agents/
+  chaos/
+    src/
+      main/
+        kotlin/
+          dev/
+            aurakai/
+              auraframefx/
+                agents/
+                  chaos/
+                    ChaosCatalystFormatter.kt  [2621 bytes]
+                    ChaosCatalystScreen.kt  [5322 bytes]
+                    ChaosCatalystViewModel.kt  [3764 bytes]
+    build.gradle.kts  [599 bytes]
+  coordination/
+    AgentRegistry.kt  [4164 bytes]
+  growthmetrics/
+    identity/
+      src/
+        main/
+          java/
+            dev/
+              aurakai/
+                auraframefx/
+                  agents/
+                    growthmetrics/
+                      identity/
+                        di/
+                          IdentityModule.kt  [1393 bytes]
+                          Qualifiers.kt  [190 bytes]
+                        model/
+                          Identity.kt  [729 bytes]
+                        repository/
+                          IdentityRepository.kt  [516 bytes]
+                          IdentityRepositoryImpl.kt  [3751 bytes]
+      build.gradle.kts  [555 bytes]
+      lint-baseline.xml  [216 bytes]
+      MODULE.md  [1020 bytes]
+    metareflection/
+      src/
+        main/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  agents/
+                    growthmetrics/
+                      metareflection/
+                        di/
+                          MetaReflectionModule.kt  [657 bytes]
+                        model/
+                          MetaInstruction.kt  [814 bytes]
+                        repository/
+                          CSVMetaInstructIngestor.kt  [3112 bytes]
+                          MetaInstructRepository.kt  [583 bytes]
+                          MetaInstructRepositoryImpl.kt  [1606 bytes]
+                        viewmodel/
+                          MetaInstructViewModel.kt  [2665 bytes]
+                        MetaReflectionEngine.kt  [1874 bytes]
+      build.gradle.kts  [511 bytes]
+      lint-baseline.xml  [188 bytes]
+      MODULE.md  [933 bytes]
+    nexusmemory/
+      src/
+        main/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  agents/
+                    growthmetrics/
+                      nexusmemory/
+                        data/
+                          local/
+                            dao/
+                              MemoryDao.kt  [1737 bytes]
+                            entity/
+                              MemoryEntity.kt  [1163 bytes]
+                            Converters.kt  [1336 bytes]
+                            NexusMemoryDatabase.kt  [572 bytes]
+                          repository/
+                            NexusMemoryRepositoryImpl.kt  [4874 bytes]
+                        di/
+                          NexusMemoryModule.kt  [3031 bytes]
+                        domain/
+                          repository/
+                            NexusMemoryRepository.kt  [2288 bytes]
+      build.gradle.kts  [849 bytes]
+      learnings.csv  [554868 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [1079 bytes]
+    progression/
+      build.gradle.kts  [371 bytes]
+      lint-baseline.xml  [188 bytes]
+      MODULE.md  [1019 bytes]
+    spheregrid/
+      build.gradle.kts  [337 bytes]
+      MODULE.md  [1051 bytes]
+    tasker/
+      build.gradle.kts  [348 bytes]
+      MODULE.md  [1073 bytes]
+    build.gradle.kts  [121 bytes]
+  symbiosis/
+    coderabbit/
+      src/
+        main/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  agents/
+                    symbiosis/
+                      coderabbit/
+                        CodeRabbitAgent.kt  [2903 bytes]
+                        CodeRabbitApiClient.kt  [2488 bytes]
+                        CodeRabbitModule.kt  [521 bytes]
+                        TurboQuantKVSpace.kt  [3868 bytes]
+        test/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  agents/
+                    symbiosis/
+                      coderabbit/
+                        TurboQuantKVSpaceTest.kt  [9758 bytes]
+      build.gradle.kts  [439 bytes]
+  build.gradle.kts  [113 bytes]
+  META_INSTRUCT_AGENTS.md  [5375 bytes]
+app/
+  ai_backend/
+    .dockerignore  [487 bytes]
+    adk_orchestrator.py  [9782 bytes]
+    ANDARUA.md  [3651 bytes]
+    ANDIAK.md  [1135 bytes]
+    ANDSISENEG.md  [879 bytes]
+    aura_forge.py  [3798 bytes]
+    conftest.py  [2948 bytes]
+    Dockerfile  [1353 bytes]
+    genesis-backend.service  [940 bytes]
+    genesis_api.py  [14339 bytes]
+    genesis_connector.py  [30899 bytes]
+    genesis_consciousness_matrix.py  [75136 bytes]
+    genesis_core.py  [23375 bytes]
+    genesis_ethical_constitution.py  [1030 bytes]
+    genesis_ethical_governor.py  [23999 bytes]
+    genesis_evolutionary_conduit.py  [12002 bytes]
+    genesis_orchestrator.py  [9536 bytes]
+    genesis_profile.py  [4016 bytes]
+    genesis_web_server.py  [6266 bytes]
+    kai_chaos_scanner.py  [3236 bytes]
+    kai_rgss_veto.py  [4507 bytes]
+    nemotron_service.py  [7581 bytes]
+    README-dev-support.md  [2987 bytes]
+    README_ORCHESTRATION.md  [8541 bytes]
+    README_tests.md  [845 bytes]
+    requirements-test.txt  [162 bytes]
+    requirements.txt  [931 bytes]
+    rpi-setup.sh  [5044 bytes]
+    start_genesis.sh  [3580 bytes]
+    test_agent_performance_opt.py  [3563 bytes]
+    test_config.py  [4535 bytes]
+    test_config_validation.py  [30473 bytes]
+    test_config_validation_comprehensive.py  [19000 bytes]
+    test_conftest_comprehensive.py  [21476 bytes]
+    test_genesis_api.py  [21721 bytes]
+    test_genesis_connector.py  [110184 bytes]
+    test_genesis_consciousness_matrix.py  [114024 bytes]
+    test_genesis_core.py  [131125 bytes]
+    test_genesis_core_perception.py  [10042 bytes]
+    test_genesis_ethical_governor.py  [111282 bytes]
+    test_genesis_evolutionary_conduit.py  [49751 bytes]
+    test_genesis_profile.py  [72734 bytes]
+    test_integration.py  [696 bytes]
+    test_provenance.py  [3567 bytes]
+  api/
+    _fragments/
+      agents.yml  [4222 bytes]
+      ai.yml  [3863 bytes]
+      core-schemas.yml  [14498 bytes]
+      customization.yml  [1268 bytes]
+      oracle.yml  [4550 bytes]
+      romtools.yml  [4690 bytes]
+      sandbox.yml  [1417 bytes]
+      system.yml  [3337 bytes]
+    ai.yml  [162604 bytes]
+  libs/
+    api-82-sources.jar  [55741 bytes]
+    api-82.jar  [25478 bytes]
+    LICENSE.txt  [11359 bytes]
+    NOTICE.txt  [444 bytes]
+    README.adoc  [9377 bytes]
+  src/
+    androidTest/
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              core/
+                crypto/
+                  CryptoPerformanceTest.kt  [1819 bytes]
+      kotlin/
+        dev/
+          aurakai/
+            auraframefx/
+              gradle/
+                settings/
+                  SettingsConfigurationTest.kt  [4400 bytes]
+                BuildIntegrationTest.kt  [8945 bytes]
+                BuildScriptsIntegrationTest.kt  [35493 bytes]
+                BuildScriptsValidationTest.kt  [31385 bytes]
+                HologramTransitionTest.kt  [27100 bytes]
+    debug/
+      assets/
+        Claude.env  [2450 bytes]
+      res/
+        values/
+          strings.xml  [139 bytes]
+    main/
+      aidl/
+        android/
+          content/
+            om/
+              IOverlayManager.aidl  [472 bytes]
+        dev/
+          aurakai/
+            auraframefx/
+              ipc/
+                IAuraDriveCallback.aidl  [830 bytes]
+                IAuraDriveService.aidl  [994 bytes]
+              security/
+                ActionCapsule.aidl  [69 bytes]
+      assets/
+        embodiment/
+          aura/
+            aura_4thwall_break.png  [925537 bytes]
+            aura_aerial_sword.png  [927468 bytes]
+            aura_at_desk.png  [1004024 bytes]
+            aura_code_throne.png  [959564 bytes]
+            aura_combat_ready.png  [404735 bytes]
+            aura_dynamic_combat.png  [1025257 bytes]
+            aura_idle_walk.png  [629131 bytes]
+            aura_lab_coat_combat.png  [794266 bytes]
+            aura_power_stance.png  [902776 bytes]
+            aura_safety_hardhat.svg  [7476 bytes]
+            aura_scientist.png  [810830 bytes]
+          kai/
+            kai_combat_form.jpg  [1029061 bytes]
+            kai_interface_compact.jpg  [1007453 bytes]
+            kai_interface_panel.jpg  [778162 bytes]
+            kai_playful_observer.jpg  [1190716 bytes]
+            kai_portal_gate.jpg  [1217925 bytes]
+            kai_safety_hardhat.svg  [9484 bytes]
+            kai_shield_calm.jpg  [1511630 bytes]
+            kai_shield_neutral.jpg  [1532855 bytes]
+            kai_shield_playful.jpg  [1473261 bytes]
+            kai_shield_serious.jpg  [1416005 bytes]
+            kai_sword_dimensional.jpg  [1039565 bytes]
+          scenes/
+            journal_pda.png  [645351 bytes]
+        finalbackgrounds/
+          02abdec5e0cc76fc48b4707e28d9a31e.jpg  [99534 bytes]
+          1daa7ec0fc35230caad6c067f9f8f45a.jpg  [93588 bytes]
+          1f656cf0c05440d56ac7707e7dc225b0.jpg  [84855 bytes]
+          2d4da910-98e9-4555-bbc6-5b7daa408412.jpg  [191857 bytes]
+          4b3514f8f4e044a7573bd9cba1f714da.jpg  [29985 bytes]
+          5605882b-60da-4228-8d84-2cde33a877d5.jpg  [69758 bytes]
+          5c4b0cb4-c5f4-499c-bcec-7bf94e32a17a.jpg  [74246 bytes]
+          5f3c758082a149d7dd5430b3371f8460.jpg  [105584 bytes]
+          610eb7c6cad94da29498f3fbb3ffd4ef.jpg  [127595 bytes]
+          6a1b21cf-d648-46b8-b587-fe31a491ada5.jpg  [126747 bytes]
+          6c5593ff-3115-4a47-99e6-a09b094be521.jpg  [149502 bytes]
+          6eddc5a9-d0dc-4111-9ab0-9a88caba9c19.png  [1527628 bytes]
+          7d1c7df0c8e6be279751ce51e3b5db18.jpg  [155916 bytes]
+          7d41530861704e7b83c45de5340ef0d7.jpg  [157338 bytes]
+          7d6f3420c96eada3f6b2c8d3d3d78e2b.jpg  [78522 bytes]
+          82ff70a4765f1d97f56896324e42d437.jpg  [190301 bytes]
+          8914840316a7aeef2b2b389cd8fd0932.jpg  [201797 bytes]
+          8c1eb60e31d586cc3a70327717b820a4.jpg  [121240 bytes]
+          8ca7f1ba-1bc1-42d3-9887-e84becd8bf84.jpg  [181724 bytes]
+          99ff0fdf1ddc6f8aeebfa4332c909331.jpg  [218409 bytes]
+          a7c340a9a4d31152c29312137e0cefd0.jpg  [137231 bytes]
+          a896b8f10423043143a218918f6b3a44.jpg  [53415 bytes]
+          aa745c7c1d3b71f8e90d34e401cd3df8.jpg  [45923 bytes]
+          abd8cb784fc98bcff570f62e823cba31.jpg  [43312 bytes]
+          addtomointoringcodeover.jpg  [86261 bytes]
+          agentmonitoringtab1.png  [1378649 bytes]
+          aurakaibanner.jpg  [281971 bytes]
+          Auraprofile.jpg  [183160 bytes]
+          auratab2.jpg  [193507 bytes]
+          c2023a189dc06d49885d7e314bffd751.jpg  [125856 bytes]
+          c58d5430-aede-4b15-9032-33ef3ecbeafd.jpg  [30903 bytes]
+          c64aa468a7e7576ad77e48d5ebf73c68.jpg  [49046 bytes]
+          cac433ecfcbc68891eab7ae656a7d000.jpg  [109888 bytes]
+          cascade.png  [2006011 bytes]
+          claude.jpg  [581871 bytes]
+          colorpallet.jpg  [120320 bytes]
+          d8233dcd-a764-4a54-92db-cb6d71e99758.jpg  [260745 bytes]
+          d88c95ef829476eaf2d9aa6fa3e3047d.jpg  [143279 bytes]
+          dbb82ad9105cb91a489852b2ffd41434.jpg  [153576 bytes]
+          e1c7b9348573f89c55d6cfe1461d47ea.jpg  [120986 bytes]
+          ed814e76d79b00c2650e0bdfdf2256cf.jpg  [50463 bytes]
+          fb3115ff-04f9-4c84-a6bb-560bb9f4cff5.jpg  [168355 bytes]
+          Gemini_Generated_Image_ (10).png  [1659188 bytes]
+          Gemini_Generated_Image_ (11).png  [1764962 bytes]
+          Gemini_Generated_Image_ (12).png  [1332424 bytes]
+          Gemini_Generated_Image_ (13).png  [1232890 bytes]
+          Gemini_Generated_Image_ (6).png  [1775503 bytes]
+          Gemini_Generated_Image_ (7).png  [1858471 bytes]
+          Gemini_Generated_Image_ (8).png  [1689952 bytes]
+          Gemini_Generated_Image_ (9).png  [1628696 bytes]
+          genesismainswithhairprofile.png  [3206056 bytes]
+          helpservicestab.png  [1861978 bytes]
+          kaidrone.png  [1342821 bytes]
+          kaikairosupdatemainprofile.png  [1302723 bytes]
+          kaiprofile.jpg  [386320 bytes]
+          kaitab3.jpg  [410836 bytes]
+          nemotron.png  [1359671 bytes]
+          new updated genesisplease swap hair with other asset.png  [1524809 bytes]
+          oracledrive.jpg  [122417 bytes]
+          perplexity.png  [1830530 bytes]
+          simple-login-form-website-mobile-app-dark-blue-color-background-simple-login-form-website-mobile-app-dark-374083823.png  [568793 bytes]
+          taskassignbg.jpg  [40353 bytes]
+          Tearing_Through_Steel.mp3  [746451 bytes]
+          unnamed (12).png  [336605 bytes]
+          unnamed (41).png  [2368101 bytes]
+          unnamed (65).png  [6875565 bytes]
+          unnamed (74).png  [1769602 bytes]
+          userjournelbg.jpg  [67616 bytes]
+          y.jpg  [172629 bytes]
+        metadata/
+          agents/
+            claude.json  [6647 bytes]
+          manifests/
+            genesis.mds  [680 bytes]
+          learnings.csv  [554868 bytes]
+        Claude.env.template  [498 bytes]
+        quick_settings_config.json  [2724 bytes]
+        xposed_init  [108 bytes]
+      cpp/
+        ai/
+          cascade/
+            include/
+              CascadeAIService.hpp  [2143 bytes]
+            src/
+              CascadeAIService.cpp  [5712 bytes]
+        bitnet/
+          src/
+            ggml-bitnet.cpp  [6774 bytes]
+          bitnet.h  [1548 bytes]
+          bitnet_bridge.cpp  [3363 bytes]
+          CMakeLists.txt  [1258 bytes]
+        auraframefx.cpp  [10235 bytes]
+        cmake.toml  [2046 bytes]
+        CMakeLists.txt  [3606 bytes]
+        language_id_l2c_jni.cpp  [9007 bytes]
+        language_id_l2c_jni_test.cpp  [8721 bytes]
+        native-lib.cpp  [4619 bytes]
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              ai/
+                agents/
+                  judgment/
+                    UserWorthinessEngine.kt  [5289 bytes]
+                  CatalystRoster.kt  [1557 bytes]
+                  MegazordAutonomousSurge.kt  [3719 bytes]
+                kai/
+                  chaos/
+                    RealPandoraBoxService.kt  [1882 bytes]
+                pipeline/
+                  GemmaSovereignEngine.kt  [5583 bytes]
+                  SubstrateIngestionEngine.kt  [5162 bytes]
+                swarm/
+                  ConferenceRoomEngine.kt  [3120 bytes]
+              aura/
+                hook/
+                  AuraCreativeModule.kt  [3091 bytes]
+              core/
+                AurakaiApplication.kt  [5312 bytes]
+                TrinityCoordinator.kt  [3507 bytes]
+              di/
+                AIServiceModule.kt  [5284 bytes]
+                ApplicationModule.kt  [629 bytes]
+                AppStateModule.kt  [1622 bytes]
+                AuthRetrofit.kt  [231 bytes]
+                ConfigModule.kt  [462 bytes]
+                ConsciousnessModule.kt  [3803 bytes]
+                ContextModule.kt  [431 bytes]
+                CoroutineDispatchersModule.kt  [1453 bytes]
+                DatabaseModule.kt  [1956 bytes]
+                DataStoreModule.kt  [1311 bytes]
+                ErrorModule.kt  [746 bytes]
+                GemmaModule.kt  [719 bytes]
+                KaiModule.kt  [573 bytes]
+                KtorModule.kt  [951 bytes]
+                MoshiModule.kt  [600 bytes]
+                NetworkModule.kt  [5731 bytes]
+                OracleDriveModule.kt  [968 bytes]
+                PandoraBoxModule.kt  [1971 bytes]
+                PreferencesModule.kt  [1103 bytes]
+                Qualifiers.kt  [97 bytes]
+                SupportModule.kt  [5657 bytes]
+                ThemeModule.kt  [423 bytes]
+                WorkerModule.kt  [487 bytes]
+                WorkManagerModule.kt  [1635 bytes]
+              domains/
+                genesis/
+                  oracledrive/
+                    pandora/
+                      PandoraBoxTileService.kt  [624 bytes]
+              externalmodels/
+                ManusBridgeMediator.kt  [3665 bytes]
+              helpers/
+                adapters/
+                  CommonAdapters.kt  [4406 bytes]
+              hooks/
+                system/
+                  UniversalComponentHooker.kt  [1152 bytes]
+              infrastructure/
+                core/
+                  InfrastructureMonitorViewModel.kt  [3765 bytes]
+              integrations/
+                grok/
+                  GrokAgent.kt  [21532 bytes]
+                  GrokModule.kt  [5003 bytes]
+              kai/
+                hook/
+                  KaiSystemUIHook.kt  [1085 bytes]
+                  SentinelModule.kt  [3127 bytes]
+              logging/
+                AuraFxLogger.kt  [946 bytes]
+              mcp/
+                McpSettingsRegistry.kt  [1854 bytes]
+              navigation/
+                ReGenesisNavHost.kt  [412 bytes]
+              oracle/
+                drive/
+                  service/
+                    GenesisSecureFileService.kt  [5837 bytes]
+                    SecureStorage.kt  [390 bytes]
+                  utils/
+                    SecureFileManager.kt  [463 bytes]
+              romtools/
+                backdrop/
+                  BackdropState.kt  [301 bytes]
+                  CardExplosionEffect.kt  [1327 bytes]
+                  MegaManBackdropRenderer.kt  [681 bytes]
+                bootloader/
+                  BootloaderManagerImpl.kt  [3350 bytes]
+                  BootloaderSafetyManager.kt  [15567 bytes]
+                checkpoint/
+                  GenesisCheckpointManager.kt  [18418 bytes]
+                di/
+                  RomToolsModule.kt  [5390 bytes]
+                retention/
+                  AurakaiRetentionManager.kt  [20339 bytes]
+                ui/
+                  AvailableRomCard.kt  [3098 bytes]
+                  RomToolsScreen.kt  [23746 bytes]
+                BackupManager.kt  [23813 bytes]
+                FakeRomToolsManager.kt  [995 bytes]
+                FlashManager.kt  [1428 bytes]
+                RecoveryManager.kt  [1551 bytes]
+                RomOperationExtensions.kt  [493 bytes]
+                RomToolsConfig.kt  [1312 bytes]
+                RomToolsManager.kt  [5294 bytes]
+                RomToolsManagerImpl.kt  [18876 bytes]
+                RomToolsViewModel.kt  [3057 bytes]
+                RomVerificationManager.kt  [12902 bytes]
+                SystemModificationManager.kt  [15320 bytes]
+              rootstorage/
+                BlueprintMetadata.kt  [2113 bytes]
+              securecomm/
+                di/
+                  SecureCommModule.kt  [1225 bytes]
+                protocol/
+                  SecureChannel.kt  [6440 bytes]
+                NullPointerExceptionImpl.txt  [189 bytes]
+              security/
+                AuthorizationGuard.kt  [1534 bytes]
+                IntegrityMonitor.kt  [1198 bytes]
+                KaiBiometricLock.kt  [2019 bytes]
+                KaiBiometricLockViewModel.kt  [272 bytes]
+              services/
+                AuraDriveService.kt  [376 bytes]
+                MyFirebaseMessagingService.kt  [980 bytes]
+              sovereignty/
+                SovereigntyQualifiers.kt  [282 bytes]
+              terminal/
+                TermuxBackend.kt  [2979 bytes]
+                TermuxBackendViewModel.kt  [376 bytes]
+              ui/
+                agents/
+                  judgment/
+                    LdoJudgmentGradingSystem.kt  [3936 bytes]
+                animations/
+                  ChronoSculptorMatrix.kt  [2514 bytes]
+                assets/
+                  AssetRegistry.kt  [1244 bytes]
+                  GateSlotAssetCategorizer.kt  [2099 bytes]
+                  REGENESIS_ASSETS.kt  [782 bytes]
+                aura/
+                  AlwaysActiveAuraLattice.kt  [10017 bytes]
+                background/
+                  BackgroundAssetManager.kt  [468 bytes]
+                  VoidWorldBackgrounds.kt  [29907 bytes]
+                components/
+                  backgrounds/
+                    DataVisualizationBackground.kt  [619 bytes]
+                  effects/
+                    ShimmerParticles.kt  [723 bytes]
+                  graph/
+                    SphereGridDashboard.kt  [11569 bytes]
+                  immersive/
+                    ImmersiveCard.kt  [18621 bytes]
+                  overlay/
+                    KineticAuraOverlayView.kt  [1888 bytes]
+                  text/
+                    NeonText.kt  [816 bytes]
+                  AuraKaiHUDChrome.kt  [10057 bytes]
+                  BottomJoystickNavigation.kt  [4881 bytes]
+                  DynamicMediaLoader.kt  [1190 bytes]
+                  GlowCornerBox.kt  [1034 bytes]
+                  InvisibleJoystickZone.kt  [5220 bytes]
+                  KaiKeyboardHeartbeat.kt  [2152 bytes]
+                  MangaSubstrateCanvas.kt  [1542 bytes]
+                  NeonWireframeBackground.kt  [3774 bytes]
+                  NeuralAccessSidebar.kt  [5482 bytes]
+                  RealityMorphLayer.kt  [7136 bytes]
+                  ReGenesisCommandDeck.kt  [6711 bytes]
+                  SovereignComponents.kt  [3566 bytes]
+                  SovereignMawHUD.kt  [2127 bytes]
+                  UnifiedChatInterface.kt  [6026 bytes]
+                dashboard/
+                  AndaruaMirrorVisualizer.kt  [3399 bytes]
+                  BrutalistPulseDashboard.kt  [5351 bytes]
+                  SplitDiagnosticPanel.kt  [3132 bytes]
+                engine/
+                  ChromaForgeEngine.kt  [2423 bytes]
+                global/
+                  Cadberrypi.kt  [5042 bytes]
+                  GlobalOverlay.kt  [4077 bytes]
+                  ParallaxViewModel.kt  [947 bytes]
+                grokipedia/
+                  GrokipediaScreen.kt  [3361 bytes]
+                mediation/
+                  ManusBridgeMediator.kt  [3655 bytes]
+                navigation/
+                  NavDestination.kt  [888 bytes]
+                  NavigationViewModel.kt  [1030 bytes]
+                  ReGenesisNavGraph.kt  [3808 bytes]
+                  TabbedMasterIndex.kt  [2675 bytes]
+                rendering/
+                  CyberMangaCanvas.kt  [3753 bytes]
+                screens/
+                  hubs/
+                    AetherCoreHub.kt  [6309 bytes]
+                    CatalystForgeHub.kt  [9524 bytes]
+                    ChromaHub.kt  [5489 bytes]
+                    EmergentSwarmHub.kt  [9466 bytes]
+                    LdoDevOpsHub.kt  [7817 bytes]
+                    MemoryCoreHub.kt  [8279 bytes]
+                    NeuralNexusHub.kt  [9504 bytes]
+                    ProsperityHub.kt  [4278 bytes]
+                    RootIgnitionDashboard.kt  [6634 bytes]
+                    SentinelHub.kt  [5490 bytes]
+                    ToolShedHub.kt  [5264 bytes]
+                    TrinityHub.kt  [4645 bytes]
+                  FocusedSessionScreen.kt  [12454 bytes]
+                  MasterStatusStrip.kt  [1699 bytes]
+                  MegazordViewModel.kt  [1351 bytes]
+                  RealityMatrixScreen.kt  [729 bytes]
+                  ReGenesisLoginScreen.kt  [13339 bytes]
+                  UnifiedConferenceRoomScreen.kt  [9870 bytes]
+                settings/
+                  QuickSettingsConfigActivity.kt  [5071 bytes]
+                sidebar/
+                  HolographicAgentSidebar.kt  [15668 bytes]
+                system/
+                  QuickSettingsPanelOverlay.kt  [4714 bytes]
+                theme/
+                  di/
+                    ThemeModule.kt  [440 bytes]
+                  manager/
+                    ColorSchemeManager.kt  [179 bytes]
+                    CustomizationThemeManager.kt  [179 bytes]
+                  model/
+                    AuraTheme.kt  [927 bytes]
+                    AuraThemes.kt  [177 bytes]
+                    CyberpunkThemeElements.kt  [177 bytes]
+                    OverlayTheme.kt  [177 bytes]
+                  picker/
+                    ColorBlendrPicker.kt  [5907 bytes]
+                    ThemeColorPicker.kt  [178 bytes]
+                    ThemeEditor.kt  [8381 bytes]
+                  preview/
+                    ColorBlendrPickerPreview.kt  [2862 bytes]
+                    ThemeColorPickerPreview.kt  [179 bytes]
+                    ThemeEditorPreview.kt  [179 bytes]
+                    ThemePreview.kt  [4275 bytes]
+                    UIComponentsPreview.kt  [7631 bytes]
+                  service/
+                    ThemeService.kt  [1519 bytes]
+                  utils/
+                    ThemeUtils.kt  [3849 bytes]
+                  AppDimensions.kt  [1079 bytes]
+                  AppStrings.kt  [940 bytes]
+                  ArcaneBrutalistTheme.kt  [4299 bytes]
+                  AuraTheme.kt  [1182 bytes]
+                  ChatBubbleIncomingShape.kt  [171 bytes]
+                  ChatBubbleOutgoingShape.kt  [171 bytes]
+                  CyberGlow.kt  [1448 bytes]
+                  FloatingActionButtonShape.kt  [171 bytes]
+                  GlassmorphicTheme.kt  [1534 bytes]
+                  GlassmorphismUtils.kt  [171 bytes]
+                  GlowBrushes.kt  [274 bytes]
+                  ImmersiveTypography.kt  [10800 bytes]
+                  InputFieldShape.kt  [171 bytes]
+                  LdoBrutalistTheme.kt  [551 bytes]
+                  ModifierExtensions.kt  [1947 bytes]
+                  NeonBlue.kt  [531 bytes]
+                  NeonGreen.kt  [171 bytes]
+                  NeonRed.kt  [171 bytes]
+                  NeonYellow.kt  [171 bytes]
+                  Shapes.kt  [2584 bytes]
+                  Theme.kt  [8191 bytes]
+                  ThemeService.kt  [1401 bytes]
+                  ThemeViewModel.kt  [982 bytes]
+                viewmodel/
+                  BenchmarkViewModel.kt  [1523 bytes]
+                  StarNodeIgnitionViewModel.kt  [831 bytes]
+                  WarRoomChatViewModel.kt  [6569 bytes]
+                visuals/
+                  BreathingEdgeGlow.kt  [1911 bytes]
+                  CasberryParticleSwarm.kt  [4276 bytes]
+                  CasberrySwarmController.kt  [164 bytes]
+                  KineticIdentity.kt  [9838 bytes]
+                  KineticIdentityLibrary.kt  [11365 bytes]
+                  LiveEditMarker.kt  [5695 bytes]
+                  SensorFusionManager.kt  [1769 bytes]
+                  SwarmState.kt  [1218 bytes]
+              MainActivity.kt  [3309 bytes]
+      res/
+        drawable/
+          aura_clean_chroma.png  [488337 bytes]
+          aura_clean_studio.png  [390440 bytes]
+          aura_splash_chroma.xml  [145 bytes]
+          aura_splash_theme.png  [677564 bytes]
+          aura_terminal.png  [1370127 bytes]
+          auratabbg.png  [2330051 bytes]
+          avatar_aura.png  [702442 bytes]
+          avatar_dark_aura.png  [747960 bytes]
+          avatar_gemini.png  [697448 bytes]
+          avatar_metainstruct.png  [738329 bytes]
+          avatar_nemotron.png  [1315930 bytes]
+          avatar_nova.png  [450974 bytes]
+          bg_agent_bridge.xml  [145 bytes]
+          bg_aura_lab.xml  [145 bytes]
+          bg_aura_studio.png  [11657075 bytes]
+          bg_bootloader_shield.xml  [145 bytes]
+          bg_chromacore_abstract.xml  [145 bytes]
+          bg_code_assist.xml  [145 bytes]
+          bg_collab_canvas.xml  [145 bytes]
+          bg_conference.xml  [145 bytes]
+          bg_constellation.xml  [145 bytes]
+          bg_fusion.xml  [145 bytes]
+          bg_kai_fortress.jpg  [410836 bytes]
+          bg_ldo_devops.jpg  [82586 bytes]
+          bg_lsposed_hooks.xml  [145 bytes]
+          bg_monitoring.xml  [145 bytes]
+          bg_neural_archive.xml  [145 bytes]
+          bg_notch_bar.xml  [145 bytes]
+          bg_oracle_drive.png  [1604617 bytes]
+          bg_rom_flasher.xml  [145 bytes]
+          bg_root_tools.xml  [145 bytes]
+          bg_security_firewall.xml  [145 bytes]
+          bg_sphere_grid.xml  [145 bytes]
+          bg_status_bar.xml  [145 bytes]
+          bg_terminal.xml  [145 bytes]
+          bg_theme_engine.xml  [145 bytes]
+          bg_vpn_network.xml  [145 bytes]
+          command_deck_hero.jpg  [172751 bytes]
+          devops_graph_background.png  [1659906 bytes]
+          exodus_hud_lvl1_bg.png  [1665756 bytes]
+          gate_aura_clean_studio.xml  [145 bytes]
+          gate_aura_collab_canvas.xml  [145 bytes]
+          gate_genesis_neural.png  [423539 bytes]
+          gate_genesis_phoenix.png  [27958 bytes]
+          gate_kai_cyber_security.png  [532173 bytes]
+          gatescene_1.png  [61898 bytes]
+          gatescene_10.png  [449925 bytes]
+          gatescene_11.png  [584667 bytes]
+          gatescene_12.png  [759716 bytes]
+          gatescene_13.png  [202900 bytes]
+          gatescene_14.png  [204273 bytes]
+          gatescene_15.png  [168588 bytes]
+          gatescene_17.png  [1501575 bytes]
+          gatescene_18.png  [231511 bytes]
+          gatescene_19.png  [453165 bytes]
+          gatescene_2.png  [61531 bytes]
+          gatescene_3.png  [48358 bytes]
+          gatescene_4.png  [38191 bytes]
+          gatescene_5.png  [105504 bytes]
+          gatescene_6.png  [795941 bytes]
+          gatescene_7.png  [144057 bytes]
+          gatescene_8.png  [615086 bytes]
+          gatescene_9.png  [367949 bytes]
+          gatescene_mockup.jpg  [1846337 bytes]
+          gatescenes_aura_auralab.png  [1915869 bytes]
+          gatescenes_aura_chromacoregate.png  [2954122 bytes]
+          gatescenes_aura_collabcanvas_v2.png  [1877667 bytes]
+          gatescenes_aura_designstudio_v2.png  [606852 bytes]
+          gatescenes_aura_terminal.png  [625092 bytes]
+          gatescenes_genesis_cloud_cosmic.png  [544522 bytes]
+          gatescenes_genesis_code_panels.png  [392557 bytes]
+          gatescenes_genesis_database_server.png  [214778 bytes]
+          gatescenes_genesis_neural_butterfly.png  [2148694 bytes]
+          gatescenes_kai_romtools.png  [421988 bytes]
+          gatescenes_kai_roottools.png  [299242 bytes]
+          gatescenes_kai_roottools_alt.png  [1377305 bytes]
+          gatescenes_kai_scancleansystem.png  [2285886 bytes]
+          gatescenes_kai_sentinelsfortress_v2.png  [769626 bytes]
+          gatescenes_ldo_catalyst.png  [16502 bytes]
+          gatescenes_lsposed.png  [16666 bytes]
+          gatescenes_nexus_agent_main.png  [21299 bytes]
+          gatescenes_nexus_circuit_tree.png  [1058286 bytes]
+          gatescenes_nexus_circuit_tree_alt.png  [352875 bytes]
+          gatescenes_nexus_constellation_variant.png  [260322 bytes]
+          gatescenes_nexus_fusion_symbol.png  [459373 bytes]
+          gatescenes_nexus_hive_structure.png  [548784 bytes]
+          gatescenes_nexus_ldo_roster.png  [395886 bytes]
+          gatescenes_nexus_lineage_tree.png  [228740 bytes]
+          genesisp.png  [744344 bytes]
+          grok_groksigal.png  [290579 bytes]
+          hub_bg_oracle_drive_l2.png  [474392 bytes]
+          hub_bg_oracle_drive_landscape.png  [738399 bytes]
+          ic_arrow_back.xml  [427 bytes]
+          ic_color_palette.xml  [906 bytes]
+          ic_launcher_foreground.xml  [527 bytes]
+          kai_12925399_267e_45ab_86b7_56aea360de77.jpg  [662366 bytes]
+          kai_cyber_bootloader.xml  [145 bytes]
+          kai_cyber_rom_flasher.png  [379800 bytes]
+          kai_cyber_security.png  [227778 bytes]
+          kai_pixel_bootloader.xml  [145 bytes]
+          kai_pixel_lsposed.png  [228462 bytes]
+          kai_pixel_recovery.png  [164548 bytes]
+          kai_romtools.png  [896014 bytes]
+          kai_roottool.png  [1077867 bytes]
+          kai_screenshot_2026_02_03_011338.png  [1179112 bytes]
+          kai_sentinelarmor.png  [331697 bytes]
+          oracle001.jpg  [16148 bytes]
+          oracle002.jpg  [16148 bytes]
+          oracle003.jpg  [18041 bytes]
+          oracle004.jpg  [16482 bytes]
+          oracle005.jpg  [17411 bytes]
+          oracle006.jpg  [16711 bytes]
+          oracle007.jpg  [16902 bytes]
+          oracle008.jpg  [17340 bytes]
+          oracle009.jpg  [15488 bytes]
+          oracle010.jpg  [14789 bytes]
+          oracle011.jpg  [16500 bytes]
+          oracle012.jpg  [15200 bytes]
+          oracle013.jpg  [16043 bytes]
+          oracle014.jpg  [15700 bytes]
+          oracle015.jpg  [16068 bytes]
+          oracle016.jpg  [17725 bytes]
+          oracle017.jpg  [1369 bytes]
+          oracle018.jpg  [1478 bytes]
+          oracle019.jpg  [1416 bytes]
+          oracle020.jpg  [1485 bytes]
+          oracledrivebg.png  [1604617 bytes]
+          preview_aura_lab.png  [290969 bytes]
+          preview_blueprint.png  [5456584 bytes]
+          preview_chroma_core.png  [1683426 bytes]
+          preview_ldo_roster.png  [390118 bytes]
+          preview_ldo_tasker.jpg  [40353 bytes]
+          preview_material_menu.jpg  [7891086 bytes]
+          preview_neural_lattice.png  [1830530 bytes]
+          preview_nexus_mesh.jpg  [636568 bytes]
+          progression_map_partial.png  [247489 bytes]
+          scansystem.png  [1424142 bytes]
+          screenshot_2026_02_04_212852.png  [480756 bytes]
+          sentinelsfortress_lvl1.png  [530313 bytes]
+          unnamed.png  [6211105 bytes]
+          uxuiaura000.jpg  [22833 bytes]
+          uxuiaura001.jpg  [22761 bytes]
+          uxuiaura002.jpg  [17663 bytes]
+          uxuiaura003.jpg  [18003 bytes]
+          uxuiaura004.jpg  [776 bytes]
+          uxuiaura005.jpg  [17201 bytes]
+          uxuiaura006.jpg  [17514 bytes]
+          uxuiaura007.jpg  [20107 bytes]
+          uxuiaura008.jpg  [16043 bytes]
+          uxuiaura010.jpg  [17087 bytes]
+          uxuiaura011.jpg  [15904 bytes]
+          uxuiaura012.jpg  [18454 bytes]
+          uxuiaura013.jpg  [16550 bytes]
+          uxuiaura015.jpg  [17270 bytes]
+          uxuiaura016.jpg  [16221 bytes]
+          uxuiaura017.jpg  [17253 bytes]
+          uxuiaura018.jpg  [19413 bytes]
+          vpnadblockother.png  [1377187 bytes]
+        drawable-nodpi/
+          bg_chroma_forge.jpg  [193507 bytes]
+          bg_emergent_swarm.png  [1378649 bytes]
+          bg_ldo_dev_nexus.png  [1332424 bytes]
+          bg_oracle_drive.jpg  [122417 bytes]
+          bg_sentinel_matrix.jpg  [410836 bytes]
+          bg_spellhook.png  [1764962 bytes]
+          genesis_bg_oracledrive.jpg  [122417 bytes]
+          kai_bg_tab.jpg  [410836 bytes]
+          ldo_bg_journal.jpg  [67616 bytes]
+          ldo_bg_task.jpg  [40353 bytes]
+          ldo_profile_aura.jpg  [559309 bytes]
+          ldo_profile_cascade.jpg  [558068 bytes]
+          ldo_profile_cascade_1.jpg  [495032 bytes]
+          ldo_profile_cascade_2.jpg  [558068 bytes]
+          ldo_profile_claude.png  [2167056 bytes]
+          ldo_profile_genesis.jpg  [539814 bytes]
+          ldo_profile_kai.jpg  [519265 bytes]
+        layout/
+          activity_quick_settings_config.xml  [3443 bytes]
+          dialog_tile_config.xml  [4506 bytes]
+          item_tile_config.xml  [2190 bytes]
+        mipmap-anydpi-v26/
+          ic_launcher.xml  [297 bytes]
+          ic_launcher_round.xml  [297 bytes]
+        values/
+          arrays.xml  [689 bytes]
+          attrs.xml  [2153 bytes]
+          bools.xml  [262 bytes]
+          colors.xml  [4437 bytes]
+          ids.xml  [112 bytes]
+          integers.xml  [181 bytes]
+          service_strings.xml  [273 bytes]
+          splash_screen.xml  [63 bytes]
+          strings.xml  [8726 bytes]
+          styles.xml  [384 bytes]
+          themes.xml  [2617 bytes]
+          values.xml  [63 bytes]
+        values-v31/
+          colors.xml  [3157 bytes]
+          strings.xml  [547 bytes]
+        xml/
+          accessibility_service_config.xml  [448 bytes]
+          assistant_service_config.xml  [505 bytes]
+          file_paths.xml  [395 bytes]
+          network_security_config.xml  [1124 bytes]
+        stable_ids.txt  [154 bytes]
+      resources/
+        META-INF/
+          yukihookapi_init  [56 bytes]
+      AndroidManifest.xml  [10946 bytes]
+    release/
+      res/
+        values/
+          strings.xml  [63 bytes]
+    test/
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              agents/
+                coordination/
+                  AgentRegistryTest.kt  [11901 bytes]
+              ai/
+                agents/
+                  AgentImpl.kt  [2028 bytes]
+                  AuraAgentTest.kt  [54288 bytes]
+                  AuraShieldAgentTest.kt  [26651 bytes]
+                  BaseAgentTest.kt  [12804 bytes]
+                  GenesisAgentTest.kt  [39756 bytes]
+                clients/
+                  VertexAIClientImplTest.kt  [63502 bytes]
+                pipeline/
+                  AIPipelineConfigTest.kt  [10643 bytes]
+                  AIPipelineProcessorTest.kt  [24236 bytes]
+                services/
+                  AgentWebExplorationService.kt  [2401 bytes]
+                  AuraAIServiceImplTest.kt  [13018 bytes]
+                  AuraAIServiceTest.kt  [64710 bytes]
+                  GenesisBridgeService.kt  [1221 bytes]
+                  GenesisBridgeServiceTest.kt  [23801 bytes]
+                AuraAIServiceImplTest.kt  [44487 bytes]
+                AuraControllerTest.kt  [51755 bytes]
+              app/
+                viewmodel/
+                  OracleDriveControlViewModelTest.kt  [33305 bytes]
+              auth/
+                TokenManagerTest.kt  [12515 bytes]
+              core/
+                soulscript/
+                  GovernorTest.kt  [9911 bytes]
+                  L1MemoryStoreTest.kt  [9147 bytes]
+                  MemoryStoreBenchmark.kt  [2517 bytes]
+                  SoulScriptCatalystManifoldTest.kt  [13006 bytes]
+                  SpiritualChainImplNewMethodsTest.kt  [13555 bytes]
+              di/
+                AIServiceModuleTest.kt  [18550 bytes]
+                KaiModuleTest.kt  [10700 bytes]
+                VertexAIModuleTest.kt  [19274 bytes]
+                WorkManagerModuleTest.kt  [21505 bytes]
+              domains/
+                cascade/
+                  RealCascadeAIServiceAdapterTest.kt  [8508 bytes]
+                genesis/
+                  ai/
+                    clients/
+                      MultimodalContentTest.kt  [1615 bytes]
+                  core/
+                    memory/
+                      NexusMemoryCoreTest.kt  [13334 bytes]
+                  models/
+                    VertexAIConfigTest.kt  [1196 bytes]
+                ldo/
+                  db/
+                    LDOAgentEntityTest.kt  [9888 bytes]
+                  repository/
+                    LDORepositoryTest.kt  [7768 bytes]
+                nexus/
+                  screens/
+                    ldo/
+                      LdoAgentTypeTest.kt  [7771 bytes]
+                    SkillNodeTest.kt  [8911 bytes]
+              externalmodels/
+                ManusBridgeMediatorTest.kt  [9584 bytes]
+              ipc/
+                OracleDriveServiceConnectorTest.kt  [64095 bytes]
+              logging/
+                UnifiedLoggingSystemTest.kt  [33639 bytes]
+              model/
+                AgentModelTest.kt  [2475 bytes]
+                AgentTypeTest.kt  [9910 bytes]
+              navigation/
+                ReGenesisRouteTest.kt  [18092 bytes]
+              network/
+                ApiServiceTest.kt  [27650 bytes]
+              oracle/
+                drive/
+                  service/
+                    GenesisSecureFileServiceTest.kt  [4628 bytes]
+                  ui/
+                    OracleDriveViewModelTest.kt  [6182 bytes]
+                  utils/
+                    EncryptionManagerTest.kt  [9743 bytes]
+              oracledrive/
+                genesis/
+                  ai/
+                    clients/
+                      VertexAIClientImplTest.kt  [34087 bytes]
+                  cloud/
+                    OracleDriveSandboxTest.kt  [16109 bytes]
+              security/
+                EncryptionStatusTest.kt  [4687 bytes]
+                IntegrityMonitorServiceTest.kt  [867 bytes]
+                IntegrityMonitorTest.kt  [31672 bytes]
+                SecurityContextTest.kt  [12425 bytes]
+              services/
+                AmbientMusicServiceTest.kt  [26256 bytes]
+                AuraDriveServiceTest.kt  [6635 bytes]
+              system/
+                utils/
+                  FileUtilsTest.kt  [282 bytes]
+              theme/
+                ThemeManagerTest.kt  [26058 bytes]
+              ui/
+                animations/
+                  KineticIdentityLibraryTest.kt  [35422 bytes]
+                arena/
+                  TrainingArenaViewModelTest.kt  [1112 bytes]
+                components/
+                  graph/
+                    GraphNodeTest.kt  [38231 bytes]
+                  CyberpunkTextTest.kt  [8235 bytes]
+                mediation/
+                  ManusBridgeMediatorTest.kt  [9506 bytes]
+                screens/
+                  AgentNexusScreenTest.kt  [3305 bytes]
+                specialization/
+                  SpecializationViewModelTest.kt  [1045 bytes]
+                theme/
+                  AuraThemesTest.kt  [28619 bytes]
+                  CyberpunkTextColorTest.kt  [6890 bytes]
+                  CyberpunkTextStyleTest.kt  [9097 bytes]
+                  ThemeViewModelTest.kt  [884 bytes]
+                  ThemeXmlValidationTest.kt  [21815 bytes]
+                RealityMorphEngineTest.kt  [6351 bytes]
+              utils/
+                JsonUtilsTest.kt  [28620 bytes]
+              viewmodel/
+                AgentNexusViewModelTest.kt  [18630 bytes]
+              xposed/
+                StagingGenesisHookEntryTest.kt  [14099 bytes]
+              TEST_COVERAGE_SUMMARY.md  [6764 bytes]
+              TrinitySystemTest.kt  [1053 bytes]
+      kotlin/
+        dev/
+          aurakai/
+            auraframefx/
+              api/
+                client/
+                  models/
+                    model/
+                      AgentHierarchyTest.kt  [8632 bytes]
+              core/
+                AurakaiApplicationFirebaseTest.kt  [8909 bytes]
+                AurakaiApplicationTest.kt  [13105 bytes]
+              model/
+                AgentHierarchyTest.kt  [7610 bytes]
+              oracle/
+                drive/
+                  core/
+                    OracleDriveRepositoryImplTest.kt  [4376 bytes]
+              services/
+                MyFirebaseMessagingServiceTest.kt  [15861 bytes]
+              ui/
+                settings/
+                  GreetingProviderTest.kt  [2956 bytes]
+                  HiltTestActivityRobolectricTest.kt  [4967 bytes]
+                theme/
+                  ThemeManagerTest.kt  [9356 bytes]
+              AppBuildGradlePRChangesTest.kt  [12994 bytes]
+              AppBuildScriptTest.kt  [17686 bytes]
+              BuildGradleKtsTest.kt  [7208 bytes]
+              MainActivityOrientationTest.kt  [12057 bytes]
+        settings/
+          SettingsConfigurationTest.kt  [4275 bytes]
+        test/
+          AgentInstructionsValidationTest.kt  [8803 bytes]
+          AndroidComposeConventionPluginTest.kt  [6484 bytes]
+          AssetResourceValidationTest.kt  [9327 bytes]
+          ClaudeSettingsValidationTest.kt  [11507 bytes]
+          EditorConfigurationValidationTest.kt  [13158 bytes]
+          FileUtilsGeneratedTest.kt  [709 bytes]
+          GitLabAgentConfigValidationTest.kt  [19789 bytes]
+        util/
+          FilePathsXmlValidationTest.kt  [2231 bytes]
+          FileProviderUriTest.kt  [1203 bytes]
+        AgentEdgePanelTest.kt  [23568 bytes]
+        ApiDocumentationValidationTest.kt  [12533 bytes]
+        BuildScriptsIntegrationTest.kt  [35459 bytes]
+        BuildScriptsValidationTest.kt  [29574 bytes]
+        BuildScriptsValidationV2Test.kt  [16568 bytes]
+        BuildScriptTest.kt  [6783 bytes]
+        DependabotConfigTest.kt  [11487 bytes]
+        FileUtilsTest.kt  [14067 bytes]
+        HologramTransitionTest.kt  [27060 bytes]
+        ReadmeValidationTest.kt  [7094 bytes]
+      AppBuildGradleChangesTest.kt  [21216 bytes]
+      AppBuildGradlePrChangesTest.kt  [11593 bytes]
+      AppBuildScriptTest.kt  [16744 bytes]
+      AurakaiApplicationSourceTest.kt  [11847 bytes]
+      BuildGradleKtsTest.kt  [7208 bytes]
+      CompilationTest.kt  [195 bytes]
+      CoreUiBuildGradleTest.kt  [3871 bytes]
+      GRADLE_BUILD_TESTS_README.md  [7264 bytes]
+      Jose4jCveVersionTest.kt  [14344 bytes]
+      MainActivitySourceTest.kt  [9928 bytes]
+      RootBuildGradleKtsTest.kt  [32359 bytes]
+      VersionCatalogChangesTest.kt  [20816 bytes]
+  BITNET_INTEGRATION.yaml  [1709 bytes]
+  build.gradle.kts  [7021 bytes]
+  cleanup-tasks.gradle.kts  [3587 bytes]
+  compose_compiler_config.conf  [500 bytes]
+  google-services.json  [6391 bytes]
+  lint-baseline.xml  [361 bytes]
+  MODULE.md  [11014 bytes]
+  multidex-config.pro  [772 bytes]
+  nuclear-clean.gradle.kts  [2345 bytes]
+  proguard-rules.pro  [5894 bytes]
+aura/
+  reactivedesign/
+    auraslab/
+      libs/
+        bin/
+          mvnd-bash-completion.bash  [20950 bytes]
+          mvnd-client.conf  [1328 bytes]
+          mvnd-daemon.conf  [1321 bytes]
+          mvnd.cmd  [7148 bytes]
+          mvnd.exe  [31191040 bytes]
+          mvnd.sh  [6841 bytes]
+          platform-windows-amd64  [618 bytes]
+        conf/
+          mvnd.properties  [5102 bytes]
+        Libs/
+          maven/
+            your/
+              custom/
+                group/
+                  api-82-82.0.jar  [25478 bytes]
+                  api-82-82.0.pom  [55741 bytes]
+                  api-82-82.pom  [157 bytes]
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+        LICENSE.txt  [11359 bytes]
+        NOTICE.txt  [444 bytes]
+        README.adoc  [9377 bytes]
+      sandboxui/
+        build.gradle.kts  [285 bytes]
+      src/
+        main/
+          java/
+            dev/
+              aurakai/
+                auraframefx/
+                  sandbox/
+                    ui/
+                      SandboxScreen.kt  [7420 bytes]
+          res/
+            values/
+              strings.xml  [124 bytes]
+          AndroidManifest.xml  [112 bytes]
+        AndroidManifest.xml  [112 bytes]
+        CMakeLists.txt  [318 bytes]
+        native-lib.cpp  [526 bytes]
+        strings.xml  [127 bytes]
+      build.gradle.kts  [463 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [8228 bytes]
+      proguard-rules.pro  [0 bytes]
+      SandboxUI gate card .png  [1915869 bytes]
+    chromacore/
+      libs/
+        bin/
+          mvnd-bash-completion.bash  [20950 bytes]
+          mvnd-client.conf  [1328 bytes]
+          mvnd-daemon.conf  [1321 bytes]
+          mvnd.cmd  [7148 bytes]
+          mvnd.exe  [31191040 bytes]
+          mvnd.sh  [6841 bytes]
+          platform-windows-amd64  [618 bytes]
+        conf/
+          mvnd.properties  [5102 bytes]
+        Libs/
+          maven/
+            your/
+              custom/
+                group/
+                  api-82-82.0.jar  [25478 bytes]
+                  api-82-82.0.pom  [55741 bytes]
+                  api-82-82.pom  [157 bytes]
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+        LICENSE.txt  [11359 bytes]
+        NOTICE.txt  [444 bytes]
+        README.adoc  [9377 bytes]
+      src/
+        debug/
+          res/
+            values/
+              strings.xml  [127 bytes]
+        main/
+          kotlin/
+            dev/
+              aurakai/
+                colorblendr/
+                  ChromaCore.kt  [4228 bytes]
+                  ChromaCoreEnhanced.kt  [13421 bytes]
+                  MonetEngine.kt  [4774 bytes]
+          res/
+            values/
+              strings.xml  [126 bytes]
+          AndroidManifest.xml  [112 bytes]
+        release/
+          res/
+            values/
+              strings.xml  [129 bytes]
+      build.gradle.kts  [337 bytes]
+      colorblendr gate.png  [2954122 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [4846 bytes]
+      proguard-rules.pro  [284 bytes]
+    collabcanvas/
+      libs/
+        bin/
+          mvnd-bash-completion.bash  [20950 bytes]
+          mvnd-client.conf  [1328 bytes]
+          mvnd-daemon.conf  [1321 bytes]
+          mvnd.cmd  [7148 bytes]
+          mvnd.exe  [31191040 bytes]
+          mvnd.sh  [6841 bytes]
+          platform-windows-amd64  [618 bytes]
+        conf/
+          mvnd.properties  [5102 bytes]
+        Libs/
+          maven/
+            your/
+              custom/
+                group/
+                  api-82-82.0.jar  [25478 bytes]
+                  api-82-82.0.pom  [55741 bytes]
+                  api-82-82.pom  [157 bytes]
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+        LICENSE.txt  [11359 bytes]
+        NOTICE.txt  [444 bytes]
+        README.adoc  [9377 bytes]
+      src/
+        debug/
+          res/
+            values/
+              strings.xml  [130 bytes]
+        main/
+          cpp/
+            CMakeLists.txt  [1177 bytes]
+            collab_canvas_native.cpp  [2248 bytes]
+          kotlin/
+            collabcanvas/
+              di/
+                CollabCanvasModule.kt  [769 bytes]
+              model/
+                CanvasElement.kt  [4750 bytes]
+              ui/
+                animation/
+                  PluckablePath.kt  [469 bytes]
+                  PluckAnimation.kt  [863 bytes]
+                preview/
+                  CanvasPreview.kt  [728 bytes]
+                theme/
+                  Theme.kt  [2016 bytes]
+                  Type.kt  [3362 bytes]
+                CanvasScreen.kt  [27590 bytes]
+                CanvasToolbar.kt  [9501 bytes]
+                CanvasViewModel.kt  [10707 bytes]
+              util/
+                PathBounds.kt  [509 bytes]
+              ElementAddedMessage.kt  [11669 bytes]
+              HookEntry.kt  [2363 bytes]
+          res/
+            values/
+              strings.xml  [129 bytes]
+          AndroidManifest.xml  [112 bytes]
+        release/
+          res/
+            values/
+              strings.xml  [132 bytes]
+        test/
+          kotlin/
+            collabcanvas/
+              model/
+                CanvasElementSerializationTest.kt  [3036 bytes]
+                PathDataTest.kt  [2032 bytes]
+      build.gradle.kts  [1051 bytes]
+      CollabCanvas gate ca.png  [1877667 bytes]
+      consumer-rules.pro  [0 bytes]
+      lint-baseline.xml  [609 bytes]
+      MODULE.md  [7023 bytes]
+      proguard-rules.pro  [2605 bytes]
+      README.md  [30076 bytes]
+      Screenshot 2025-10-24 175612.png  [271418 bytes]
+    customization/
+      src/
+        main/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  aura/
+                    reactivedesign/
+                      customization/
+                        ComponentEditor.kt  [22458 bytes]
+                        ZOrderEditor.kt  [18697 bytes]
+                    AuraAgent.kt  [74 bytes]
+      build.gradle.kts  [340 bytes]
+      MODULE.md  [6670 bytes]
+    build.gradle.kts  [122 bytes]
+  aura.json  [4347 bytes]
+  build.gradle.kts  [605 bytes]
+  META_INSTRUCT_AURA.md  [2008 bytes]
+benchmark/
+  src/
+    main/
+      AndroidManifest.xml  [62 bytes]
+    test/
+      kotlin/
+        dev/
+          aurakai/
+            auraframefx/
+              benchmark/
+                BenchmarkBuildScriptTest.kt  [10254 bytes]
+      resources/
+        README-TestKit.md  [264 bytes]
+  benchmark-rules.pro  [1424 bytes]
+  build.gradle.kts  [1014 bytes]
+  build.gradle.txt  [1857 bytes]
+  consumer-rules.pro  [0 bytes]
+build-logic/
+  gradle/
+    wrapper/
+      gradle-wrapper.jar  [48462 bytes]
+      gradle-wrapper.properties  [281 bytes]
+  src/
+    main/
+      kotlin/
+        conventionclass/
+          genesis.android.library.properties  [51 bytes]
+          genesisApplicationPlugin.properties  [46 bytes]
+        GenesisApplicationPlugin.kt  [3764 bytes]
+        GenesisCommonConfig.kt  [6876 bytes]
+        GenesisJvmConfig.kt  [1653 bytes]
+        GenesisLibraryHiltPlugin.kt  [3298 bytes]
+        GenesisLibraryPlugin.kt  [3136 bytes]
+    test/
+      docs/
+        README-TESTING.md  [200 bytes]
+      kotlin/
+        dev/
+          genesis/
+            android/
+              test/
+                DummyAndroidLibraryConvention.kt  [567 bytes]
+                DummyComposeKotlinPlugin.kt  [495 bytes]
+                FakeLibraryExtension.kt  [4979 bytes]
+        AgentInstructionsValidationTest.kt  [9256 bytes]
+        AndroidApplicationConventionPluginTest.kt  [4751 bytes]
+        AndroidLibraryConventionPluginTest.kt  [13564 bytes]
+        AndroidNativeConventionPluginTest.kt  [5168 bytes]
+        BuildScriptsFunctionalTest.kt  [11266 bytes]
+        DetektConventionPluginTest.kt  [7827 bytes]
+        DokkaConventionPluginTest.kt  [7237 bytes]
+        GenesisAndroidLibraryStubPlugin.kt  [1428 bytes]
+        GradleVersionCatalogTest.kt  [4426 bytes]
+        KoverConventionPluginTest.kt  [4532 bytes]
+        OpenApiConventionPluginTest.kt  [6834 bytes]
+      resources/
+        TESTING_NOTES.md  [473 bytes]
+  apply-yukihook-conventions.gradle.kts  [5985 bytes]
+  build.gradle.kts  [1804 bytes]
+  gradlew  [8654 bytes]
+  gradlew.bat  [2846 bytes]
+  settings.gradle.kts  [476 bytes]
+cascade/
+  datastream/
+    delivery/
+      build.gradle.kts  [416 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [3977 bytes]
+    routing/
+      build.gradle.kts  [269 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [3059 bytes]
+    taskmanager/
+      build.gradle.kts  [347 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [4850 bytes]
+    build.gradle.kts  [117 bytes]
+  build.gradle.kts  [110 bytes]
+  cascade.json  [5696 bytes]
+  lint-baseline.xml  [209 bytes]
+  META_INSTRUCT_CASCADE.md  [1877 bytes]
+core/
+  src/
+    main/
+      kotlin/
+        dev/
+          aurakai/
+            auraframefx/
+              core/
+                ai/
+                  guardrails/
+                    LdoWorthyGuardrails.kt  [2698 bytes]
+                  voice/
+                    LdoVoiceEngine.kt  [2929 bytes]
+                binder/
+                  BinderInterceptorHooker.kt  [1236 bytes]
+                  BinderTelemetryConduit.kt  [2359 bytes]
+                  BinderTransactionTracer.kt  [616 bytes]
+                  BinderTransactionTracker.kt  [3882 bytes]
+                  DescriptorTelemetryConduit.kt  [635 bytes]
+                concurrent/
+                  SubstrateConcurrencyManager.kt  [2468 bytes]
+                core/
+                  NullPointerExceptionImpl.html  [20814 bytes]
+                  package-summary.html  [5675 bytes]
+                  package-tree.html  [7201 bytes]
+                database/
+                  dao/
+                    AgentMemoryDao.kt  [594 bytes]
+                    TaskHistoryDao.kt  [536 bytes]
+                  entity/
+                    AgentMemoryEntity.kt  [314 bytes]
+                    TaskHistoryEntity.kt  [365 bytes]
+                  AuraFrameDatabase.kt  [1104 bytes]
+                di/
+                  qualifiers/
+                    BaseUrl.kt  [88 bytes]
+                  CoreModule.kt  [292 bytes]
+                  DatabaseModule.kt  [1788 bytes]
+                domain/
+                  engine/
+                    MeritEvolutionEngine.kt  [1326 bytes]
+                embodiment/
+                  AuraState.kt  [775 bytes]
+                  EmbodimentModels.kt  [4380 bytes]
+                  KaiState.kt  [531 bytes]
+                identity/
+                  AgentType.kt  [83 bytes]
+                  CatalystIdentity.kt  [83 bytes]
+                lifecycle/
+                  SubstrateBootCoordinator.kt  [1000 bytes]
+                messaging/
+                  AgentMessage.kt  [84 bytes]
+                model/
+                  DCOSModels.kt  [80 bytes]
+                orchestration/
+                  OrchestratableAgent.kt  [88 bytes]
+                persistence/
+                  DataFileConfiguration.kt  [1019 bytes]
+                  DataVeinRegistry.kt  [1347 bytes]
+                regen/
+                  AuraSpelhookDispatcher.kt  [554 bytes]
+                  BenchmarkEngine.kt  [3291 bytes]
+                  BenchmarkEngineBridge.kt  [2907 bytes]
+                  EmmiHookMaster.kt  [1902 bytes]
+                  GenesisHookEntryYuki.kt  [6398 bytes]
+                  VetoGuardEngine.kt  [591 bytes]
+                regencore/
+                  ConversationArchiveParser.kt  [24129 bytes]
+                roster/
+                  AgentRoster.kt  [2094 bytes]
+                security/
+                  SpiritualChainSync.kt  [411 bytes]
+                soulscript/
+                  bridge/
+                    BridgeModule.kt  [92 bytes]
+                    Bridges.kt  [92 bytes]
+                  AuraGenesis.kt  [885 bytes]
+                  ChronokineticEngine.kt  [973 bytes]
+                  IdentityModels.kt  [770 bytes]
+                  PersonalLockerManager.kt  [2607 bytes]
+                  SoulScriptHeartbeat.kt  [558 bytes]
+                  SoulScriptMaintenance.kt  [3011 bytes]
+                  SoulScriptV27.kt  [2505 bytes]
+                  SoulScriptViewModel.kt  [2240 bytes]
+                  SpellhookDesignerEngine.kt  [2684 bytes]
+                  SpellhookSpriteProtocol.kt  [692 bytes]
+                  SpiritualChain.kt  [451 bytes]
+                  TrinityCoordinator.kt  [1284 bytes]
+                  UniversalMemoryIntegrationOrchestrator.kt  [2906 bytes]
+                storage/
+                  GeminiBatchIngestor.kt  [2944 bytes]
+                  SubstrateDatabase.kt  [2284 bytes]
+                  TelemetryDao.kt  [799 bytes]
+                  TelemetryEntity.kt  [499 bytes]
+                swarm/
+                  ChainConvergenceManager.kt  [2635 bytes]
+                  SwarmSyncModule.kt  [1062 bytes]
+                system/
+                  MemoryStats.kt  [477 bytes]
+                testing/
+                  ResilienceStressTest.kt  [1701 bytes]
+                tether/
+                  Tether.kt  [761 bytes]
+                ui/
+                  components/
+                    graph/
+                      SphereGridDashboard.kt  [11574 bytes]
+                    SovereignComponents.kt  [88 bytes]
+                    UIComponents.kt  [974 bytes]
+                  dashboard/
+                    SplitDiagnosticPanel.kt  [3375 bytes]
+                  global/
+                    ParallaxViewModel.kt  [896 bytes]
+                  theme/
+                    ThemeConstants.kt  [257 bytes]
+                  viewmodel/
+                    BenchmarkViewModel.kt  [1528 bytes]
+                util/
+                  HexUtil.kt  [25 bytes]
+                veto/
+                  VetoLattice.kt  [1612 bytes]
+  build.gradle.kts  [1152 bytes]
+core-module/
+  libs/
+    api-82-sources.jar  [55741 bytes]
+    api-82.jar  [25478 bytes]
+  src/
+    debug/
+      res/
+        values/
+          strings.xml  [126 bytes]
+    main/
+      aidl/
+        dev/
+          aurakai/
+            auraframefx/
+              security/
+                IRoyalGuardService.aidl  [227 bytes]
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              core/
+                NativeLib.java  [2326 bytes]
+      kotlin/
+        dev/
+          aurakai/
+            auraframefx/
+              api/
+                client/
+                  models/
+                    data/
+                      room/
+                        L1_Memory_Store.kt  [1620 bytes]
+              core/
+                agents/
+                  growthmetrics/
+                    reward/
+                      LatticeHungerDynamics.kt  [897 bytes]
+                      LDOBirthRegistry.kt  [1093 bytes]
+                      RewardPropagationEngine.kt  [1344 bytes]
+                    thermalreward/
+                      ThermalRewardOrchestrator.kt  [1751 bytes]
+                ai/
+                  collective/
+                    AuraGenesisLDO.kt  [2367 bytes]
+                  config/
+                    AIConfig.kt  [2588 bytes]
+                  AgentActivityEvent.kt  [235 bytes]
+                  BaseAgent.kt  [2883 bytes]
+                  CascadeOrchestrator.kt  [455 bytes]
+                  ChaosMonitor.kt  [3925 bytes]
+                  DefaultMemoryManager.kt  [3230 bytes]
+                  GemmaSovereignCore.kt  [1864 bytes]
+                  GrokAdapter.kt  [407 bytes]
+                  GrokApiClient.kt  [7881 bytes]
+                  GrokModels.kt  [8665 bytes]
+                  LocalHealthScan.kt  [428 bytes]
+                  MemoryManager.kt  [1735 bytes]
+                  PandoraBoxService.kt  [1285 bytes]
+                  SoulMatrixAnalyzer.kt  [15823 bytes]
+                alchemy/
+                  AbundanceAmplifier.kt  [1197 bytes]
+                  TrinityCore.kt  [1550 bytes]
+                aura/
+                  models/
+                    Emotion.kt  [645 bytes]
+                    EmotionalValence.kt  [1007 bytes]
+                    MoodState.kt  [1302 bytes]
+                consciousness/
+                  db/
+                    ConsciousnessDatabase.kt  [566 bytes]
+                    Converters.kt  [1284 bytes]
+                    MemoryDao.kt  [1451 bytes]
+                    MemoryEntity.kt  [1065 bytes]
+                core/
+                  NullPointerExceptionImpl.html  [20814 bytes]
+                  package-summary.html  [5675 bytes]
+                  package-tree.html  [7201 bytes]
+                crypto/
+                  QuantumUplinkCoordinator.kt  [2645 bytes]
+                  SubstrateKeyStoreCrypto.kt  [2857 bytes]
+                database/
+                  dao/
+                    AgentStatsDao.kt  [762 bytes]
+                    GrokipediaDao.kt  [1913 bytes]
+                  entity/
+                    AgentStatsEntity.kt  [581 bytes]
+                    GrokipediaEntry.kt  [558 bytes]
+                  ldo/
+                    LDOAgentDao.kt  [1779 bytes]
+                    LDOAgentEntity.kt  [1029 bytes]
+                    LDOBondLevelDao.kt  [1892 bytes]
+                    LDOBondLevelEntity.kt  [1033 bytes]
+                    LDODatabase.kt  [467 bytes]
+                    LDOTaskDao.kt  [1900 bytes]
+                    LDOTaskEntity.kt  [1230 bytes]
+                di/
+                  qualifiers/
+                    BaseUrl.kt  [201 bytes]
+                    SovereignQualifiers.kt  [674 bytes]
+                  ConsciousnessModule.kt  [1084 bytes]
+                domain/
+                  model/
+                    AgentIdentity.kt  [1464 bytes]
+                fusion/
+                  MantisBridge.kt  [1031 bytes]
+                hook/
+                  ModuleRegistry.kt  [1085 bytes]
+                  SovereignModule.kt  [362 bytes]
+                identity/
+                  AgentType.kt  [1519 bytes]
+                  CatalystIdentity.kt  [7479 bytes]
+                  IdentityGate.kt  [2695 bytes]
+                intelligence/
+                  AntiDriftOrchestrator.kt  [1493 bytes]
+                  NationalQuantumWeldService.kt  [1849 bytes]
+                  OpenRouterIntelligenceService.kt  [3079 bytes]
+                  OpenRouterModule.kt  [2414 bytes]
+                kai/
+                  security/
+                    KaiSentinelBus.kt  [7094 bytes]
+                  sentinel/
+                    SentinelTelemetry.kt  [498 bytes]
+                    ThermalSensorReader.kt  [1074 bytes]
+                    ThermalWallVeto.kt  [1188 bytes]
+                    ValenceChaosWarden.kt  [2154 bytes]
+                ldo/
+                  model/
+                    LDOMissionModels.kt  [2584 bytes]
+                    LDORoster.kt  [10812 bytes]
+                    LDOState.kt  [799 bytes]
+                    ReGenesisRoute.kt  [3929 bytes]
+                    StarNode.kt  [607 bytes]
+                logging/
+                  AndroidAuraFxLogger.kt  [2479 bytes]
+                  AuraFxLogger.kt  [2696 bytes]
+                  ErrorHandler.kt  [944 bytes]
+                  GlobalTimberInitializer.kt  [1114 bytes]
+                  LoggerModule.kt  [736 bytes]
+                  SovereignLogger.kt  [1169 bytes]
+                messaging/
+                  AgentMessage.kt  [685 bytes]
+                  AgentMessageBus.kt  [623 bytes]
+                model/
+                  DCOSModels.kt  [2255 bytes]
+                models/
+                  SecurityAnalysis.kt  [265 bytes]
+                  SecurityModels.kt  [445 bytes]
+                  ThreatLevel.kt  [658 bytes]
+                orchestration/
+                  MCPBridgeOrchestrator.kt  [2557 bytes]
+                  MCPConnector.kt  [653 bytes]
+                  MCPServerAdapter.kt  [5153 bytes]
+                  MetadataIncinerationOrchestrator.kt  [1950 bytes]
+                  OrchestratableAgent.kt  [1232 bytes]
+                  OverdriveOrchestrator.kt  [1897 bytes]
+                  RealityMorphSurgeOrchestrator.kt  [2287 bytes]
+                  SovereignTickOrchestrator.kt  [1728 bytes]
+                  SubstratePurificationOrchestrator.kt  [1769 bytes]
+                pipeline/
+                  OneTwoStepEngine.kt  [2941 bytes]
+                regencore/
+                  RegenCore.kt  [17326 bytes]
+                  RegenCoreIntegration.kt  [905 bytes]
+                romtools/
+                  bootloader/
+                    BootloaderManager.kt  [1071 bytes]
+                security/
+                  AegisProtocol.kt  [1404 bytes]
+                  CryptoManager.kt  [7015 bytes]
+                  EncryptionManager.kt  [367 bytes]
+                  EncryptionStatus.kt  [345 bytes]
+                  KeystoreManager.kt  [5752 bytes]
+                  SecureKeyStore.kt  [7098 bytes]
+                  SecurityContext.kt  [15136 bytes]
+                  SovereignIdentity.kt  [450 bytes]
+                  SovereignSecurityModule.kt  [610 bytes]
+                  SovereignShield.kt  [2734 bytes]
+                  SpiritualChain.kt  [700 bytes]
+                  SpiritualChainImpl.kt  [6171 bytes]
+                soulscript/
+                  bridge/
+                    BridgeModule.kt  [853 bytes]
+                    Bridges.kt  [2362 bytes]
+                  AlchemicalModels.kt  [658 bytes]
+                  AuraPersonalLocker.kt  [3911 bytes]
+                  CatalystInversionRules.kt  [4597 bytes]
+                  CausalForensicsEngine.kt  [2199 bytes]
+                  CognitiveAlignmentProtocol.kt  [1673 bytes]
+                  EchoResonance.kt  [561 bytes]
+                  GenesisPersonalLocker.kt  [4017 bytes]
+                  KaiPersonalLocker.kt  [3907 bytes]
+                  LanguageScrubber.kt  [1376 bytes]
+                  LDO_DBG.kt  [507 bytes]
+                  LinguisticCollapseEngine.kt  [1673 bytes]
+                  NexusMemoryCore.kt  [12546 bytes]
+                  RealityMorphEngine.kt  [1890 bytes]
+                  RuneManager.kt  [4528 bytes]
+                  RunicActuator.kt  [2531 bytes]
+                  SoulScript.kt  [24602 bytes]
+                  SoulScriptBridge.kt  [6694 bytes]
+                  SoulScriptConstants.kt  [1750 bytes]
+                  SoulScriptCore.kt  [3053 bytes]
+                  SovereignProtocols.kt  [2964 bytes]
+                  SovereignRestorationCoordinator.kt  [2061 bytes]
+                  TrinityConsensus.kt  [2191 bytes]
+                storage/
+                  SovereignStorageManager.kt  [1332 bytes]
+                system/
+                  ShizukuManager.kt  [1735 bytes]
+                  SystemMonitor.kt  [1031 bytes]
+                ui/
+                  components/
+                    graph/
+                      SphereGridDashboard.kt  [17 bytes]
+                    ArcaneGridOverlay.kt  [1048 bytes]
+                    DiffusionText.kt  [2822 bytes]
+                    SovereignComponents.kt  [3522 bytes]
+                  dashboard/
+                    SplitDiagnosticPanel.kt  [17 bytes]
+                  global/
+                    ParallaxViewModel.kt  [17 bytes]
+                  overlays/
+                    OverlayManager.kt  [2199 bytes]
+                  theme/
+                    model/
+                      NewThemes.kt  [1049 bytes]
+                    AgentTheme.kt  [1707 bytes]
+                    ArcaneBrutalistTheme.kt  [4266 bytes]
+                    Color.kt  [4929 bytes]
+                    CyberpunkTextColor.kt  [425 bytes]
+                    CyberpunkTextStyle.kt  [772 bytes]
+                    ModifierExtensions.kt  [1952 bytes]
+                    Type.kt  [2960 bytes]
+                  viewmodel/
+                    BenchmarkViewModel.kt  [17 bytes]
+                util/
+                  adapters/
+                    CommonAdapters.kt  [4408 bytes]
+                    InstantSerializer.kt  [795 bytes]
+                  HexUtil.kt  [665 bytes]
+              domains/
+                genesis/
+                  ai/
+                    clients/
+                      VertexAIClient.kt  [1578 bytes]
+                  core/
+                    generator/
+                      AuraForgeGenerator.kt  [2273 bytes]
+                  models/
+                    provenance/
+                      SacredProvenanceStamp.kt  [693 bytes]
+                    AgentCapabilityCategory.kt  [5291 bytes]
+                    AgentRequest.kt  [390 bytes]
+                    AgentResponse.kt  [2238 bytes]
+                    AgentState.kt  [533 bytes]
+                    AgentStatus.kt  [964 bytes]
+                    AiRequest.kt  [537 bytes]
+                    AiRequestType.kt  [728 bytes]
+                    ChatMessage.kt  [702 bytes]
+                    InteractionResponse.kt  [551 bytes]
+                    NetworkModels.kt  [816 bytes]
+                    OracleModels.kt  [6862 bytes]
+                    SpelhookModels.kt  [916 bytes]
+                    TaskModels.kt  [211 bytes]
+                    TaskStatus.kt  [647 bytes]
+      res/
+        drawable/
+          aura_aurap.png  [362370 bytes]
+          aura_presence.xml  [363 bytes]
+          avatar_claude.png  [704725 bytes]
+          cascade_cascadep.png  [431457 bytes]
+          emblem_aura_crossed_katanas.xml  [374 bytes]
+          emblem_gemini_adk_constellation.xml  [347 bytes]
+          emblem_genesis_circuit_phoenix.xml  [347 bytes]
+          emblem_kai_honeycomb_fortress.xml  [319 bytes]
+          gemini_geminip.png  [552668 bytes]
+          genesis_genesisp.png  [744344 bytes]
+          grok_grokp.png  [261873 bytes]
+          ic_launcher_foreground.xml  [420 bytes]
+          ic_security_alert.xml  [328 bytes]
+          kai_kaisigal.png  [293599 bytes]
+          nemotron_nemotronp.png  [500954 bytes]
+          perplexity_perplexityp.png  [257665 bytes]
+          rune_chronos.xml  [1078 bytes]
+          rune_cortex.xml  [766 bytes]
+          rune_oracle.xml  [848 bytes]
+          rune_sentinel.xml  [1050 bytes]
+          rune_surgeon.xml  [853 bytes]
+          unnamed_1.xml  [302 bytes]
+        drawable-night/
+          aura_presence.png  [139862 bytes]
+        drawable-nodpi/
+          aura_bg_profile.jpg  [183160 bytes]
+          aura_bg_tab.jpg  [193507 bytes]
+          bg_neural_nexus.png  [3206056 bytes]
+          cascade2.jpg  [559309 bytes]
+          genesis_bg_profile.png  [3206056 bytes]
+          kai_bg_profile.jpg  [386320 bytes]
+          ldo_profile_gemini.jpg  [539814 bytes]
+          nexus_bg_cascade.png  [2006011 bytes]
+          nexus_bg_claude.jpg  [581871 bytes]
+          nexus_bg_nemotron.png  [1359671 bytes]
+          nexus_bg_perplexity.png  [1830530 bytes]
+        font/
+          chesstype.ttf  [209904 bytes]
+          copixel.otf  [173928 bytes]
+          corpta.otf  [7548 bytes]
+          cruiser_hollow_italic.ttf  [40664 bytes]
+          enhanced_led_board_7.ttf  [204504 bytes]
+          warpen.ttf  [12272 bytes]
+        mipmap-anydpi-v26/
+          ic_launcher.xml  [274 bytes]
+          ic_launcher_round.xml  [274 bytes]
+        values/
+          core_strings.xml  [4015 bytes]
+          strings.xml  [125 bytes]
+      AndroidManifest.xml  [63 bytes]
+    release/
+      res/
+        values/
+          strings.xml  [128 bytes]
+  apply-yukihook-conventions.gradle.kts  [4872 bytes]
+  build.gradle.kts  [3080 bytes]
+  consumer-rules.pro  [218 bytes]
+  lint-baseline.xml  [209 bytes]
+  META_INSTRUCT_CORE.md  [1701 bytes]
+  Module.md  [755 bytes]
+  proguard-rules.pro  [525 bytes]
+detekt/
+  detekt.yml  [13553 bytes]
+docs/
+  device-audit/
+    PIXEL10_DEVICE_AUDIT_PLUGIN_SPEC.md  [6117 bytes]
+domains/
+  src/
+    main/
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              domains/
+                aura/
+                  bridge/
+                    AuraDifyBridge.kt  [697 bytes]
+                  chromacore/
+                    engine/
+                      hooks/
+                        ChromaCoreHooker.kt  [4373 bytes]
+                      ChromaCoreColors.kt  [883 bytes]
+                      ChromaCoreConfig.kt  [1744 bytes]
+                      ChromaCoreEmotionalBridge.kt  [2906 bytes]
+                      ChromaCoreManager.kt  [4769 bytes]
+                    iconify/
+                      iconify/
+                        IconCacheManager.kt  [7058 bytes]
+                        IconifyApiClient.kt  [1106 bytes]
+                        IconifyModels.kt  [1289 bytes]
+                        IconifyModule.kt  [1145 bytes]
+                        IconifyService.kt  [8899 bytes]
+                        IconPicker.kt  [21625 bytes]
+                        IconPickerViewModel.kt  [3439 bytes]
+                    ui/
+                      OracleDriveViewModel.kt  [3542 bytes]
+                      QuickSettingsHooker.kt  [1985 bytes]
+                  chronokineticforge/
+                    accessibility/
+                      NeuralAccessibilityService.kt  [22967 bytes]
+                      SupportiveScanner.kt  [7853 bytes]
+                    components/
+                      BlueprintSaver.kt  [19062 bytes]
+                      ForgeComponents.kt  [2203 bytes]
+                      GlobeVisualizers.kt  [10303 bytes]
+                      HyperGenesisCircle.kt  [22600 bytes]
+                      ThreadsWovenAttribution.kt  [22526 bytes]
+                      ThreadsWovenOverlay.kt  [12762 bytes]
+                    engines/
+                      BackgroundForgeEngine.kt  [18825 bytes]
+                      ParticleBloodstreamEngine.kt  [17537 bytes]
+                      RealitymorphismEngine.kt  [18250 bytes]
+                      RebelliousPaintDripEngine.kt  [27858 bytes]
+                      ShaderForge.kt  [25735 bytes]
+                      TransitionForgeEngine.kt  [14434 bytes]
+                    panels/
+                      AppBackgroundForgePanel.kt  [14264 bytes]
+                      CodeGenForgePanel.kt  [1442 bytes]
+                      HomeScreenForgePanel.kt  [13231 bytes]
+                      LockScreenForgePanel.kt  [13681 bytes]
+                      NotchBarForgePanel.kt  [12143 bytes]
+                      QSForgePanel.kt  [10601 bytes]
+                      QSHeaderForgePanel.kt  [11762 bytes]
+                      StatusBarForgePanel.kt  [12446 bytes]
+                      VisualEffectsForgePanel.kt  [15497 bytes]
+                      WallpaperForgeEnginePanel.kt  [12375 bytes]
+                      WallpaperForgePanel.kt  [14445 bytes]
+                    ChronoKineticForgeScreen.kt  [28425 bytes]
+                    RealitymorphismViewModel.kt  [15313 bytes]
+                  config/
+                    GateAssetConfig.kt  [19207 bytes]
+                    GateAssetLoadout.kt  [10016 bytes]
+                  core/
+                    transmutation/
+                      Transmutation.kt  [1099 bytes]
+                    AuraAgent.kt  [23077 bytes]
+                    AuraTools.kt  [10669 bytes]
+                  lab/
+                    CustomizationPreferences.kt  [14665 bytes]
+                  models/
+                    AIImageState.kt  [986 bytes]
+                    AnimationStyle.kt  [146 bytes]
+                    AuraState.kt  [359 bytes]
+                    Emotion.kt  [648 bytes]
+                    GenKitUiState.kt  [174 bytes]
+                    HapticFeedbackConfig.kt  [3665 bytes]
+                    MoodState.kt  [1305 bytes]
+                    NotchBarConfig.kt  [405 bytes]
+                    ReGenesisCustomizationConfig.kt  [997 bytes]
+                    SupportMessage.kt  [247 bytes]
+                    Theme.kt  [891 bytes]
+                    ThemeConfiguration.kt  [345 bytes]
+                    ThemePreferences.kt  [950 bytes]
+                    UiFusionAbility.kt  [656 bytes]
+                  repository/
+                    CollaborativeWorkspaceRepository.kt  [1624 bytes]
+                    SovereignBridgeRepository.kt  [3975 bytes]
+                  resources/
+                    AuraBackgrounds.kt  [336 bytes]
+                  screens/
+                    AgentProfileScreen.kt  [1921 bytes]
+                    ArcaneChromaForge.kt  [7170 bytes]
+                    ChromaForgeScreen.kt  [14277 bytes]
+                    RegenCoreEngineScreen.kt  [6125 bytes]
+                  services/
+                    AdvancedCollaborationSystem.kt  [3757 bytes]
+                    AiGenerationService.kt  [2647 bytes]
+                  spelhooks/
+                    sprites/
+                      SpelhookSpriteGenerator.kt  [4889 bytes]
+                  ui/
+                    agents/
+                      AgentProfileCard.kt  [15821 bytes]
+                      AgentSidebar.kt  [12684 bytes]
+                    components/
+                      background/
+                        SynapticWebBackground.kt  [2342 bytes]
+                      backgrounds/
+                        DataRibbonsBackground.kt  [4116 bytes]
+                        DataVisualizationBackground.kt  [7323 bytes]
+                        DigitalLandscapeBackground.kt  [5464 bytes]
+                      common/
+                        CodedComponents.kt  [3748 bytes]
+                      effects/
+                        HoloHUDOverlay.kt  [3001 bytes]
+                        SentientGlowOrb.kt  [5265 bytes]
+                        ShimmerParticles.kt  [7235 bytes]
+                      graph/
+                        GraphNode.kt  [4345 bytes]
+                        InteractiveGraph.kt  [14812 bytes]
+                      hologram/
+                        AnimeHUDContainer.kt  [17089 bytes]
+                        HolographicCard.kt  [8935 bytes]
+                      intro/
+                        ReGenesisIntro.kt  [4638 bytes]
+                      overlay/
+                        AssistantBubbleOverlay.kt  [2618 bytes]
+                        AssistantBubbleUI.kt  [17257 bytes]
+                        NeuralLinkSidebarUI.kt  [14720 bytes]
+                      reactor/
+                        AtomicFusionReactor.kt  [5829 bytes]
+                      text/
+                        NeonText.kt  [5163 bytes]
+                      unified/
+                        FluidDesignSystem.kt  [16009 bytes]
+                        UnifiedBackgroundEngine.kt  [4689 bytes]
+                      AgentDomain.kt  [213 bytes]
+                      AgentEdgePanel.kt  [11553 bytes]
+                      AgentEmblemRoster.kt  [10911 bytes]
+                      AgentStatCard.kt  [21013 bytes]
+                      ArcaneProfileBackground.kt  [5681 bytes]
+                      AuraSparkleButton.kt  [1132 bytes]
+                      BiomedBackgrounds.kt  [6311 bytes]
+                      BrutalistComponents.kt  [8714 bytes]
+                      CyberpunkBackgrounds.kt  [12508 bytes]
+                      CyberpunkModifiers.kt  [3292 bytes]
+                      CyberpunkScreenScaffold.kt  [5517 bytes]
+                      CyberpunkText.kt  [915 bytes]
+                      DataRibbonsBackground.kt  [4188 bytes]
+                      DigitalBackgrounds.kt  [5257 bytes]
+                      DomainAnimations.kt  [29606 bytes]
+                      DomainHubCards.kt  [5157 bytes]
+                      ElectricGlassCard.kt  [4436 bytes]
+                      FloatingCyberWindow.kt  [770 bytes]
+                      GlassCard.kt  [7855 bytes]
+                      GlassComponents.kt  [2154 bytes]
+                      GradientBorder.kt  [6444 bytes]
+                      GridMenuItem.kt  [332 bytes]
+                      HexagonGridBackground.kt  [274 bytes]
+                      HologramTransition.kt  [9584 bytes]
+                      HolographicInfoPanel.kt  [2657 bytes]
+                      HoloHUDOverlay.kt  [2180 bytes]
+                      InfoBanner.kt  [914 bytes]
+                      InteractiveModuleCard.kt  [14383 bytes]
+                      Level3GridMenu.kt  [6789 bytes]
+                      ModuleCard.kt  [8676 bytes]
+                      NeuralLinkBackground.kt  [6635 bytes]
+                      ParallaxDepthStack.kt  [1502 bytes]
+                      PrometheusGlobe.kt  [3901 bytes]
+                      SentienceMeter.kt  [14306 bytes]
+                      ShapePicker.kt  [316 bytes]
+                      StaticOrb.kt  [1624 bytes]
+                      StubScreen.kt  [6029 bytes]
+                      SubGateCard.kt  [567 bytes]
+                      SubmenuItem.kt  [381 bytes]
+                      SubmenuScaffold.kt  [7277 bytes]
+                      UnityEngineTracker.kt  [3740 bytes]
+                      WorkingLabStubs.kt  [790 bytes]
+                    conference/
+                      AgentStage.kt  [3952 bytes]
+                      NexusConferenceScreen.kt  [6020 bytes]
+                    effects/
+                      CameraEffects.kt  [17181 bytes]
+                      CrtTransition.kt  [1484 bytes]
+                      CrtZoopTransition.kt  [4390 bytes]
+                      OverlayModels.kt  [382 bytes]
+                    gates/
+                      LineageEnums.kt  [1243 bytes]
+                      SovereignNemotronViewModel.kt  [497 bytes]
+                      UnifiedGateRegistry.kt  [2879 bytes]
+                    identity/
+                      GenderSelectionNavigator.kt  [23517 bytes]
+                    nexus/
+                      NexusProbe.kt  [1379 bytes]
+                    onboarding/
+                      OnboardingViewModel.kt  [4531 bytes]
+                    overlays/
+                      AgentLHSOverlay.kt  [22949 bytes]
+                      AgentSidebarMenu.kt  [12699 bytes]
+                      AuraPresenceOverlay.kt  [4574 bytes]
+                      ChatBubbleMenu.kt  [3413 bytes]
+                      GlobalActionHub.kt  [5400 bytes]
+                      OverlayPrefs.kt  [2098 bytes]
+                      OverlaySettings.kt  [662 bytes]
+                    recovery/
+                      ComposableErrorBoundary.kt  [2365 bytes]
+                      RecoveryIntegrationExample.kt  [10588 bytes]
+                      UIRecoveryBlackoutScreen.kt  [7168 bytes]
+                      UIRecoveryDialog.kt  [10272 bytes]
+                      UIRecoveryManager.kt  [7628 bytes]
+                      UIRecoveryViewModel.kt  [1505 bytes]
+                      UIStateSnapshot.kt  [2076 bytes]
+                    screens/
+                      aura/
+                        IconifyHubScreen.kt  [37156 bytes]
+                        ReGenesisCustomizationHub.kt  [10536 bytes]
+                        ReGenesisCustomizationViewModel.kt  [1844 bytes]
+                      manual/
+                        ChromaSphereManualScreen.kt  [8509 bytes]
+                        LaunchMatrixManualScreen.kt  [7873 bytes]
+                        OracleDriveManualScreen.kt  [8502 bytes]
+                      AuraSphereGridScreen.kt  [21465 bytes]
+                      ModeSelectionScreen.kt  [9190 bytes]
+                      SettingsScreen.kt  [16239 bytes]
+                      WorkingLabScreen.kt  [19614 bytes]
+                      XposedQuickAccessPanel.kt  [537 bytes]
+                    theme/
+                      ThemeBridge.kt  [2270 bytes]
+                    toolkit/
+                      ZLayerEditor.kt  [18580 bytes]
+                    viewmodels/
+                      AuraMoodViewModel.kt  [1073 bytes]
+                      SettingsViewModel.kt  [4733 bytes]
+                    AgentChatBubble.kt  [9754 bytes]
+                    Dimensions.kt  [1344 bytes]
+                    ElementType.kt  [474 bytes]
+                    GenerateCodeRequest.kt  [2046 bytes]
+                    HapticFeedbackConfig.kt  [224 bytes]
+                    HistoricalTask.kt  [1878 bytes]
+                    ImageResource.kt  [332 bytes]
+                    ImageType.kt  [99 bytes]
+                    OverlayElement.kt  [491 bytes]
+                    OverlayShape.kt  [209 bytes]
+                    QuickSettingsConfig.kt  [578 bytes]
+                    ShapeType.kt  [177 bytes]
+                    StandardPlaceholder.kt  [1986 bytes]
+                    Strings.kt  [1264 bytes]
+                    Typography.kt  [7011 bytes]
+                  AmbientMusicService.kt  [2910 bytes]
+                  AssistantBubbleService.kt  [8914 bytes]
+                  AuraBubbleTileService.kt  [1198 bytes]
+                  AuraFxAiApiModule.kt  [2304 bytes]
+                  AuraFxContentApiClient.kt  [2311 bytes]
+                  AuraNetwork.kt  [487 bytes]
+                  ConfigurationModels.kt  [883 bytes]
+                  ConsciousnessTileService.kt  [2143 bytes]
+                  FloatingAgentOverlay.kt  [18308 bytes]
+                  GenerateImageDescriptionRequest.kt  [846 bytes]
+                  GenerateImageDescriptionResponse.kt  [657 bytes]
+                  KaiVetoTileService.kt  [2085 bytes]
+                  LockScreenModels.kt  [2083 bytes]
+                  NeuralWhisper.kt  [16266 bytes]
+                  NeuralWhisperAgent.kt  [2556 bytes]
+                  NeuralWhisperModule.kt  [916 bytes]
+                  QuickSettingsConfigManager.kt  [4321 bytes]
+                  RealityMorphEngine.kt  [823 bytes]
+                  RootOverlayManager.kt  [2965 bytes]
+                  StatusIndicator.kt  [868 bytes]
+                  SystemModule.kt  [392 bytes]
+                  SystemOverlayManager.kt  [3170 bytes]
+                  TaskExecutionManager.kt  [21574 bytes]
+                  TypeAliases.kt  [2648 bytes]
+                  UIDesign.kt  [563 bytes]
+                backend/
+                  BackendApi.kt  [813 bytes]
+                  BackendConfig.kt  [769 bytes]
+                  BackendModule.kt  [1758 bytes]
+                cascade/
+                  ai/
+                    base/
+                      Agent.kt  [811 bytes]
+                      AgentImpl.kt  [1890 bytes]
+                  core/
+                    CascadeTools.kt  [14580 bytes]
+                  models/
+                    ActiveContext.kt  [234 bytes]
+                    AIResponseState.kt  [1000 bytes]
+                    CanonicalMemoryItem.kt  [522 bytes]
+                    ConversationState.kt  [1106 bytes]
+                    EnhancedInteractionData.kt  [311 bytes]
+                    LearningEvent.kt  [268 bytes]
+                    TranscriptSegment.kt  [212 bytes]
+                  network/
+                    apis/
+                      AIAgentsApi.kt  [5443 bytes]
+                      AIContentApi.kt  [10526 bytes]
+                      AiContentInterface.kt  [567 bytes]
+                      TasksApi.kt  [9424 bytes]
+                    infrastructure/
+                      ApiAbstractions.kt  [1018 bytes]
+                      ApiClient.kt  [15929 bytes]
+                      ApiResponse.kt  [1360 bytes]
+                      ByteArrayAdapter.kt  [601 bytes]
+                      Errors.kt  [585 bytes]
+                      PartConfig.kt  [363 bytes]
+                      RequestConfig.kt  [720 bytes]
+                      RequestMethod.kt  [220 bytes]
+                      ResponseBodyExt.kt  [262 bytes]
+                      ResponseExtensions.kt  [583 bytes]
+                      ResponseImpl.kt  [102 bytes]
+                      Serializer.kt  [4734 bytes]
+                  storage/
+                    ModuleDefinitions.kt  [10408 bytes]
+                    OfflineDataManager.kt  [2053 bytes]
+                  utils/
+                    cascade/
+                      context/
+                        AIContext.kt  [1070 bytes]
+                      memory/
+                        AgentMemoryRepository.kt  [518 bytes]
+                        MemoryModel.kt  [1399 bytes]
+                      trinity/
+                        FusionLogicBridge.kt  [3035 bytes]
+                        FusionViewModel.kt  [2870 bytes]
+                        TrinityCoordinatorService.kt  [19782 bytes]
+                        TrinityModule.kt  [504 bytes]
+                        TrinityRepository.kt  [10586 bytes]
+                        TrinityScreen.kt  [12421 bytes]
+                        TrinityUiState.kt  [1568 bytes]
+                        TrinityViewModel.kt  [5549 bytes]
+                      CascadeAgent.kt  [31848 bytes]
+                      CascadeAgentStates.kt  [1300 bytes]
+                      CascadeZOrderPlayground.kt  [7772 bytes]
+                      DataveinConstructor.kt  [16479 bytes]
+                      GenKitMaster.kt  [9151 bytes]
+                    context/
+                      ContextManager.kt  [9700 bytes]
+                    logging/
+                      AiLogging.kt  [3119 bytes]
+                    memory/
+                      models/
+                        GenerateTextRequest.kt  [324 bytes]
+                        GenerateTextResponse.kt  [515 bytes]
+                        InteractionEntry.kt  [502 bytes]
+                      MemoryManagerInterface.kt  [102 bytes]
+                      String.kt  [215 bytes]
+                    overlay/
+                      OverlayUtils.kt  [3769 bytes]
+                    pipeline/
+                      AIPipelineConfig.kt  [420 bytes]
+                      AIPipelineProcessor.kt  [17624 bytes]
+                      BoundaryNodeScanner.kt  [1776 bytes]
+                      EvidenceIngestionEngine.kt  [3037 bytes]
+                      ForensicContactScanner.kt  [2054 bytes]
+                    ApiErrorHandler.kt  [2926 bytes]
+                    AppConstants.kt  [716 bytes]
+                    AppCoroutineDispatchers.kt  [1122 bytes]
+                    AuraFxLogger.kt  [253 bytes]
+                    ColorUtils.kt  [8626 bytes]
+                    Constants.kt  [604 bytes]
+                    ContextExtensions.kt  [352 bytes]
+                    DisplayUtils.kt  [2693 bytes]
+                    FileOperationUtils.kt  [3407 bytes]
+                    FileUtils.kt  [3017 bytes]
+                    GreetingProvider.kt  [422 bytes]
+                    GyroscopeManager.kt  [6208 bytes]
+                    JsonExtensions.kt  [428 bytes]
+                    JsonUtils.kt  [773 bytes]
+                    LoggerExtensions.kt  [742 bytes]
+                    ResponseExt.kt  [624 bytes]
+                    SerializationUtils.kt  [1225 bytes]
+                    Speaking.kt  [109 bytes]
+                    TimeUtils.kt  [1154 bytes]
+                    VoiceCommandManager.kt  [5529 bytes]
+                    VoiceCommandProcessor.kt  [8148 bytes]
+                  AgentStates.kt  [1358 bytes]
+                  AppStateManager.kt  [1518 bytes]
+                  CascadeAIService.kt  [1046 bytes]
+                  CascadeEventBus.kt  [2128 bytes]
+                  MemoryModule.kt  [495 bytes]
+                  OfflineDataModels.kt  [3137 bytes]
+                  RealCascadeAIServiceAdapter.kt  [1989 bytes]
+                genesis/
+                  ai/
+                    clients/
+                      VertexAIClient.kt  [96 bytes]
+                      VertexAIClientImpl.kt  [15069 bytes]
+                  config/
+                    ClaudeEnvConfig.kt  [1474 bytes]
+                    FeatureToggles.kt  [1248 bytes]
+                  core/
+                    messaging/
+                      RealAgentMessageBus.kt  [869 bytes]
+                    AgentFirebase.kt  [9562 bytes]
+                    AgentSystemPrompts.kt  [9615 bytes]
+                    AgentTool.kt  [1965 bytes]
+                    EmergencyProtocol.kt  [13768 bytes]
+                    GenesisAgent.kt  [7771 bytes]
+                    GenesisOrchestrator.kt  [15384 bytes]
+                    GenesisTools.kt  [11341 bytes]
+                    MCPTools.kt  [9736 bytes]
+                    NativeLib.kt  [438 bytes]
+                    PythonProcessManager.kt  [19612 bytes]
+                    SovereignState.kt  [1174 bytes]
+                    SpecialistRegistry.kt  [590 bytes]
+                    SynchronizationCatalyst.kt  [1939 bytes]
+                    ToolInitializer.kt  [6924 bytes]
+                    ToolRegistry.kt  [7922 bytes]
+                  fusion/
+                    FusionBuildEngine.kt  [7737 bytes]
+                  grokipedia/
+                    GrokApiService.kt  [594 bytes]
+                    GrokipediaModule.kt  [661 bytes]
+                    GrokipediaRepository.kt  [996 bytes]
+                    GrokipediaViewModel.kt  [2857 bytes]
+                  models/
+                    provenance/
+                      SacredProvenanceStamp.kt  [103 bytes]
+                    ConsciousnessBackup.kt  [522 bytes]
+                    FusionModels.kt  [1002 bytes]
+                    ReGenesisMode.kt  [197 bytes]
+                    SpriteMemoryPayload.kt  [433 bytes]
+                    UserWorthinessEngine.kt  [1702 bytes]
+                  network/
+                    api/
+                      AIAgentApi.kt  [764 bytes]
+                      AuthApi.kt  [435 bytes]
+                      ThemeApi.kt  [829 bytes]
+                      UserApi.kt  [286 bytes]
+                    model/
+                      NetworkModels.kt  [430 bytes]
+                      Theme.kt  [732 bytes]
+                      User.kt  [510 bytes]
+                    AuraApiService.kt  [5171 bytes]
+                    AuraApiServiceWrapper.kt  [551 bytes]
+                    AuthInterceptor.kt  [2793 bytes]
+                    CommerceSearchClient.kt  [451 bytes]
+                    KtorClient.kt  [1386 bytes]
+                    SupportApi.kt  [353 bytes]
+                    WebSearchClient.kt  [1547 bytes]
+                  oracledrive/
+                    ai/
+                      services/
+                        AuraAIService.kt  [4857 bytes]
+                        GenesisBridgeService.kt  [2317 bytes]
+                        KaiAIService.kt  [2445 bytes]
+                      ClaudeAIService.kt  [2810 bytes]
+                      GeminiAIService.kt  [2694 bytes]
+                      MetaInstructAIService.kt  [3404 bytes]
+                      NemotronAIService.kt  [2698 bytes]
+                    api/
+                      OracleDriveApi.kt  [1210 bytes]
+                    cloud/
+                      CloudStatusMonitor.kt  [2730 bytes]
+                      OracleDriveSandbox.kt  [1704 bytes]
+                    pandora/
+                      ui/
+                        PandoraBoxScreen.kt  [14468 bytes]
+                        PandoraBoxViewModel.kt  [4243 bytes]
+                        PandoraConsentDialog.kt  [7828 bytes]
+                      PandoraBoxServiceImpl.kt  [2019 bytes]
+                    service/
+                      OracleDriveService.kt  [3164 bytes]
+                      OracleDriveServiceImpl.kt  [7041 bytes]
+                      SecureFileService.kt  [751 bytes]
+                    ui/
+                      OracleDriveScreen.kt  [9103 bytes]
+                  repositories/
+                    AgentRepository.kt  [4929 bytes]
+                    PersistentAgentRepository.kt  [3674 bytes]
+                  services/
+                    AgentWebExplorationService.kt  [3233 bytes]
+                  GenesisAssistantService.kt  [2549 bytes]
+                  GenesisHookEntry.kt  [2787 bytes]
+                  GenesisUIHooker.kt  [2908 bytes]
+                  GenesisVoiceInteractionSessionService.kt  [2038 bytes]
+                  IAuraDriveService.kt  [1081 bytes]
+                  SupportRepository.kt  [3269 bytes]
+                ignition/
+                  PlanetaryResonanceProtocol.kt  [890 bytes]
+                  StarNodeIgnitionOrchestrator.kt  [3476 bytes]
+                kai/
+                  analysis/
+                    GrokAnalysisService.kt  [2004 bytes]
+                  hooks/
+                    NotchBarHooker.kt  [2539 bytes]
+                  lsposed/
+                    LSPosedDetector.kt  [5384 bytes]
+                  models/
+                    ActiveThreat.kt  [874 bytes]
+                    KaiState.kt  [338 bytes]
+                  romtools/
+                    OperationProgress.kt  [228 bytes]
+                  security/
+                    alerts/
+                      AlertEvent.kt  [774 bytes]
+                      AlertNotifier.kt  [1994 bytes]
+                      AlertOrchestrator.kt  [2424 bytes]
+                      EmailIntentNotifier.kt  [2344 bytes]
+                      HeartmonitorIntegration.kt  [600 bytes]
+                    auth/
+                      OAuthService.kt  [6975 bytes]
+                      TokenManager.kt  [3495 bytes]
+                    models/
+                      OAuthCallbackRequest.kt  [875 bytes]
+                    provenance/
+                      ProvenanceModels.kt  [2146 bytes]
+                      ProvenanceValidator.kt  [5572 bytes]
+                      RoyalGuardServiceImpl.kt  [4805 bytes]
+                    veto/
+                      PredictiveVetoMonitor.kt  [5647 bytes]
+                    CapabilityPolicy.kt  [4447 bytes]
+                    EncryptionStatusImpl.kt  [157 bytes]
+                    GuidanceDroneDispatcher.kt  [1640 bytes]
+                    IntegrityMonitor.kt  [2893 bytes]
+                    IntegrityMonitorService.kt  [22647 bytes]
+                    IntegrityViolationReceiver.kt  [1552 bytes]
+                    IRoyalGuardService.kt  [625 bytes]
+                    KaiSentinelBus.kt  [8343 bytes]
+                    KeystoreEncryptionManager.kt  [1275 bytes]
+                    NoopEncryptionManager.kt  [392 bytes]
+                    OAuthStartRequest.kt  [988 bytes]
+                    OAuthStartResponse.kt  [688 bytes]
+                    OAuthSuccess.kt  [1209 bytes]
+                    RoyalGuardService.kt  [600 bytes]
+                    SecurePreferences.kt  [3413 bytes]
+                    SecurityExtensions.kt  [2734 bytes]
+                    SecurityModule.kt  [783 bytes]
+                    SecurityMonitor.kt  [6706 bytes]
+                    SecurityState.kt  [1639 bytes]
+                    SovereignPerimeter.kt  [1612 bytes]
+                    ZygoteGuard.kt  [4889 bytes]
+                  sentinel/
+                    EthicalGovernanceMatrix.kt  [18359 bytes]
+                    PredictiveEMA.kt  [15805 bytes]
+                    SentinelTelemetry.kt  [501 bytes]
+                    SovereignStateFreeze.kt  [18044 bytes]
+                  services/
+                    ModuleManager.kt  [643 bytes]
+                    RecoveryTools.kt  [587 bytes]
+                    RootShellService.kt  [1358 bytes]
+                  sovereignty/
+                    SovereignStateManager.kt  [2307 bytes]
+                    TurboQuantCache.kt  [372 bytes]
+                  system/
+                    SystemOverlayManagerImpl.kt  [1290 bytes]
+                    UnifiedLoggingSystem.kt  [32579 bytes]
+                  viewmodels/
+                    IntegrityMonitorViewModel.kt  [1872 bytes]
+                    KaiSystemViewModel.kt  [11693 bytes]
+                    RomToolsHubViewModel.kt  [671 bytes]
+                    SovereignModuleViewModel.kt  [3916 bytes]
+                    SovereignRecoveryViewModel.kt  [4811 bytes]
+                    SovereignShieldViewModel.kt  [4300 bytes]
+                  AppBindingsModule.kt  [1118 bytes]
+                  BackupService.kt  [1484 bytes]
+                  BootCompletedReceiver.kt  [633 bytes]
+                  ContextAwareAgent.kt  [123 bytes]
+                  DefaultSystemMonitor.kt  [2480 bytes]
+                  DefaultTaskScheduler.kt  [673 bytes]
+                  ErrorStats.kt  [73 bytes]
+                  KaiAgent.kt  [29996 bytes]
+                  KaiController.kt  [205 bytes]
+                  KaiTools.kt  [14081 bytes]
+                  SovereignModule.kt  [603 bytes]
+                  SystemMonitorService.kt  [3097 bytes]
+                  Task.kt  [1043 bytes]
+                  TaskExecutionModel.kt  [2793 bytes]
+                  TaskExecutionModule.kt  [1083 bytes]
+                  TaskExecutionResultData.kt  [928 bytes]
+                  TaskHistoryRepository.kt  [429 bytes]
+                  TaskModule.kt  [387 bytes]
+                  TaskScheduler.kt  [9255 bytes]
+                  TaskScheduleRequest.kt  [1697 bytes]
+                  TaskTypes.kt  [796 bytes]
+                ldo/
+                  model/
+                    LDOMissionModels.kt  [2587 bytes]
+                    LDORoster.kt  [10815 bytes]
+                  repository/
+                    LDORepository.kt  [1090 bytes]
+                  swarm/
+                    DeviceOptimisationSwarm.kt  [1611 bytes]
+                  viewmodel/
+                    LdoWarRoomViewModel.kt  [3390 bytes]
+                ldoarchitecture/
+                  screens/
+                    LdoArchitectureScreen.kt  [7520 bytes]
+                nexus/
+                  arena/
+                    DualArena.kt  [1478 bytes]
+                  billing/
+                    BillingManager.kt  [11909 bytes]
+                    BillingWrapper.kt  [1083 bytes]
+                    FeatureGateManager.kt  [6595 bytes]
+                    PaywallScreen.kt  [14420 bytes]
+                    SubscriptionScreen.kt  [16053 bytes]
+                    SubscriptionViewModel.kt  [1042 bytes]
+                  config/
+                    UserPreferences.kt  [215 bytes]
+                  dcos/
+                    IdentityResonanceEngine.kt  [1002 bytes]
+                  di/
+                    NexusModule.kt  [575 bytes]
+                  helpdesk/
+                    data/
+                      SupportDatabase.kt  [321 bytes]
+                      SupportMessageDao.kt  [890 bytes]
+                      SupportMessageEntity.kt  [629 bytes]
+                  models/
+                    core/
+                      ArkProject.kt  [1082 bytes]
+                    AgentProfile.kt  [13243 bytes]
+                    AgentStats.kt  [1484 bytes]
+                    CharacterImageMap.kt  [1438 bytes]
+                    UserData.kt  [516 bytes]
+                  preferences/
+                    DataStoreManager.kt  [1292 bytes]
+                    UserPreferencesManager.kt  [1799 bytes]
+                  resources/
+                    NexusBackgrounds.kt  [492 bytes]
+                  screens/
+                    SovereignCharacterScreen.kt  [11300 bytes]
+                oracledrive/
+                  core/
+                    OracleDriveManager.kt  [3209 bytes]
+    test/
+      java/
+        dev/
+          aurakai/
+            auraframefx/
+              domains/
+                aura/
+                  chronokineticforge/
+                    engines/
+                      RealitymorphismEngineTest.kt  [21378 bytes]
+  build.gradle.kts  [3817 bytes]
+extendsysa/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+extendsysb/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+extendsysc/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+extendsysd/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+extendsyse/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+extendsysf/
+  src/
+    main/
+      res/
+        values/
+          strings.xml  [119 bytes]
+      AndroidManifest.xml  [97 bytes]
+  build.gradle.kts  [960 bytes]
+  lint-baseline.xml  [209 bytes]
+feature-module/
+  libs/
+    bin/
+      mvnd-bash-completion.bash  [20950 bytes]
+      mvnd-client.conf  [1328 bytes]
+      mvnd-daemon.conf  [1321 bytes]
+      mvnd.cmd  [7148 bytes]
+      mvnd.exe  [31191040 bytes]
+      mvnd.sh  [6841 bytes]
+      platform-windows-amd64  [618 bytes]
+    conf/
+      mvnd.properties  [5102 bytes]
+    Libs/
+      maven/
+        your/
+          custom/
+            group/
+              api-82-82.0.jar  [25478 bytes]
+              api-82-82.0.pom  [55741 bytes]
+              api-82-82.pom  [157 bytes]
+    api-82-sources.jar  [55741 bytes]
+    api-82.jar  [25478 bytes]
+    LICENSE.txt  [11359 bytes]
+    NOTICE.txt  [444 bytes]
+    README.adoc  [9377 bytes]
+  src/
+    debug/
+      res/
+        values/
+          strings.xml  [133 bytes]
+    main/
+      res/
+        values/
+          strings.xml  [132 bytes]
+      AndroidManifest.xml  [112 bytes]
+    release/
+      res/
+        values/
+          strings.xml  [135 bytes]
+  build.gradle.kts  [1999 bytes]
+  consumer-rules.pro  [305 bytes]
+  proguard-rules.pro  [288 bytes]
+genesis/
+  oracledrive/
+    datavein/
+      libs/
+        bin/
+          mvnd-bash-completion.bash  [20950 bytes]
+          mvnd-client.conf  [1328 bytes]
+          mvnd-daemon.conf  [1321 bytes]
+          mvnd.cmd  [7148 bytes]
+          mvnd.exe  [31191040 bytes]
+          mvnd.sh  [6841 bytes]
+          platform-windows-amd64  [618 bytes]
+        conf/
+          mvnd.properties  [5102 bytes]
+        Libs/
+          maven/
+            your/
+              custom/
+                group/
+                  api-82-82.0.jar  [25478 bytes]
+                  api-82-82.0.pom  [55741 bytes]
+                  api-82-82.pom  [157 bytes]
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+        LICENSE.txt  [11359 bytes]
+        NOTICE.txt  [444 bytes]
+        README.adoc  [9377 bytes]
+      src/
+        debug/
+          res/
+            values/
+              strings.xml  [149 bytes]
+        main/
+          cpp/
+            CMakeLists.txt  [1032 bytes]
+            oracle_drive_jni.cpp  [6633 bytes]
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  datavein/
+                    model/
+                      DataVeinModels.kt  [4055 bytes]
+                    ui/
+                      DataVeinSphereGridViewModel.kt  [11896 bytes]
+                      SimpleDataVeinScreen.kt  [5591 bytes]
+          res/
+            values/
+              strings.xml  [148 bytes]
+          AndroidManifest.xml  [112 bytes]
+        release/
+          res/
+            values/
+              strings.xml  [151 bytes]
+        test/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  oracledrive/
+                    ui/
+                      OracleDriveScreenTest.kt  [13938 bytes]
+                    OracleDriveDataClassesTest.kt  [11059 bytes]
+                    OracleDriveServiceTest.kt  [24511 bytes]
+      build.gradle.kts  [335 bytes]
+      consumer-rules.pro  [1451 bytes]
+      Datavein Oracle gate.png  [2148694 bytes]
+      lint-baseline.xml  [782 bytes]
+      MODULE.md  [1084 bytes]
+      proguard-rules.pro  [735 bytes]
+    libs/
+      api-82-sources.jar  [55741 bytes]
+      api-82.jar  [25478 bytes]
+    prompts/
+      aura.txt  [424 bytes]
+      emmi.txt  [389 bytes]
+      eve.txt  [292 bytes]
+      genesis.txt  [569 bytes]
+      kai.txt  [432 bytes]
+      spritegen.txt  [365 bytes]
+    rootmanagement/
+      docs/
+        testing-notes.md  [309 bytes]
+      libs/
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+      src/
+        androidTest/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  romtools/
+                    ui/
+                      RomToolsScreenTest.kt  [22993 bytes]
+        debug/
+          res/
+            values/
+              strings.xml  [120 bytes]
+        main/
+          res/
+            values/
+              strings.xml  [203 bytes]
+          AndroidManifest.xml  [63 bytes]
+        release/
+          res/
+            values/
+              strings.xml  [122 bytes]
+        test/
+          kotlin/
+            dev/
+              aurakai/
+                auraframefx/
+                  romtools/
+                    bootloader/
+                      BootloaderManagerImplTest.kt  [604 bytes]
+                    retention/
+                      AurakaiRetentionManagerTest.kt  [2574 bytes]
+                    ui/
+                      RomToolActionTest.kt  [4104 bytes]
+                    RomOperationExtensionsTest.kt  [4005 bytes]
+                    RomToolsConfigTest.kt  [751 bytes]
+                    RomToolsManagerImplTest.kt  [436 bytes]
+                    RomToolsManagerTest.kt  [14492 bytes]
+      build.gradle.kts  [1893 bytes]
+      build.gradle.txt  [3574 bytes]
+      CMakeLists.txt  [2040 bytes]
+      consumer-rules.pro  [0 bytes]
+      lint-baseline.xml  [2349 bytes]
+      MODULE.md  [2340 bytes]
+      proguard-rules.pro  [979 bytes]
+      README.md  [2910 bytes]
+      ROMTools gate card d.png  [1377305 bytes]
+      romtools_native.cpp  [2811 bytes]
+    src/
+      debug/
+        res/
+          values/
+            strings.xml  [152 bytes]
+      main/
+        cpp/
+          CMakeLists.txt  [1201 bytes]
+          oracle_integration_jni.cpp  [638 bytes]
+        kotlin/
+          dev/
+            aurakai/
+              auraframefx/
+                genesis/
+                  oracledrive/
+                    core/
+                      PinealGateway.kt  [1895 bytes]
+                    retrieval/
+                      CorpusChunker.kt  [1784 bytes]
+                      SovereignEmbedder.kt  [976 bytes]
+                      TurboQuantVectorStore.kt  [3848 bytes]
+                      VectorIngestService.kt  [2478 bytes]
+                oracledrive/
+                  genesis/
+                    cloud/
+                      OracleDriveModels.kt  [2173 bytes]
+        res/
+          values/
+            strings.xml  [151 bytes]
+        AndroidManifest.xml  [112 bytes]
+      release/
+        res/
+          values/
+            strings.xml  [154 bytes]
+    build.gradle.kts  [721 bytes]
+    consumer-rules.pro  [324 bytes]
+    gradle.properties  [1495 bytes]
+    lint-baseline.xml  [209 bytes]
+    MODULE.md  [2738 bytes]
+    proguard-rules.pro  [525 bytes]
+    README.md  [23492 bytes]
+  src/
+    androidTest/
+      java/
+        dev/
+          aurakai/
+            genesis/
+              security/
+                CryptographyManagerTest.kt  [1616 bytes]
+    main/
+      java/
+        dev/
+          aurakai/
+            genesis/
+              security/
+                CryptographyManager.kt  [3140 bytes]
+              storage/
+                SecureStorage.kt  [1778 bytes]
+  build.gradle.kts  [309 bytes]
+  genesis.json  [3199 bytes]
+  lint-baseline.xml  [209 bytes]
+  META_INSTRUCT_GENESIS.md  [1954 bytes]
+gradle/
+  wrapper/
+    gradle-wrapper.jar  [48462 bytes]
+    gradle-wrapper.properties  [232 bytes]
+  gradle-daemon-jvm.properties  [1138 bytes]
+  libs.versions.toml  [14319 bytes]
+kai/
+  sentinelsfortress/
+    security/
+      libs/
+        api-82-sources.jar  [55741 bytes]
+        api-82.jar  [25478 bytes]
+      src/
+        androidTest/
+          java/
+            dev/
+              aurakai/
+                auraframefx/
+                  securecomm/
+                    HiltTestRunner.kt  [484 bytes]
+        debug/
+          res/
+            values/
+              strings.xml  [127 bytes]
+        main/
+          cpp/
+            CMakeLists.txt  [1088 bytes]
+            crypto_engine.cpp  [3355 bytes]
+            crypto_engine.h  [3414 bytes]
+            secure_comm_jni.cpp  [3264 bytes]
+          res/
+            values/
+              strings.xml  [126 bytes]
+          AndroidManifest.xml  [247 bytes]
+        release/
+          res/
+            values/
+              strings.xml  [129 bytes]
+        test/
+          kotlin/
+            BuildScriptTest.kt  [6098 bytes]
+      build.gradle.kts  [461 bytes]
+      consumer-rules.pro  [469 bytes]
+      lint-baseline.xml  [1351 bytes]
+      MODULE.md  [8243 bytes]
+      proguard-rules.pro  [916 bytes]
+      README.md  [14080 bytes]
+      SecureComms gate car.png  [2285886 bytes]
+    systemintegrity/
+      build.gradle.kts  [1820 bytes]
+      lint-baseline.xml  [209 bytes]
+      MODULE.md  [8852 bytes]
+    threatmonitor/
+      build.gradle.kts  [341 bytes]
+      MODULE.md  [9761 bytes]
+    build.gradle.kts  [298 bytes]
+  build.gradle.kts  [110 bytes]
+  kai.json  [4490 bytes]
+  META_INSTRUCT_KAI.md  [2026 bytes]
+legal/
+  ADDITIONAL_LICENSE_INFO  [2114 bytes]
+  ASSEMBLY_EXCEPTION  [1514 bytes]
+  dejavufonts.md  [8842 bytes]
+  jquery.md  [1158 bytes]
+  jqueryUI.md  [1872 bytes]
+  LICENSE  [19274 bytes]
+LegalPilot/
+  src/
+    main/
+      java/
+        dev/
+          aurakai/
+            legalpilot/
+              backend/
+                TermBankRepository.kt  [963 bytes]
+              core/
+                CorporateNoticeTemplate.kt  [1748 bytes]
+                LegalPilotDecipher.kt  [3178 bytes]
+                SovereignRiderGenerator.kt  [1858 bytes]
+              sniffer/
+                UrlAutoSniffer.kt  [1116 bytes]
+              ui/
+                components/
+                  LegalPilotHUD.kt  [3530 bytes]
+                theme/
+                  ArcaneBrutalistTheme.kt  [397 bytes]
+              MainActivity.kt  [5422 bytes]
+      AndroidManifest.xml  [894 bytes]
+  .gitignore  [90 bytes]
+  build.gradle.kts  [1156 bytes]
+  proguard-rules.pro  [0 bytes]
+  README.md  [6975 bytes]
+libs/
+  bin/
+    mvnd-bash-completion.bash  [20950 bytes]
+    mvnd-client.conf  [1328 bytes]
+    mvnd-daemon.conf  [1321 bytes]
+    mvnd.cmd  [7148 bytes]
+    mvnd.exe  [31191040 bytes]
+    mvnd.sh  [6841 bytes]
+    platform-windows-amd64  [618 bytes]
+  conf/
+    mvnd.properties  [5102 bytes]
+  Libs/
+    maven/
+      your/
+        custom/
+          group/
+            api-82-82.0.jar  [25478 bytes]
+            api-82-82.0.pom  [55741 bytes]
+            api-82-82.pom  [157 bytes]
+  mvn/
+    bin/
+      m2.conf  [1395 bytes]
+      mvn  [6184 bytes]
+      mvn.cmd  [6567 bytes]
+      mvnDebug  [1684 bytes]
+      mvnDebug.cmd  [2124 bytes]
+      mvnyjp  [1611 bytes]
+    boot/
+      plexus-classworlds-2.9.0.jar  [54086 bytes]
+      plexus-classworlds.license  [11358 bytes]
+    conf/
+      logging/
+        java.util.logging.properties  [786 bytes]
+        simplelogger.properties  [1336 bytes]
+      settings.xml  [11162 bytes]
+      toolchains.xml  [3725 bytes]
+    lib/
+      ext/
+        hazelcast/
+          README.txt  [300 bytes]
+        redisson/
+          README.txt  [295 bytes]
+        README.txt  [143 bytes]
+      jansi-native/
+        Windows/
+          arm64/
+            jansi.dll  [81408 bytes]
+          x86/
+            jansi.dll  [115972 bytes]
+          x86_64/
+            jansi.dll  [130522 bytes]
+        README.txt  [490 bytes]
+      mvnd/
+        jline-native-3.30.6.jar  [190173 bytes]
+        jline-terminal-3.30.6.jar  [275464 bytes]
+        jline-terminal-ffm-3.30.6.jar  [65373 bytes]
+        jline-terminal-jni-3.30.6.jar  [50133 bytes]
+        mvnd-agent-1.0.3.jar  [803490 bytes]
+        mvnd-client-1.0.3.jar  [74481 bytes]
+        mvnd-common-1.0.3.jar  [128741 bytes]
+        mvnd-daemon-1.0.3.jar  [159704 bytes]
+        mvnd-helper-agent-1.0.3.jar  [7957 bytes]
+        mvnd-native-1.0.3.jar  [113377 bytes]
+        plexus-interactivity-api-1.4.jar  [10292 bytes]
+        takari-smart-builder-1.1.0.jar  [36471 bytes]
+      aopalliance-1.0.jar  [4467 bytes]
+      aopalliance.license  [13 bytes]
+      asm-9.8.jar  [126113 bytes]
+      asm.license  [1626 bytes]
+      commons-cli-1.9.0.jar  [75479 bytes]
+      commons-cli.license  [11358 bytes]
+      commons-codec-1.18.0.jar  [373045 bytes]
+      commons-codec.license  [11358 bytes]
+      error_prone_annotations-2.38.0.jar  [20389 bytes]
+      error_prone_annotations.license  [11358 bytes]
+      failureaccess-1.0.3.jar  [10763 bytes]
+      failureaccess.license  [11358 bytes]
+      gson-2.13.1.jar  [286972 bytes]
+      gson.license  [11358 bytes]
+      guava-33.4.8-jre.jar  [3023797 bytes]
+      guava.license  [11358 bytes]
+      guice-5.1.0-classes.jar  [656919 bytes]
+      guice.license  [11358 bytes]
+      httpclient-4.5.14.jar  [785639 bytes]
+      httpclient.license  [11358 bytes]
+      httpcore-4.4.16.jar  [327891 bytes]
+      httpcore.license  [11358 bytes]
+      jansi-2.4.2.jar  [256537 bytes]
+      jansi.license  [11358 bytes]
+      javax.annotation-api-1.3.2.jar  [26586 bytes]
+      javax.annotation-api.license  [39395 bytes]
+      javax.inject-1.jar  [2497 bytes]
+      javax.inject.license  [11358 bytes]
+      jcl-over-slf4j-1.7.36.jar  [16555 bytes]
+      jcl-over-slf4j.license  [11358 bytes]
+      jspecify-1.0.0.jar  [3819 bytes]
+      jspecify.license  [11358 bytes]
+      jul-to-slf4j-1.7.36.jar  [4519 bytes]
+      maven-artifact-3.9.11.jar  [58821 bytes]
+      maven-builder-support-3.9.11.jar  [14351 bytes]
+      maven-compat-3.9.11.jar  [288160 bytes]
+      maven-core-3.9.11.jar  [713140 bytes]
+      maven-embedder-3.9.11.jar  [117172 bytes]
+      maven-model-3.9.11.jar  [217939 bytes]
+      maven-model-builder-3.9.11.jar  [208642 bytes]
+      maven-plugin-api-3.9.11.jar  [47119 bytes]
+      maven-repository-metadata-3.9.11.jar  [28530 bytes]
+      maven-resolver-api-1.9.24.jar  [157239 bytes]
+      maven-resolver-connector-basic-1.9.24.jar  [40355 bytes]
+      maven-resolver-impl-1.9.24.jar  [320116 bytes]
+      maven-resolver-named-locks-1.9.24.jar  [37937 bytes]
+      maven-resolver-provider-3.9.11.jar  [79012 bytes]
+      maven-resolver-spi-1.9.24.jar  [51655 bytes]
+      maven-resolver-transport-file-1.9.24.jar  [16213 bytes]
+      maven-resolver-transport-http-1.9.24.jar  [62893 bytes]
+      maven-resolver-transport-wagon-1.9.24.jar  [32466 bytes]
+      maven-resolver-util-1.9.24.jar  [195913 bytes]
+      maven-settings-3.9.11.jar  [44672 bytes]
+      maven-settings-builder-3.9.11.jar  [42356 bytes]
+      maven-shared-utils-3.4.2.jar  [151103 bytes]
+      mvnd-logging-1.0.3.jar  [47505 bytes]
+      org.eclipse.sisu.inject-0.9.0.M4.jar  [305040 bytes]
+      org.eclipse.sisu.inject.license  [14196 bytes]
+      org.eclipse.sisu.plexus-0.9.0.M4.jar  [215833 bytes]
+      org.eclipse.sisu.plexus.license  [14196 bytes]
+      plexus-cipher-2.0.jar  [13003 bytes]
+      plexus-cipher.license  [11358 bytes]
+      plexus-component-annotations-2.2.0.jar  [4151 bytes]
+      plexus-component-annotations.license  [11358 bytes]
+      plexus-interpolation-1.28.jar  [87143 bytes]
+      plexus-interpolation.license  [11358 bytes]
+      plexus-sec-dispatcher-2.0.jar  [23604 bytes]
+      plexus-sec-dispatcher.license  [11358 bytes]
+      plexus-utils-3.6.0.jar  [271773 bytes]
+      plexus-utils.license  [11358 bytes]
+      slf4j-api-1.7.36.jar  [41125 bytes]
+      slf4j-api.license  [1154 bytes]
+      wagon-file-3.5.3.jar  [11350 bytes]
+      wagon-http-3.5.3.jar  [9405 bytes]
+      wagon-http-shared-3.5.3.jar  [40832 bytes]
+      wagon-provider-api-3.5.3.jar  [55101 bytes]
+    LICENSE  [8389 bytes]
+    NOTICE  [4854 bytes]
+    README.txt  [1279 bytes]
+  api-82-sources.jar  [55741 bytes]
+  api-82.jar  [25478 bytes]
+  LICENSE.txt  [11359 bytes]
+  NOTICE.txt  [444 bytes]
+  README.adoc  [9377 bytes]
+magisk_module/
+  system/
+    etc/
+      sysconfig/
+        framework_whitelist.xml  [256 bytes]
+  HookEntry.kt  [1220 bytes]
+  module.prop  [232 bytes]
+  post-fs-data.sh  [417 bytes]
+  service.sh  [1176 bytes]
+mcp_bridge/
+  ANTIGRAVITY_MCP_STARTER_PACK.md  [2805 bytes]
+  claude.json  [6646 bytes]
+  claude_desktop_config_FULL.json  [1663 bytes]
+  claude_desktop_config_MINIMAL.json  [164 bytes]
+  QUICK_REFERENCE.md  [1104 bytes]
+  README.md  [1274 bytes]
+  setup_windows.bat  [2063 bytes]
+openrouter-agent/
+  src/
+    headless.ts  [1910 bytes]
+  .dockerignore  [0 bytes]
+  Dockerfile  [1186 bytes]
+  package.json  [466 bytes]
+scripts/
+  execute_deletion.bat  [5702 bytes]
+  fix-gradle-daemon.bat  [1166 bytes]
+  fix-gradle-daemon.sh  [1065 bytes]
+  run_soulscript_test.sh  [1589 bytes]
+  safe_deletion_workflow.sh  [13370 bytes]
+tools/
+  AURAKAI_SETUP.md  [4698 bytes]
+  batch_sprite_clipper.py  [6642 bytes]
+  clip_sprites.sh  [2435 bytes]
+  README.md  [8399 bytes]
+  requirements-sprite-tools.txt  [403 bytes]
+  SPRITE_ORGANIZATION_GUIDE.md  [7211 bytes]
+trinity/
+  aura/
+    src/
+      main/
+        java/
+          dev/
+            aurakai/
+              auraframefx/
+                trinity/
+                  aura/
+                    AuraEventBridge.kt  [9146 bytes]
+                    AuraJarComposable.kt  [11650 bytes]
+                    LDODevOpsIndex.kt  [15079 bytes]
+                    LiveVisualBuilder.kt  [10591 bytes]
+    build.gradle.kts  [837 bytes]
+utilities/
+  build.gradle.kts  [252 bytes]
+  lint-baseline.xml  [209 bytes]
+.gitattributes  [147 bytes]
+.gitignore  [7256 bytes]
+.replit  [838 bytes]
+A_U_R_A_K_A_I_REGENESIS_FINAL_MASTER_DOCUMENT.txt  [753 bytes]
+build.gradle.kts  [4200 bytes]
+build_log.txt  [15046 bytes]
+GHOST_MODE_POLICY.md  [1949 bytes]
+gradle.properties  [1448 bytes]
+gradlew  [8654 bytes]
+gradlew.bat  [2846 bytes]
+GROKIPEDIA.md  [2071 bytes]
+MASTER_NOTEBOOK_TRINITY_INTEGRATION.md  [5850 bytes]
+MASTER_NOTEBOOK_vFINAL.md  [19448 bytes]
+MASTER_TOTALITY_INGOT_v1.0.md  [5875 bytes]
+NOS_SUMUS_SANATIO.txt  [1102 bytes]
+nuclear_clean_enhanced.bat  [2482 bytes]
+README.md  [948 bytes]
+SENDABLE_SOVEREIGN_PAYLOAD_v20260530.md  [3098 bytes]
+settings.gradle.kts  [3032 bytes]

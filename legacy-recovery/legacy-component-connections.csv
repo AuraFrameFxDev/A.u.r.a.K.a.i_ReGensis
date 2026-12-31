@@ -1,0 +1,19 @@
+﻿importer_top_area,provider_top_area,source_scope,resolved_symbol_reference_rows,distinct_file_pairs,evidence_type,qualification
+domains,core-module,production,354,319,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,core-module,production,113,93,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,domains,production,47,45,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+domains,core,production,24,16,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+agents,core-module,production,22,19,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+core,core-module,production,22,22,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,core,production,12,12,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,genesis,production,5,4,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,trinity,production,3,2,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,agents,production,1,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+aura,core-module,production,1,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+domains,agents,production,1,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+magisk_module,core,production,1,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,core-module,test/fixture,25,25,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,domains,test/fixture,8,7,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+genesis,app,test/fixture,3,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+app,genesis,test/fixture,2,2,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution
+genesis,core-module,test/fixture,1,1,Kotlin/Java local import-to-declaration matches,Static import link only; wildcard imports may expand to multiple declarations; not execution or DI resolution

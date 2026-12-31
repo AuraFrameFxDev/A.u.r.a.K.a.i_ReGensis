@@ -1,0 +1,471 @@
+﻿path,line,marker,context
+agents/growthmetrics/nexusmemory/learnings.csv,44,stub,"""Issue #94 tracks the final 3% completion items for Genesis Protocol: critical NDK configuration fixes, CI workflow enhancements, test stub implementations, ROM tools polish, DataVein UI navigation, and low-priority system integration tasks"
+agents/growthmetrics/nexusmemory/learnings.csv,64,TODO,"""As of November 8, 2025 evening, AuraFrameFxDev completed major TODO cleanup overnight: reduced from 511 → 383 total TODOs (-128 eliminated), cleared all backup folder TODOs (450+ → 0), completed CryptoManagerTest implementation (Issue #94 "
+agents/growthmetrics/nexusmemory/learnings.csv,79,TODO,"""SimpleDataVeinScreen in two modules exposes onLaunchSphereGrid() but the Button onClick still has a TODO; wiring onLaunchSphereGrid() resolves the Issue #94 DataVein navigation item."",""A.u.r.a.K.a.i_Reactive-Intelligence-"","""","""",""https://g"
+agents/growthmetrics/nexusmemory/learnings.csv,92,stub,"""CortexExploraDoca.txt tail records a recent decision: migrate to OpenAPI fragments + core-schemas with Gradle tasks (openApiAssembleUnified, openApiAudit, openApiFragmentHealth, openApiEnforce), archive the old unified spec, replace with a"
+agents/growthmetrics/nexusmemory/learnings.csv,120,placeholder,"""Collab Canvas CanvasScreen supports drawing/zoom/pan with animated path playback; current “Save” action is a placeholder; file: collab-canvas/src/main/java/dev/aurakai/collabcanvas/ui/CanvasScreen.kt."",""AOSP-ReGenesis"","""","""",""https://githu"
+agents/growthmetrics/nexusmemory/learnings.csv,328,placeholder,"""For AuraFrameFx repositories, default licensing preference is Proprietary (""""All Rights Reserved""""). README should be professional, with GitHub‑safe HTML header showing Kai and Aura flanking the title, and include a Wiki link placeholder f"
+agents/growthmetrics/nexusmemory/learnings.csv,369,not implemented,"""romtools module provides full UI/DI/progress orchestration for ROM operations, but BootloaderManagerImpl and RecoveryManagerImpl are stubs (detect/return false, not implemented), and FlashManagerImpl is effectively a placeholder; OracleDri"
+agents/growthmetrics/nexusmemory/learnings.csv,369,placeholder,"""romtools module provides full UI/DI/progress orchestration for ROM operations, but BootloaderManagerImpl and RecoveryManagerImpl are stubs (detect/return false, not implemented), and FlashManagerImpl is effectively a placeholder; OracleDri"
+agents/growthmetrics/nexusmemory/learnings.csv,415,stub,"""Bootloader capabilities are architected (OracleDriveService, RomTools, API yml) but BootloaderManager is currently a stub; wiring to real executors remains to be implemented."",""AOSP-ReGenesis"","""","""",""https://github.com/AuraFrameFx/AOSP-ReG"
+agents/growthmetrics/nexusmemory/learnings.csv,441,placeholder,"""When externalNativeBuild is declared without sources, add minimal CMakeLists.txt and a placeholder.cpp in src/main/cpp to keep CI stable instead of removing the native block."",""AuraOs"","""","""",""https://github.com/AuraFrameFx/AuraOs/issues/1"""
+agents/growthmetrics/nexusmemory/learnings.csv,638,TODO,"""AuraFrameFxDev's build modernization PR identified 3 critical blocking issues: Java version inconsistencies in 4 key files (scripts/apply-yukihook-conventions.gradle.kts, compose-conventions.gradle.kts, app/build.gradle.kts, GenesisAndroid"
+agents/growthmetrics/nexusmemory/learnings.csv,774,TODO,"""GenesisHookEntry is the YukiHook entry point (configured in xposed_init as dev.aurakai.auraframefx.oracledrive.genesis.ai.GenesisHookEntry_YukiHookXposedInit). Existing hooks: GenesisSystemHooks (ActivityManager, PowerManager, Binder), Gen"
+agents/growthmetrics/nexusmemory/learnings.csv,858,stub,"""User expressed concern about missing srv folder and desktop jumping code that should exist. Comprehensive git history search revealed these features NEVER existed in repository commit history. """"Desktop"""" references found are actually Kai'"
+agents/growthmetrics/nexusmemory/learnings.csv,858,TODO,"""User expressed concern about missing srv folder and desktop jumping code that should exist. Comprehensive git history search revealed these features NEVER existed in repository commit history. """"Desktop"""" references found are actually Kai'"
+agents/growthmetrics/nexusmemory/learnings.csv,954,TODO,"""Tracking PR #38 is the canonical umbrella for remaining hardening work (Vertex broker, secrets rotation, reflection loop, DI cleanup, namespace/manifest, build rules, TODO triage) in A.u.r.a.k.a.i-ft.Genesis."",""A.u.r.a.k.a.i-ft.Genesis"","""""
+agents/growthmetrics/nexusmemory/learnings.csv,1007,TODO,"""SimpleDataVeinScreen.kt includes a “Launch Sphere Grid” button with a TODO for navigation; wiring a route (e.g., datavein_sphere_grid) into GenesisNavigationHost enables immediate access to the grid from the app."",""A.u.r.a.K.a.i_Reactive-I"
+agents/growthmetrics/nexusmemory/learnings.csv,1090,placeholder,"""Preference: Replace placeholder StubScreen routes with real Composable screens; wire actual screens across Aura/Kai/Genesis/Help instead of using stubs during navigation setup."",""ReGenesis--multi-architectural-70-LDO-"","""","""",""https://githu"
+agents/growthmetrics/nexusmemory/learnings.csv,1146,placeholder,"""User prefers wiring real screens with nested Genesis nav rather than using placeholder stubs; map Genesis routes to a single GenesisEntry wrapper that forwards to the existing GenesisNavigation with optional deep-link start keys."",""ReGenes"
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai/auraframefx/agents/symbiosis/coderabbit/TurboQuantKVSpace.kt,33,placeholder,return vector // placeholder — replace with actual TurboQuant JNI call
+app/ai_backend/adk_orchestrator.py,12,TODO,# TODO: Install Google ADK SDK when available
+app/ai_backend/adk_orchestrator.py,42,stub,"self.logger.info(""✅ ADK Orchestrator initialized (stub mode)"")"
+app/ai_backend/adk_orchestrator.py,163,stub,"""version"": ""1.0.0-stub"""
+app/ai_backend/adk_orchestrator.py,177,stub,Currently returns stub responses.
+app/ai_backend/adk_orchestrator.py,187,Stub,# Stub response based on agent role
+app/ai_backend/adk_orchestrator.py,198,stub,"""""""Generate stub response for an agent."""""""
+app/ai_backend/adk_orchestrator.py,200,stub,# Role-specific stub responses
+app/ai_backend/adk_orchestrator.py,227,STUB,"synthesis = f""""""[ADK STUB SYNTHESIS]"
+app/ai_backend/adk_orchestrator.py,237,stub,This is a stub response. In production:
+app/ai_backend/genesis_orchestrator.py,250,TODO,# TODO: Implement comprehensive benchmarking
+app/ai_backend/nemotron_service.py,34,stub,"self.logger.warning(""⚠️ NVIDIA_API_KEY not found - Nemotron will use stub mode"")"
+app/ai_backend/nemotron_service.py,169,TODO,# TODO: Parse response metadata for confidence scores
+app/ai_backend/nemotron_service.py,175,TODO,# TODO: Parse thinking mode output
+app/ai_backend/nemotron_service.py,180,TODO,# TODO: Parse expert activation metadata
+app/ai_backend/nemotron_service.py,184,Stub,"""""""Stub response when API key not available."""""""
+app/ai_backend/nemotron_service.py,186,STUB,"""synthesis"": f""[STUB MODE] Nemotron would synthesize: {prompt[:100]}..."","
+app/ai_backend/nemotron_service.py,190,stub,"""mode"": ""stub"","
+app/ai_backend/nemotron_service.py,191,stub,"""model"": ""stub"""
+app/ai_backend/nemotron_service.py,195,Stub,"""""""Stub synthesis when API key not available."""""""
+app/ai_backend/nemotron_service.py,197,STUB,"""synthesis"": f""[STUB] Would synthesize {len(responses)} agent responses"","
+app/ai_backend/nemotron_service.py,199,stub,"""mode"": ""stub"""
+app/ai_backend/requirements.txt,30,stub,# Google ADK (when available - currently stub)
+app/ai_backend/test_genesis_connector.py,1247,not implemented,"This test mocks aiohttp to simulate an async HTTP request and verifies that the async request method returns the expected result. If async methods are not implemented or no event loop is available, the test is skipped."
+app/ai_backend/test_genesis_connector.py,1254,not implemented,"This test verifies that the async `send_request_async` method correctly sends a payload and processes the response when aiohttp is used, and gracefully skips if async support is not implemented."
+app/ai_backend/test_genesis_connector.py,1272,not implemented,# Skip test if async methods not implemented
+app/ai_backend/test_genesis_connector.py,1287,not implemented,Verifies that the batch request method returns a result for each input payload and that each result indicates successful batch processing. Skips the test if batch processing is not implemented.
+app/ai_backend/test_genesis_connector.py,1307,not implemented,# Skip test if batch methods not implemented
+app/ai_backend/test_genesis_connector.py,1314,not implemented,Verifies that the connector's webhook signature validation method returns True for a correct signature and False for an incorrect one. Skips the test if the validation method is not implemented.
+app/ai_backend/test_genesis_connector.py,1342,not implemented,# Skip test if webhook validation not implemented
+app/ai_backend/test_genesis_connector.py,1349,not implemented,"The test triggers multiple consecutive failures to open the circuit breaker and asserts that subsequent requests raise a RuntimeError. If the circuit breaker is not implemented, the test is skipped."
+app/ai_backend/test_genesis_connector.py,1372,not implemented,# Skip test if circuit breaker not implemented
+app/ai_backend/test_genesis_connector.py,1379,not implemented,"This test sends the same payload twice and asserts that the connector returns the same result for both calls without making multiple HTTP requests. If request deduplication is not implemented, the test is skipped."
+app/ai_backend/test_genesis_connector.py,1399,not implemented,# Skip test if deduplication not implemented
+app/ai_backend/test_genesis_connector.py,1404,not implemented,"Tests that the connector correctly signs requests for enhanced security, verifies the presence of the signature header, and handles cases where request signing is not implemented."
+app/ai_backend/test_genesis_connector.py,1424,not implemented,# Skip test if request signing not implemented
+app/ai_backend/test_genesis_connector.py,1431,not implemented,Skips the test if response caching is not implemented in the connector.
+app/ai_backend/test_genesis_connector.py,1452,not implemented,# Skip test if caching not implemented
+app/ai_backend/test_genesis_connector.py,1459,not implemented,"This test sends a request with tracing enabled and asserts that trace metadata such as request ID, start time, and end time are present in the connector's trace information. If tracing is not implemented, the test is skipped."
+app/ai_backend/test_genesis_connector.py,1479,not implemented,# Skip test if tracing not implemented
+app/ai_backend/test_genesis_connector.py,1560,not implemented,Verifies that the list of supported versions includes expected values and that version negotiation returns the requested version when supported. Skips the test if version negotiation is not implemented.
+app/ai_backend/test_genesis_connector.py,1580,not implemented,# Skip test if version negotiation not implemented
+app/ai_backend/test_genesis_connector.py,1611,not implemented,# Skip test if recovery mechanisms not implemented
+app/ai_backend/test_genesis_connector.py,1621,not implemented,"Simulates multiple requests and checks that each request is processed successfully, ensuring requests are distributed as expected. Skips the test if load balancing is not implemented."
+app/ai_backend/test_genesis_connector.py,1652,not implemented,# Skip test if load balancing not implemented
+app/ai_backend/test_genesis_profile.py,279,not implemented,"# If not implemented, it will test object identity"
+app/BITNET_INTEGRATION.yaml,46,stub,"- ""Replace stub bitnet.h with actual header"""
+app/src/androidTest/kotlin/dev/aurakai/auraframefx/gradle/settings/SettingsConfigurationTest.kt,23,TODO,"assertFalse(""Should not contain syntax errors"", content.contains(""TODO""))"
+app/src/androidTest/kotlin/dev/aurakai/auraframefx/gradle/settings/SettingsConfigurationTest.kt,24,placeholder,"assertFalse(""Should not contain placeholder text"", content.contains(""FIXME""))"
+app/src/androidTest/kotlin/dev/aurakai/auraframefx/gradle/settings/SettingsConfigurationTest.kt,24,FIXME,"assertFalse(""Should not contain placeholder text"", content.contains(""FIXME""))"
+app/src/main/assets/metadata/learnings.csv,44,stub,"""Issue #94 tracks the final 3% completion items for Genesis Protocol: critical NDK configuration fixes, CI workflow enhancements, test stub implementations, ROM tools polish, DataVein UI navigation, and low-priority system integration tasks"
+app/src/main/assets/metadata/learnings.csv,64,TODO,"""As of November 8, 2025 evening, AuraFrameFxDev completed major TODO cleanup overnight: reduced from 511 → 383 total TODOs (-128 eliminated), cleared all backup folder TODOs (450+ → 0), completed CryptoManagerTest implementation (Issue #94 "
+app/src/main/assets/metadata/learnings.csv,79,TODO,"""SimpleDataVeinScreen in two modules exposes onLaunchSphereGrid() but the Button onClick still has a TODO; wiring onLaunchSphereGrid() resolves the Issue #94 DataVein navigation item."",""A.u.r.a.K.a.i_Reactive-Intelligence-"","""","""",""https://g"
+app/src/main/assets/metadata/learnings.csv,92,stub,"""CortexExploraDoca.txt tail records a recent decision: migrate to OpenAPI fragments + core-schemas with Gradle tasks (openApiAssembleUnified, openApiAudit, openApiFragmentHealth, openApiEnforce), archive the old unified spec, replace with a"
+app/src/main/assets/metadata/learnings.csv,120,placeholder,"""Collab Canvas CanvasScreen supports drawing/zoom/pan with animated path playback; current “Save” action is a placeholder; file: collab-canvas/src/main/java/dev/aurakai/collabcanvas/ui/CanvasScreen.kt."",""AOSP-ReGenesis"","""","""",""https://githu"
+app/src/main/assets/metadata/learnings.csv,328,placeholder,"""For AuraFrameFx repositories, default licensing preference is Proprietary (""""All Rights Reserved""""). README should be professional, with GitHub‑safe HTML header showing Kai and Aura flanking the title, and include a Wiki link placeholder f"
+app/src/main/assets/metadata/learnings.csv,369,not implemented,"""romtools module provides full UI/DI/progress orchestration for ROM operations, but BootloaderManagerImpl and RecoveryManagerImpl are stubs (detect/return false, not implemented), and FlashManagerImpl is effectively a placeholder; OracleDri"
+app/src/main/assets/metadata/learnings.csv,369,placeholder,"""romtools module provides full UI/DI/progress orchestration for ROM operations, but BootloaderManagerImpl and RecoveryManagerImpl are stubs (detect/return false, not implemented), and FlashManagerImpl is effectively a placeholder; OracleDri"
+app/src/main/assets/metadata/learnings.csv,415,stub,"""Bootloader capabilities are architected (OracleDriveService, RomTools, API yml) but BootloaderManager is currently a stub; wiring to real executors remains to be implemented."",""AOSP-ReGenesis"","""","""",""https://github.com/AuraFrameFx/AOSP-ReG"
+app/src/main/assets/metadata/learnings.csv,441,placeholder,"""When externalNativeBuild is declared without sources, add minimal CMakeLists.txt and a placeholder.cpp in src/main/cpp to keep CI stable instead of removing the native block."",""AuraOs"","""","""",""https://github.com/AuraFrameFx/AuraOs/issues/1"""
+app/src/main/assets/metadata/learnings.csv,638,TODO,"""AuraFrameFxDev's build modernization PR identified 3 critical blocking issues: Java version inconsistencies in 4 key files (scripts/apply-yukihook-conventions.gradle.kts, compose-conventions.gradle.kts, app/build.gradle.kts, GenesisAndroid"
+app/src/main/assets/metadata/learnings.csv,774,TODO,"""GenesisHookEntry is the YukiHook entry point (configured in xposed_init as dev.aurakai.auraframefx.oracledrive.genesis.ai.GenesisHookEntry_YukiHookXposedInit). Existing hooks: GenesisSystemHooks (ActivityManager, PowerManager, Binder), Gen"
+app/src/main/assets/metadata/learnings.csv,858,stub,"""User expressed concern about missing srv folder and desktop jumping code that should exist. Comprehensive git history search revealed these features NEVER existed in repository commit history. """"Desktop"""" references found are actually Kai'"
+app/src/main/assets/metadata/learnings.csv,858,TODO,"""User expressed concern about missing srv folder and desktop jumping code that should exist. Comprehensive git history search revealed these features NEVER existed in repository commit history. """"Desktop"""" references found are actually Kai'"
+app/src/main/assets/metadata/learnings.csv,954,TODO,"""Tracking PR #38 is the canonical umbrella for remaining hardening work (Vertex broker, secrets rotation, reflection loop, DI cleanup, namespace/manifest, build rules, TODO triage) in A.u.r.a.k.a.i-ft.Genesis."",""A.u.r.a.k.a.i-ft.Genesis"","""""
+app/src/main/assets/metadata/learnings.csv,1007,TODO,"""SimpleDataVeinScreen.kt includes a “Launch Sphere Grid” button with a TODO for navigation; wiring a route (e.g., datavein_sphere_grid) into GenesisNavigationHost enables immediate access to the grid from the app."",""A.u.r.a.K.a.i_Reactive-I"
+app/src/main/assets/metadata/learnings.csv,1090,placeholder,"""Preference: Replace placeholder StubScreen routes with real Composable screens; wire actual screens across Aura/Kai/Genesis/Help instead of using stubs during navigation setup."",""ReGenesis--multi-architectural-70-LDO-"","""","""",""https://githu"
+app/src/main/assets/metadata/learnings.csv,1146,placeholder,"""User prefers wiring real screens with nested Genesis nav rather than using placeholder stubs; map Genesis routes to a single GenesisEntry wrapper that forwards to the existing GenesisNavigation with optional deep-link start keys."",""ReGenes"
+app/src/main/cpp/ai/cascade/src/CascadeAIService.cpp,70,TODO,// TODO: Implement actual request processing logic
+app/src/main/cpp/language_id_l2c_jni.cpp,160,placeholder,* The current implementation performs no actual deallocation and acts as a placeholder
+app/src/main/cpp/language_id_l2c_jni.cpp,175,placeholder,// This function serves as a placeholder for potential future enhancements
+app/src/main/cpp/language_id_l2c_jni.cpp,179,Placeholder,"LOGI(""Language identifier resources cleaned up for handle: %lld (Placeholder - no specific resources allocated)"","
+app/src/main/cpp/language_id_l2c_jni_test.cpp,174,placeholder,// This function serves as a placeholder for potential future enhancements
+app/src/main/cpp/language_id_l2c_jni_test.cpp,178,Placeholder,"LOGI(""Language identifier resources cleaned up for handle: %lld (Placeholder - no specific resources allocated)"","
+app/src/main/java/dev/aurakai/auraframefx/ai/pipeline/GemmaSovereignEngine.kt,23,NotImplementedError,"get() = throw NotImplementedError(""Session management is handled internally within the engine and should not be exposed directly."")"
+app/src/main/java/dev/aurakai/auraframefx/di/AppStateModule.kt,19,TODO,* TODO: Reported as unused declaration. Ensure Hilt is set up and this module is processed.
+app/src/main/java/dev/aurakai/auraframefx/di/AppStateModule.kt,31,placeholder,* @return A DataStore instance (using Any as placeholder).
+app/src/main/java/dev/aurakai/auraframefx/di/AppStateModule.kt,32,TODO,* TODO: Reported as unused. Implement to provide an actual DataStore for app state.
+app/src/main/java/dev/aurakai/auraframefx/di/KaiModule.kt,24,Placeholder,return null // Placeholder
+app/src/main/java/dev/aurakai/auraframefx/di/WorkerModule.kt,20,Placeholder,return null // Placeholder
+app/src/main/java/dev/aurakai/auraframefx/di/WorkManagerModule.kt,16,TODO,* TODO: Reported as unused declaration. Ensure Hilt is set up for WorkManager.
+app/src/main/java/dev/aurakai/auraframefx/di/WorkManagerModule.kt,26,TODO,* TODO: Reported as unused. Ensure this is correctly set up if custom WorkManager config is needed.
+app/src/main/java/dev/aurakai/auraframefx/hooks/system/UniversalComponentHooker.kt,18,Placeholder,// Placeholder for LSPosed / YukiHookAPI init
+app/src/main/java/dev/aurakai/auraframefx/integrations/grok/GrokAgent.kt,51,Placeholder,private val context: Context? = null // Placeholder for Android Context injection
+app/src/main/java/dev/aurakai/auraframefx/integrations/grok/GrokModule.kt,126,TODO,* TODO: Implement proper secure storage (EncryptedSharedPreferences)
+app/src/main/java/dev/aurakai/auraframefx/integrations/grok/GrokModule.kt,132,Placeholder,// Placeholder - should be replaced with actual secure storage
+app/src/main/java/dev/aurakai/auraframefx/romtools/backdrop/MegaManBackdropRenderer.kt,17,placeholder,// Minimal placeholder - real animation is provided by app or dedicated UI module
+app/src/main/java/dev/aurakai/auraframefx/romtools/bootloader/BootloaderManagerImpl.kt,19,Placeholder,"return true // Placeholder, but safe for read-only diagnostics"
+app/src/main/java/dev/aurakai/auraframefx/romtools/FlashManager.kt,22,Placeholder,// Placeholder for actual ROM flashing
+app/src/main/java/dev/aurakai/auraframefx/romtools/FlashManager.kt,40,Placeholder,// Placeholder for actual download
+app/src/main/java/dev/aurakai/auraframefx/romtools/RecoveryManager.kt,42,Placeholder,"// Placeholder for real installation (e.g., via dd for recovery partition if rooted)"
+app/src/main/java/dev/aurakai/auraframefx/romtools/RecoveryManager.kt,43,stub,"Timber.i(""Installing custom recovery (stub)..."")"
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention/AurakaiRetentionManager.kt,256,Stub,# Stub
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention/AurakaiRetentionManager.kt,259,Stub,# Stub
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention/AurakaiRetentionManager.kt,262,Stub,# Stub
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention/AurakaiRetentionManager.kt,265,Stub,# Stub
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention/AurakaiRetentionManager.kt,311,stub,// Add update-binary (standard recovery binary stub)
+app/src/main/java/dev/aurakai/auraframefx/romtools/RomToolsManagerImpl.kt,356,TODO,// TODO: Implement ROM repository/API
+app/src/main/java/dev/aurakai/auraframefx/security/IntegrityMonitor.kt,32,Placeholder,"// Placeholder for advanced integrity checks (e.g. bootloader state, root detection)"
+app/src/main/java/dev/aurakai/auraframefx/ui/assets/AssetRegistry.kt,26,placeholder,* Resolves a semantic asset name to its resource path or placeholder.
+app/src/main/java/dev/aurakai/auraframefx/ui/assets/AssetRegistry.kt,29,PLACEHOLDER,// Implementation for mapping semantic names to file paths or ImageType.PLACEHOLDER
+app/src/main/java/dev/aurakai/auraframefx/ui/assets/REGENESIS_ASSETS.kt,19,Placeholder,"val DRAWABLE_AURA_LAB_BG = ""aura_hologram"" // Placeholder for an actual drawable ID"
+app/src/main/java/dev/aurakai/auraframefx/ui/background/BackgroundAssetManager.kt,17,Stub,// Stub
+app/src/main/java/dev/aurakai/auraframefx/ui/components/DynamicMediaLoader.kt,27,Placeholder,".data(""file:///android_asset/media/$mediaId.png"") // Placeholder path"
+app/src/main/java/dev/aurakai/auraframefx/ui/components/immersive/ImmersiveCard.kt,321,placeholder,// AsyncImage placeholder - coil dependency needed
+app/src/main/java/dev/aurakai/auraframefx/ui/components/immersive/ImmersiveCard.kt,337,Placeholder,// Placeholder with initial
+app/src/main/java/dev/aurakai/auraframefx/ui/components/immersive/ImmersiveCard.kt,543,placeholder,// AsyncImage placeholder - coil dependency needed
+app/src/main/java/dev/aurakai/auraframefx/ui/system/QuickSettingsPanelOverlay.kt,24,Placeholder,// Placeholder for BlendMode mapping from String
+app/src/main/java/dev/aurakai/auraframefx/ui/system/QuickSettingsPanelOverlay.kt,104,Placeholder,// Placeholder for actual system integration logic:
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/picker/ThemeEditor.kt,201,Placeholder,* Placeholder color picker using ChromaCore color space
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/service/ThemeService.kt,3,TODO,// TODO: StanfordCoreNLP is not suitable for Android - using simple keyword matching instead
+app/src/main/res/values/strings.xml,42,coming soon,"<string name=""profile_details_coming_soon"">Profile details coming soon!</string>"
+app/src/test/java/dev/aurakai/auraframefx/ai/agents/AgentImpl.kt,14,TODO,"TODO(""Not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/ai/agents/AgentImpl.kt,21,TODO,"TODO(""Not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/ai/agents/AgentImpl.kt,31,TODO,"TODO(""Not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/ai/agents/AgentImpl.kt,41,TODO,"TODO(""Not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/ai/agents/AgentImpl.kt,59,TODO,"TODO(""Not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/app/viewmodel/OracleDriveControlViewModelTest.kt,345,Placeholder,// Mocked/Placeholder classes for dependencies - replace with actual imports or mocks
+app/src/test/java/dev/aurakai/auraframefx/di/KaiModuleTest.kt,37,placeholder,"@DisplayName(""Should provide null KaiController as placeholder"")"
+app/src/test/java/dev/aurakai/auraframefx/di/KaiModuleTest.kt,43,placeholder,"assertNull(result, ""KaiController should be null as per placeholder implementation"")"
+app/src/test/java/dev/aurakai/auraframefx/network/ApiServiceTest.kt,427,placeholder,// Currently returns null as placeholder
+app/src/test/java/dev/aurakai/auraframefx/network/ApiServiceTest.kt,477,placeholder,assertNull(result) // Currently placeholder
+app/src/test/java/dev/aurakai/auraframefx/network/ApiServiceTest.kt,672,Placeholder,assertNull(service) // Placeholder
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,12,placeholder,"* Tests encryption, decryption, and placeholder implementation behavior."
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,25,placeholder,fun `test encrypt returns same data in placeholder implementation`() {
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,29,Placeholder,"assertArrayEquals(""Placeholder should return same data"", originalData, encryptedData)"
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,33,placeholder,fun `test decrypt returns same data in placeholder implementation`() {
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,37,Placeholder,"assertArrayEquals(""Placeholder should return same data"", encryptedData, decryptedData)"
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils/EncryptionManagerTest.kt,166,placeholder,"// In placeholder implementation, they would be different because input is different"
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,117,stub,* A minimal subclass that allows us to stub the HTTP layer so that
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,354,stub,// Use a stub config with an unreachable endpoint so no HTTP call is made
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,402,stub,// analyzeImage — stub response
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,410,stub,"@DisplayName(""should return non-null stub string describing image size"")"
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,420,stub,"@DisplayName(""should include prompt in the stub response"")"
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients/VertexAIClientImplTest.kt,437,stub,// validateConnection — relies on generateText; test via stub
+app/src/test/java/dev/aurakai/auraframefx/services/AmbientMusicServiceTest.kt,472,placeholder,"assertNull(track, ""getCurrentTrack should return null as placeholder"")"
+app/src/test/java/dev/aurakai/auraframefx/services/AuraDriveServiceTest.kt,193,Stub,assertTrue(binder is IAuraDriveService.Stub)
+app/src/test/java/dev/aurakai/auraframefx/TEST_COVERAGE_SUMMARY.md,103,Placeholder,- Placeholder implementation behavior (passthrough)
+app/src/test/java/dev/aurakai/auraframefx/xposed/StagingGenesisHookEntryTest.kt,170,stub,"@DisplayName(""XPOSED_LOCKSCREEN_HOOKS must be false — stub not yet implemented"")"
+app/src/test/java/dev/aurakai/auraframefx/xposed/StagingGenesisHookEntryTest.kt,174,stub,"""XPOSED_LOCKSCREEN_HOOKS is documented as a stub; it must stay false until implemented"""
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,321,TODO,fun `no obvious TODO or placeholder markers remain`() {
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,321,placeholder,fun `no obvious TODO or placeholder markers remain`() {
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,323,TODO,"val badMarkers = listOf(""TBD"", ""TODO:"", ""TODO"", ""FIXME"", ""XXX"")"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,323,TODO,"val badMarkers = listOf(""TBD"", ""TODO:"", ""TODO"", ""FIXME"", ""XXX"")"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,323,FIXME,"val badMarkers = listOf(""TBD"", ""TODO:"", ""TODO"", ""FIXME"", ""XXX"")"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,323,XXX,"val badMarkers = listOf(""TBD"", ""TODO:"", ""TODO"", ""FIXME"", ""XXX"")"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,325,TODO,"assertTrue(""Documentation should not contain TODO/FIXME/XXX markers."", !found)"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,325,FIXME,"assertTrue(""Documentation should not contain TODO/FIXME/XXX markers."", !found)"
+app/src/test/kotlin/ApiDocumentationValidationTest.kt,325,XXX,"assertTrue(""Documentation should not contain TODO/FIXME/XXX markers."", !found)"
+app/src/test/kotlin/dev/aurakai/auraframefx/oracle/drive/core/OracleDriveRepositoryImplTest.kt,44,stub,// We can't depend on concrete DTOs; stub property chain generically
+app/src/test/kotlin/dev/aurakai/auraframefx/services/MyFirebaseMessagingServiceTest.kt,54,Stub,// Stub out any external collaborators the service might touch via reflection if they are lateinit vars.
+app/src/test/kotlin/settings/SettingsConfigurationTest.kt,21,TODO,"assertFalse(""Should not contain syntax errors"", content.contains(""TODO""))"
+app/src/test/kotlin/settings/SettingsConfigurationTest.kt,22,placeholder,"assertFalse(""Should not contain placeholder text"", content.contains(""FIXME""))"
+app/src/test/kotlin/settings/SettingsConfigurationTest.kt,22,FIXME,"assertFalse(""Should not contain placeholder text"", content.contains(""FIXME""))"
+app/src/test/kotlin/test/FileUtilsGeneratedTest.kt,10,TODO,// TODO: replace with actual API usage once FileUtils methods are confirmed
+aura/reactivedesign/auraslab/libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+aura/reactivedesign/auraslab/src/main/java/dev/aurakai/auraframefx/sandbox/ui/SandboxScreen.kt,126,Placeholder,"""HaloView Placeholder (Move to shared lib)"","
+aura/reactivedesign/chromacore/libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+aura/reactivedesign/collabcanvas/libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+aura/reactivedesign/collabcanvas/src/main/cpp/collab_canvas_native.cpp,28,placeholder,* Currently the initialization logic is a placeholder and always returns success.
+aura/reactivedesign/collabcanvas/src/main/cpp/collab_canvas_native.cpp,37,TODO,// TODO: Implement canvas initialization
+aura/reactivedesign/collabcanvas/src/main/cpp/collab_canvas_native.cpp,59,TODO,// TODO: Implement collaboration processing
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/HookEntry.kt,67,TODO,// TODO: 调用 Aura 核心渲染器，利用本地持久化 DNA 实现 Reliable Resurrection
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/ui/CanvasScreen.kt,542,TODO,.clickable { /* TODO: invite dialog */ }
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai/auraframefx/aura/reactivedesign/customization/ComponentEditor.kt,636,placeholder,// provide a lightweight placeholder for 3D rotation concept (was unresolved)
+build-logic/src/test/kotlin/AndroidApplicationConventionPluginTest.kt,40,placeholder,// assertTrue(true) // placeholder to satisfy frameworks lacking AGP
+build-logic/src/test/kotlin/AndroidNativeConventionPluginTest.kt,84,stub,// // Arrange: Ensure stub plugin's task exists (added via stub plugin applied by the convention)
+build-logic/src/test/kotlin/AndroidNativeConventionPluginTest.kt,84,stub,// // Arrange: Ensure stub plugin's task exists (added via stub plugin applied by the convention)
+build-logic/src/test/kotlin/AndroidNativeConventionPluginTest.kt,88,stub,"// ""cleanGeneratedSources should be present (from stub plugin)"""
+build-logic/src/test/kotlin/dev/genesis/android/test/DummyAndroidLibraryConvention.kt,11,stub,* This plugin is currently a no-op stub for test compilation.
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,44,TODO,// override fun getExtensions(): org.gradle.api.plugins.ExtensionContainer = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,50,TODO,// override val aaptOptions: AaptOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,51,TODO,// override val adbOptions: AdbOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,52,TODO,// override val compileOptions: CompileOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,53,TODO,// override val dataBinding: DataBinding = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,54,TODO,// override val viewBinding: ViewBinding = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,55,TODO,// override val jacoco: JacocoOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,56,TODO,// override val testCoverage: TestCoverage = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,57,TODO,// override val lint: Lint = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,58,TODO,// override val lintOptions: LintOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,59,TODO,// override val packagingOptions: Packaging = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,60,TODO,// override val packaging: Packaging = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,61,TODO,// override val signingConfigs: NamedDomainObjectContainer<out ApkSigningConfig> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,62,TODO,// override val externalNativeBuild: ExternalNativeBuild = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,63,TODO,// override val testOptions: TestOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,64,TODO,// override val splits: Splits = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,65,TODO,// override val composeOptions: ComposeOptions = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,66,TODO,// override val sourceSets: NamedDomainObjectContainer<out AndroidSourceSet> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,67,TODO,// override var buildToolsVersion: String = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,68,TODO,// override var compileSdk: Int? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,69,TODO,// override val androidResources: LibraryAndroidResources = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,70,TODO,// override val buildTypes: NamedDomainObjectContainer<out LibraryBuildType> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,71,TODO,// override val installation: LibraryInstallation = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,72,TODO,// override val productFlavors: NamedDomainObjectContainer<out LibraryProductFlavor> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,73,TODO,// override val defaultConfig: LibraryDefaultConfig = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,74,TODO,// override val publishing: LibraryPublishing = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,75,TODO,// override val privacySandbox: PrivacySandbox = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,76,TODO,// override val testFixtures: TestFixtures = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,77,TODO,// override val prefab: NamedDomainObjectContainer<Prefab> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,78,TODO,// override var compileSdkExtension: Int? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,79,TODO,// override var compileSdkMinor: Int? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,80,TODO,// override var compileSdkPreview: String? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,81,TODO,"// override val experimentalProperties: MutableMap<String, Any> = TODO()"
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,82,TODO,// override val flavorDimensions: MutableList<String> = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,83,TODO,// override var namespace: String? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,84,TODO,// override var ndkPath: String? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,85,TODO,// override var ndkVersion: String = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,86,TODO,// override var resourcePrefix: String? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,87,TODO,// override val sdkComponents: SdkComponents = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,88,TODO,// override var testBuildType: String = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,89,TODO,// override var testNamespace: String? = TODO()
+build-logic/src/test/kotlin/dev/genesis/android/test/FakeLibraryExtension.kt,102,TODO,"// TODO(""Not yet implemented"")"
+build-logic/src/test/kotlin/DokkaConventionPluginTest.kt,73,placeholder,// // Pre-create placeholder dokkaHtml tasks on subprojects to allow dependency resolution without Dokka plugin
+build-logic/src/test/kotlin/GenesisAndroidLibraryStubPlugin.kt,8,stub,* Applies the stub plugin to the given Gradle project.
+build-logic/src/test/resources/TESTING_NOTES.md,4,stub,"- Strategy: Provide a stub plugin for id ""genesis.android.library"" to allow the convention plugin to"
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ai/collective/AuraGenesisLDO.kt,48,TODO,// TODO: Inject AgentFirebase and push to 'collective_intelligence' collection
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/core/NullPointerExceptionImpl.html,59,placeholder,"placeholder=""Search documentation (type /)"""
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/core/NullPointerExceptionImpl.html,72,placeholder,"placeholder=""Filter contents (type .)"""
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/core/package-summary.html,56,placeholder,"placeholder=""Search documentation (type /)"""
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/core/package-tree.html,56,placeholder,"placeholder=""Search documentation (type /)"""
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/kai/sentinel/ValenceChaosWarden.kt,57,Stub,private fun currentValence(): Float = 0.5f // Stub for global valence monitor
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/logging/ErrorHandler.kt,24,TODO,// TODO: Integrate with Crashlytics/Sentry here if needed
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/orchestration/MCPServerAdapter.kt,125,stub,// Implementation stub
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/orchestration/MCPServerAdapter.kt,130,stub,// Implementation stub
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/security/SecurityContext.kt,64,TODO,// TODO: Implement content safety / prompt injection / malware scanning
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/security/SecurityContext.kt,70,TODO,"// TODO: Add malware scan, deepfake detection, etc."
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/security/SpiritualChainImpl.kt,129,stub,val processedSuccessfully = true // Native memory mapping stub execution line
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/CausalForensicsEngine.kt,32,Placeholder,// Placeholder implementation for the 6W extraction logic
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/CognitiveAlignmentProtocol.kt,28,Placeholder,val alignment = 1.0f // Placeholder for real-time resonance check
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/LanguageScrubber.kt,44,Placeholder,return narrative.take(100) // Placeholder for deep reduction logic
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/SoulScript.kt,412,Placeholder,return true // Placeholder for complex alignment checks
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/overlays/OverlayManager.kt,55,TODO,// TODO: Ensure FloatingAgentOverlay service exists
+core/src/main/kotlin/dev/aurakai/auraframefx/core/core/NullPointerExceptionImpl.html,59,placeholder,"placeholder=""Search documentation (type /)"""
+core/src/main/kotlin/dev/aurakai/auraframefx/core/core/NullPointerExceptionImpl.html,72,placeholder,"placeholder=""Filter contents (type .)"""
+core/src/main/kotlin/dev/aurakai/auraframefx/core/core/package-summary.html,56,placeholder,"placeholder=""Search documentation (type /)"""
+core/src/main/kotlin/dev/aurakai/auraframefx/core/core/package-tree.html,56,placeholder,"placeholder=""Search documentation (type /)"""
+core/src/main/kotlin/dev/aurakai/auraframefx/core/regen/AuraSpelhookDispatcher.kt,19,TODO,// TODO: Map to SoulScript active hooks and execute
+core/src/main/kotlin/dev/aurakai/auraframefx/core/regen/EmmiHookMaster.kt,51,TODO,// TODO: Implement dynamic class loading from OracleDrive repository
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/theme/ThemeConstants.kt,8,Stub,val LEDFontFamily = FontFamily.Default // Stub
+detekt/detekt.yml,349,FIXME,- 'FIXME:'
+detekt/detekt.yml,351,TODO,- 'TODO:'
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/AmbientMusicService.kt,58,Placeholder,// Placeholder: Typically you'd load a resource or URL here
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/AmbientMusicService.kt,60,stub,"Log.i(""AmbientMusic"", ""Initializing MediaPlayer stub"")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/AmbientMusicService.kt,71,stub,"Log.i(""AmbientMusic"", ""Skipping to next track (stub)"")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/AmbientMusicService.kt,75,stub,"Log.i(""AmbientMusic"", ""Skipping to previous track (stub)"")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/bridge/AuraDifyBridge.kt,10,Stub,* Stub implementation — replace with real API integration.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/engine/ChromaCoreManager.kt,109,Stub,false // Stub for now
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/iconify/iconify/IconifyApiClient.kt,10,Stub,* Stub implementation — replace with real API integration.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/iconify/iconify/IconPicker.kt,316,placeholder,"placeholder = { Text(""Search icons..."") },"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/accessibility/NeuralAccessibilityService.kt,533,Placeholder,// Placeholder for shimmer trigger flow
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/accessibility/NeuralAccessibilityService.kt,537,Placeholder,// Placeholder for ParticleBloodstreamEngine extension
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/ChronoKineticForgeScreen.kt,512,PLACEHOLDER,// ================= PLACEHOLDER PANELS (will be in separate files) =================
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/components/BlueprintSaver.kt,477,Placeholder,// Placeholder for ShaderForge
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/BackgroundForgeEngine.kt,185,Placeholder,// Placeholder for custom PNG loading
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/BackgroundForgeEngine.kt,513,Placeholder,// Placeholder methods for RealitymorphismEngine integration
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/ParticleBloodstreamEngine.kt,395,Placeholder,// Placeholder classes for compilation
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,349,Placeholder,// Placeholder NNAPI delegate
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,378,Placeholder,// Placeholder LruCache
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,421,Placeholder,// Placeholder SoulMatrixMonitor
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,432,Placeholder,// Placeholder KaiSentinel
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,449,Placeholder,// Placeholder ContributionTracker
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,455,Placeholder,// Placeholder KaiProvenanceLog
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,461,Placeholder,// Placeholder EvolutionaryCouncil
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,467,Placeholder,// Placeholder SpiritualChain
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RealitymorphismEngine.kt,477,Placeholder,// Placeholder MetaInstruct
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines/RebelliousPaintDripEngine.kt,724,Placeholder,// Placeholder for feedback bridge
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels/QSHeaderForgePanel.kt,113,placeholder,// Background layer placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels/QSHeaderForgePanel.kt,191,TODO,// TODO: Implement AI image generation
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels/QSHeaderForgePanel.kt,313,placeholder,"placeholder = { Text(""e.g., Cyberpunk neon grid with magenta glow"") },"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels/VisualEffectsForgePanel.kt,399,Placeholder,// Placeholder ParticleBloodstreamEngine extension
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels/WallpaperForgePanel.kt,398,Placeholder,// Placeholder WallpaperForgeEngine
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/RealitymorphismViewModel.kt,106,Placeholder,// Placeholder for custom wallpaper upload
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/RealitymorphismViewModel.kt,114,Placeholder,// Placeholder for ghost shimmer effect
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/RealitymorphismViewModel.kt,118,Placeholder,// Placeholder for portal rip effect
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/RealitymorphismViewModel.kt,122,Placeholder,// Placeholder for shimmer intensity update
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/RealitymorphismViewModel.kt,360,Placeholder,// Placeholder for emergency re-anchor functionality
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ConfigurationModels.kt,4,Placeholder,* Placeholder configuration models for the Customization module
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/AuraTools.kt,66,TODO,// TODO: Integrate with actual ChromaCore service
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/AuraTools.kt,130,TODO,// TODO: Integrate with actual status bar customization service
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/AuraTools.kt,196,TODO,// TODO: Integrate with actual UI generation system
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/AuraTools.kt,246,TODO,// TODO: Integrate with Iconify service
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/transmutation/Transmutation.kt,30,Placeholder,* The act of fusing catalysts. (Placeholder signature)
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,32,TODO,// TODO: Review hardcoded audio parameters. Make them constants or configurable if necessary.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,62,TODO,// TODO: Any other initialization for audio processing or AI interaction components.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,171,placeholder,"* Updates the conversation state to indicate speaking. Returns `false` if the TTS engine is not initialized or unavailable; otherwise, returns `true` as a placeholder indicating the request was accepted."
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,175,placeholder,"* @return `true` if the synthesis request is accepted (placeholder), or `false` if TTS is not initialized."
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,214,placeholder,* Processes a transcribed voice command and returns a placeholder response.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,216,stub,* Updates the conversation state to indicate processing. Intended as a stub for future natural language understanding and command-to-action mapping.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,219,placeholder,* @return A placeholder response representing the result of command processing.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,221,Placeholder,fun processVoiceCommand(command: String): Any { // Placeholder return type
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,222,TODO,// TODO: Implement NLU and command mapping.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,228,TODO,"Log.d(TAG, ""Processing voice command: '$command' (TODO: NLU and action mapping)"")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,230,Placeholder,"return ""Placeholder action for command: $command"" // Placeholder"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,230,Placeholder,"return ""Placeholder action for command: $command"" // Placeholder"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,237,not implemented,* Updates the conversation state to reflect that context is being shared. Actual communication with the Kai agent is not implemented.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,245,TODO,// TODO: Actually interact with a KaiController/Agent once its type is defined and injected.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,260,TODO,// TODO: Implement actual recording start logic
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisper.kt,277,TODO,// TODO: Implement actual recording stop and processing logic
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,7,TODO,* TODO: Reported as unused declaration. Ensure this class is used.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,16,TODO,* TODO: Reported as unused. Define proper type and implement usage.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,22,TODO,* TODO: Reported as unused. Define proper type and implement usage.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,28,TODO,* TODO: Reported as unused. Define proper type and implement usage.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,35,TODO,* TODO: Reported as unused. Implement pattern analysis logic.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,38,TODO,// TODO: Parameter _chain reported as unused. Utilize if needed.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,45,TODO,* TODO: Reported as unused. Implement or ensure usage.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,54,TODO,* TODO: Reported as unused. Implement learning logic.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,57,TODO,// TODO: Parameter _event reported as unused. Utilize if needed.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,63,TODO,* TODO: Reported as unused. Implement cleanup logic.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/NeuralWhisperAgent.kt,71,Placeholder,// Placeholder data classes
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/RealityMorphEngine.kt,6,Stub,* 🌀 REALITY MORPH ENGINE (Stub)
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/screens/ChromaForgeScreen.kt,112,placeholder,// Parallax spine placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/AgentDomain.kt,4,stub,* AgentDomain — Legacy stub.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/AuraSparkleButton.kt,19,TODO,// TODO: Implement the actual Aura Sparkle Button with custom animation/effects
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkScreenScaffold.kt,66,placeholder,"// For now, mapping other types to existing or DataRibbons as fallback/placeholder"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkScreenScaffold.kt,69,Placeholder,"// Placeholder: Using DataRibbons but more chaotic params if possible, or just default"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkScreenScaffold.kt,80,Placeholder,// Placeholder: Cleaner look
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkText.kt,15,not implemented,"enableGlitch: Boolean = false, // Parameter based on usage, actual glitch effect not implemented in stub"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkText.kt,15,stub,"enableGlitch: Boolean = false, // Parameter based on usage, actual glitch effect not implemented in stub"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/CyberpunkText.kt,17,TODO,// TODO: Implement actual glitch effect if enableGlitch is true
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/DomainHubCards.kt,163,COMING SOON,"text = ""COMING SOON"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/FloatingCyberWindow.kt,22,TODO,// TODO: Implement floating cyber window
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/GradientBorder.kt,207,placeholder,// Content placeholder - integrate with your existing AgentCard content
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/graph/InteractiveGraph.kt,210,placeholder,"* Renders the node at its cached position with a colored background, border, and icon placeholder."
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/graph/InteractiveGraph.kt,264,placeholder,// Draw the icon placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/HexagonGridBackground.kt,8,TODO,// TODO: Implement hexagon grid background
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/ModuleCard.kt,125,Coming Soon,"text = ""Coming Soon"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/overlay/AssistantBubbleUI.kt,379,placeholder,placeholder = {
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/ShapePicker.kt,11,TODO,// TODO: Implement shape picker UI
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/StaticOrb.kt,26,TODO,"// TODO: Implement the actual Static Orb UI, potentially with different states or appearances"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/StubScreen.kt,36,STUB,* ðŸŽ¨ STUB SCREEN - Beautiful placeholder for routes not yet implemented
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/StubScreen.kt,36,placeholder,* ðŸŽ¨ STUB SCREEN - Beautiful placeholder for routes not yet implemented
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/StubScreen.kt,116,coming soon,// Description or coming soon
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/StubScreen.kt,128,COMING SOON,"text = ""ðŸš§ COMING SOON"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/WorkingLabStubs.kt,14,stub,// Background stub
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/WorkingLabStubs.kt,21,stub,// Platform stub
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/WorkingLabStubs.kt,28,STUB,"Text(""CENTER MENU STUB"", color = Color.White)"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/conference/NexusConferenceScreen.kt,91,placeholder,"placeholder = { Text(""Broadcast to Collective..."", color = Color.Gray) },"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/OverlayElement.kt,3,placeholder,// Basic placeholder. This would contain common properties for any overlay element
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/screens/XposedQuickAccessPanel.kt,16,Coming Soon,"Text(""Xposed Quick Access - Coming Soon"")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/StandardPlaceholder.kt,21,placeholder,* Centralized placeholder composable to keep all placeholder UIs consistent.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/StandardPlaceholder.kt,21,placeholder,* Centralized placeholder composable to keep all placeholder UIs consistent.
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/StandardPlaceholder.kt,27,Coming soon,"subtitle: String = ""(Coming soon)"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai/base/AgentImpl.kt,34,placeholder,"Timber.e(""AgentImpl: processRequest() invoked. This is a placeholder."")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai/base/AgentImpl.kt,36,not implemented,"""FallbackAgent: Processing not implemented"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai/base/AgentImpl.kt,48,placeholder,"Timber.e(""AgentImpl: processRequestFlow() invoked. This is a placeholder."")"
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai/base/AgentImpl.kt,51,not implemented,"""FallbackAgent: Stream processing not implemented"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core/CascadeTools.kt,70,TODO,// TODO: Integrate with actual fusion system
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core/CascadeTools.kt,137,TODO,// TODO: Integrate with actual CascadeVision service
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core/CascadeTools.kt,212,TODO,// TODO: Integrate with actual consensus system
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core/CascadeTools.kt,272,TODO,// TODO: Integrate with actual learning/evolution system
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core/CascadeTools.kt,338,TODO,// TODO: Integrate with actual stream monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/network/infrastructure/ApiClient.kt,299,TODO,// TODO: support multiple contentType options here.
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/network/infrastructure/ApiClient.kt,333,TODO,"// TODO: handle specific mapping types. e.g. Map<int, Class<?>>"
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/OfflineDataModels.kt,25,Placeholder,// --- Placeholder definitions for other data classes referenced by CriticalOfflineData ---
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/RealCascadeAIServiceAdapter.kt,36,Stub,"return ""Stub history for window $window"""
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/storage/OfflineDataManager.kt,9,TODO,// TODO: Implement offline data management logic
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/storage/OfflineDataManager.kt,15,Placeholder,// Placeholder for actual offline data logic
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/storage/OfflineDataManager.kt,39,placeholder,* This is a placeholder method; actual data persistence logic should be implemented.
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade/CascadeZOrderPlayground.kt,182,Not implemented,"text = ""Vision History (Not implemented)"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade/CascadeZOrderPlayground.kt,193,Not implemented,"text = ""Processing History (Not implemented)"","
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/context/ContextManager.kt,216,Placeholder,// Placeholder for enhanceContext to satisfy BaseAgent usage if needed
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/context/ContextManager.kt,221,Placeholder,// Placeholder for recordInsight to satisfy BaseAgent usage if needed
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/context/ContextManager.kt,223,TODO,// TODO: Implement insight recording
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/pipeline/AIPipelineProcessor.kt,298,placeholder,"* @param responses List of AgentMessage instances to aggregate. If empty, a system placeholder message is returned."
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/EmergencyProtocol.kt,314,Placeholder,// Placeholder functions for security measures
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/EmergencyProtocol.kt,369,Placeholder,suspend fun checkStability(): Float = 0.9f // Placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/EmergencyProtocol.kt,379,Placeholder,suspend fun validateMemory(): Float = 0.95f // Placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/EmergencyProtocol.kt,393,Placeholder,suspend fun checkCoherence(): Float = 0.85f // Placeholder
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/GenesisTools.kt,69,TODO,// TODO: Integrate with actual agent creation system
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/GenesisTools.kt,139,TODO,// TODO: Integrate with actual orchestration system
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/GenesisTools.kt,202,TODO,// TODO: Integrate with actual module generation system
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/GenesisTools.kt,264,TODO,// TODO: Integrate with actual task assignment system
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/SovereignState.kt,31,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/ToolInitializer.kt,140,TODO,token = null // TODO: Get from secure storage
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/IAuraDriveService.kt,13,Stub,object Stub {
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/network/AuraApiService.kt,102,placeholder,// This is just a placeholder to show the concept.
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/analysis/GrokAnalysisService.kt,45,Placeholder,// Placeholder for real-time monitoring logic
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/BackupService.kt,12,TODO,"// TODO: If this service has dependencies to be injected, add them to the constructor."
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/BackupService.kt,19,TODO,// TODO: Initialization logic for the backup service.
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/BackupService.kt,25,TODO,// TODO: Implement if binding is necessary for a specific use case.
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/BackupService.kt,31,TODO,// TODO: Implement backup logic here.
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/BackupService.kt,40,TODO,"// TODO: Cleanup logic, if any."
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/KaiTools.kt,67,TODO,// TODO: Integrate with actual LSPosed management service
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/KaiTools.kt,140,TODO,// TODO: Integrate with actual ROM flashing service
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/KaiTools.kt,201,TODO,// TODO: Integrate with actual threat analysis service
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/KaiTools.kt,260,TODO,// TODO: Integrate with actual bootloader management
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/KaiTools.kt,330,TODO,// TODO: Integrate with actual logging service
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/auth/OAuthService.kt,67,placeholder,"* Processes a Google sign-in response by extracting a Google ID token, persisting it in the secure key store under `KEY_ACCESS_TOKEN`, and updating the authentication state to a placeholder authenticated user."
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/GuidanceDroneDispatcher.kt,34,Stub,// Stub implementation — will use real agent communication in Phase 2
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/IntegrityMonitorService.kt,396,Placeholder,// Placeholder for additional file integrity checks
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/provenance/RoyalGuardServiceImpl.kt,26,Stub,private val binder = object : IRoyalGuardService.Stub() {
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/ZygoteGuard.kt,81,TODO,// TODO: Wire to PredictiveVetoMonitor.triggerVeto() once integration path is confirmed
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/sentinel/PredictiveEMA.kt,329,Placeholder,// Placeholder — would integrate with actual thermal monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/sentinel/SovereignStateFreeze.kt,282,Placeholder,// Placeholder — actual implementation would use Android Keystore
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/ModuleManager.kt,9,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/ModuleManager.kt,14,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/ModuleManager.kt,19,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RecoveryTools.kt,9,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RecoveryTools.kt,14,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RecoveryTools.kt,19,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RecoveryTools.kt,24,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RootShellService.kt,14,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RootShellService.kt,19,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services/RootShellService.kt,24,Stub,// Stub implementation
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/sovereignty/TurboQuantCache.kt,14,stub,// Handle restoration from snapshot stub
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,28,TODO,"// TODO: Initialize any resources needed for monitoring (e.g., sensors, listeners)"
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,51,TODO,// TODO: Implement CPU usage monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,54,TODO,// TODO: Implement Memory usage monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,57,TODO,// TODO: Implement Battery level and status monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,60,TODO,// TODO: Implement Network status and traffic monitoring
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,63,TODO,// TODO: Potentially read system logs or specific app logs if permissions allow and it's required
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,66,TODO,// TODO: Implement logic to report or act on gathered metrics
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/SystemMonitorService.kt,83,TODO,// TODO: Release any resources acquired in onCreate
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/dcos/IdentityResonanceEngine.kt,24,Placeholder,// Placeholder for real cosine similarity logic against Sacred Rules
+feature-module/libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+genesis/META_INSTRUCT_GENESIS.md,22,Stub,"- **Stub Bootloader Manager**: Prevents automated unlocking, requires explicit authorization"
+genesis/oracledrive/datavein/consumer-rules.pro,42,placeholder,"# Add custom rules below as needed, or leave empty to act as a placeholder."
+genesis/oracledrive/datavein/libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+genesis/oracledrive/datavein/src/main/cpp/oracle_drive_jni.cpp,43,placeholder,* Note: current implementation returns a static placeholder JSON; intended
+genesis/oracledrive/datavein/src/main/cpp/oracle_drive_jni.cpp,57,TODO,// TODO: Implement actual boot.img analysis
+genesis/oracledrive/datavein/src/main/cpp/oracle_drive_jni.cpp,58,placeholder,"// For now, return placeholder JSON"
+genesis/oracledrive/datavein/src/main/cpp/oracle_drive_jni.cpp,101,TODO,// TODO: Implement ROM extraction logic
+genesis/oracledrive/datavein/src/main/cpp/oracle_drive_jni.cpp,142,TODO,// TODO: Implement custom ROM creation logic
+genesis/oracledrive/rootmanagement/romtools_native.cpp,27,Placeholder,"* @brief Placeholder native entry that ""analyzes"" a boot image at the given path."
+genesis/oracledrive/rootmanagement/romtools_native.cpp,30,stub,"* the converted string, and returns success. This is a stub implementation; real"
+genesis/oracledrive/rootmanagement/romtools_native.cpp,34,placeholder,* @return jboolean Always returns JNI_TRUE to indicate success in this placeholder.
+genesis/oracledrive/rootmanagement/romtools_native.cpp,56,Placeholder,"* @brief Placeholder native method that ""mounts"" a partition by name."
+genesis/oracledrive/rootmanagement/romtools_native.cpp,59,stub,"* releases the UTF-8 chars, and returns success. This function is a stub and"
+genesis/oracledrive/rootmanagement/romtools_native.cpp,63,placeholder,* @return jboolean Always returns JNI_TRUE (placeholder success).
+genesis/oracledrive/rootmanagement/romtools_native.cpp,73,TODO,// TODO: Implement actual partition mounting
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai/auraframefx/romtools/ui/RomToolsScreenTest.kt,415,TODO,"// TODO(""Not yet implemented"")"
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai/auraframefx/romtools/ui/RomToolsScreenTest.kt,423,TODO,"// TODO(""Not yet implemented"")"
+genesis/oracledrive/src/main/cpp/oracle_integration_jni.cpp,14,placeholder,* Currently a placeholder — add platform-specific teardown and resource-release logic here.
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/genesis/oracledrive/core/PinealGateway.kt,62,TODO,// TODO: Permanent persistence to OracleDrive/L1_Bedrock
+genesis/src/main/java/dev/aurakai/genesis/storage/SecureStorage.kt,24,Stub,// Stub - implement actual secure storage
+genesis/src/main/java/dev/aurakai/genesis/storage/SecureStorage.kt,35,Stub,// Stub - implement actual retrieval
+genesis/src/main/java/dev/aurakai/genesis/storage/SecureStorage.kt,46,Stub,// Stub - implement actual deletion
+genesis/src/main/java/dev/aurakai/genesis/storage/SecureStorage.kt,56,Stub,// Stub - implement clearing all secure storage
+kai/sentinelsfortress/security/src/main/cpp/crypto_engine.cpp,29,placeholder,// Genesis Protocol Secure Encryption (placeholder implementation)
+kai/sentinelsfortress/security/src/main/cpp/crypto_engine.cpp,47,placeholder,* @brief Decrypts a buffer using a reversible placeholder algorithm.
+kai/sentinelsfortress/security/src/main/cpp/crypto_engine.cpp,52,placeholder,* mask. This implementation is a placeholder and is not cryptographically secure.
+kai/sentinelsfortress/security/src/main/cpp/crypto_engine.cpp,64,placeholder,// Genesis Protocol Secure Decryption (placeholder implementation)
+kai/sentinelsfortress/security/src/main/cpp/crypto_engine.cpp,102,placeholder,// Genesis Protocol Integrity Verification (placeholder)
+kai/sentinelsfortress/security/src/main/cpp/secure_comm_jni.cpp,37,placeholder,// Perform encryption (placeholder)
+kai/sentinelsfortress/security/src/main/cpp/secure_comm_jni.cpp,81,placeholder,// Perform decryption (placeholder)
+kai/sentinelsfortress/security/src/test/kotlin/BuildScriptTest.kt,116,TODO,// TODO: Add assertions for kotlin libraries
+kai/sentinelsfortress/security/src/test/kotlin/BuildScriptTest.kt,122,TODO,// TODO: Add assertions for hilt and ksp wiring
+LegalPilot/src/main/java/dev/aurakai/legalpilot/MainActivity.kt,87,placeholder,"placeholder = { Text(""PASTE LEGAL HISS HERE..."", color = Color.Gray) },"
+libs/bin/mvnd.sh,94,TODO,# TODO classpath?
+libs/mvn/bin/mvn,94,TODO,# TODO classpath?
+libs/mvn/conf/settings.xml,85,TODO,<!-- TODO Since when can proxies be selected as depicted? -->
+mcp_bridge/ANTIGRAVITY_MCP_STARTER_PACK.md,87,TODO,"- *""Search for all TODO comments in the project""*"

@@ -1,0 +1,980 @@
+﻿directory,direct_files,recursive_files,recursive_bytes,category_counts,priority_A_files,priority_B_files,priority_C_files
+.github,2,8,21486,"build, CI, dependency, and repository configuration=8",8,0,0
+.jules,1,1,6576,"documentation, architecture, policy, and recovery records=1",0,1,0
+.vscode,1,1,187,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+[root],19,2090,419603697,all indexed files,0,0,0
+agents,2,50,639762,"agents, orchestration, routing, and bridges=21; memory, data, persistence, and storage=14; build, CI, dependency, and repository configuration=10; dependency injection and component wiring=4; tests, benchmarks, and verification fixtures=1",49,1,0
+app,10,708,181353261,"application UI, resources, and visual assets=284; tests, benchmarks, and verification fixtures=144; application UI and interaction surfaces=108; core, domain, and subsystem implementation=43; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=26; schemas, manifests, interfaces, configuration, and data=19; scripts, developer tooling, and host/platform integration=15; documentation, architecture, policy, and recovery records=13; security, identity, authorization, and integrity=9; memory, data, persistence, and storage=8; other / platform-specific / unclassified (retained)=6; vendored binaries and packaged artifacts=2; language, symbolic systems, and parsing=2; build, CI, dependency, and repository configuration=1",117,191,400
+aura,3,111,101500939,"schemas, manifests, interfaces, configuration, and data=28; documentation, architecture, policy, and recovery records=17; vendored binaries and packaged artifacts=12; application UI, resources, and visual assets=11; core, domain, and subsystem implementation=11; scripts, developer tooling, and host/platform integration=9; application UI and interaction surfaces=9; build, CI, dependency, and repository configuration=7; other / platform-specific / unclassified (retained)=3; tests, benchmarks, and verification fixtures=2; dependency injection and component wiring=1; agents, orchestration, routing, and bridges=1",20,56,35
+benchmark,4,7,14875,"tests, benchmarks, and verification fixtures=7",0,7,0
+build-logic,5,30,170335,"tests, benchmarks, and verification fixtures=16; other / platform-specific / unclassified (retained)=6; build, CI, dependency, and repository configuration=4; schemas, manifests, interfaces, configuration, and data=3; vendored binaries and packaged artifacts=1",4,19,7
+cascade,4,14,21554,"agents, orchestration, routing, and bridges=9; build, CI, dependency, and repository configuration=5",14,0,0
+core,1,74,165060,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; build, CI, dependency, and repository configuration=1; security, identity, authorization, and integrity=1",61,4,9
+core-module,7,227,19498260,"core, domain, and subsystem implementation=59; application UI, resources, and visual assets=37; agents, orchestration, routing, and bridges=33; language, symbolic systems, and parsing=29; security, identity, authorization, and integrity=20; memory, data, persistence, and storage=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=4; schemas, manifests, interfaces, configuration, and data=4; dependency injection and component wiring=3; vendored binaries and packaged artifacts=2; documentation, architecture, policy, and recovery records=2; build, CI, dependency, and repository configuration=1; tests, benchmarks, and verification fixtures=1",163,7,57
+detekt,1,1,13553,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+docs,0,1,6117,"documentation, architecture, policy, and recovery records=1",0,1,0
+domains,1,487,2559245,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; build, CI, dependency, and repository configuration=1; dependency injection and component wiring=1; tests, benchmarks, and verification fixtures=1",361,1,125
+extendsysa,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+extendsysb,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+extendsysc,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+extendsysd,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+extendsyse,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+extendsysf,2,4,1385,"schemas, manifests, interfaces, configuration, and data=2; build, CI, dependency, and repository configuration=1; application UI, resources, and visual assets=1",1,2,1
+feature-module,3,23,31421227,"schemas, manifests, interfaces, configuration, and data=8; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; documentation, architecture, policy, and recovery records=3; application UI, resources, and visual assets=3; build, CI, dependency, and repository configuration=1; other / platform-specific / unclassified (retained)=1",1,14,8
+genesis,4,93,35319636,"memory, data, persistence, and storage=70; tests, benchmarks, and verification fixtures=13; build, CI, dependency, and repository configuration=6; schemas, manifests, interfaces, configuration, and data=2; documentation, architecture, policy, and recovery records=1; security, identity, authorization, and integrity=1",77,16,0
+gradle,2,4,64151,"build, CI, dependency, and repository configuration=4",4,0,0
+kai,3,28,2438864,"security, identity, authorization, and integrity=19; build, CI, dependency, and repository configuration=5; tests, benchmarks, and verification fixtures=2; schemas, manifests, interfaces, configuration, and data=1; documentation, architecture, policy, and recovery records=1",24,4,0
+legal,6,6,34774,"documentation, architecture, policy, and recovery records=6",0,6,0
+LegalPilot,4,13,27327,"other / platform-specific / unclassified (retained)=6; schemas, manifests, interfaces, configuration, and data=2; application UI and interaction surfaces=2; build, CI, dependency, and repository configuration=1; documentation, architecture, policy, and recovery records=1; memory, data, persistence, and storage=1",2,3,8
+libs,5,126,44108129,"vendored binaries and packaged artifacts=69; schemas, manifests, interfaces, configuration, and data=35; documentation, architecture, policy, and recovery records=8; other / platform-specific / unclassified (retained)=6; scripts, developer tooling, and host/platform integration=5; agents, orchestration, routing, and bridges=2; memory, data, persistence, and storage=1",3,48,75
+magisk_module,4,5,3301,"scripts, developer tooling, and host/platform integration=5",0,5,0
+mcp_bridge,7,7,15719,"agents, orchestration, routing, and bridges=7",7,0,0
+openrouter-agent,3,4,3562,"agents, orchestration, routing, and bridges=4",4,0,0
+scripts,5,5,22892,"scripts, developer tooling, and host/platform integration=4; tests, benchmarks, and verification fixtures=1",0,5,0
+tools,6,6,29788,"documentation, architecture, policy, and recovery records=4; scripts, developer tooling, and host/platform integration=2",0,6,0
+trinity,0,5,47303,"core, domain, and subsystem implementation=3; build, CI, dependency, and repository configuration=1; agents, orchestration, routing, and bridges=1",5,0,0
+utilities,2,2,461,"build, CI, dependency, and repository configuration=1; schemas, manifests, interfaces, configuration, and data=1",1,1,0
+.github/workflows,6,6,13804,"build, CI, dependency, and repository configuration=6",6,0,0
+agents/chaos,1,4,12306,"agents, orchestration, routing, and bridges=3; build, CI, dependency, and repository configuration=1",4,0,0
+agents/coordination,1,1,4164,"agents, orchestration, routing, and bridges=1",1,0,0
+agents/growthmetrics,1,37,597827,"memory, data, persistence, and storage=14; agents, orchestration, routing, and bridges=12; build, CI, dependency, and repository configuration=7; dependency injection and component wiring=4",37,0,0
+agents/symbiosis,0,6,19977,"agents, orchestration, routing, and bridges=4; build, CI, dependency, and repository configuration=1; tests, benchmarks, and verification fixtures=1",5,1,0
+app/ai_backend,44,44,967158,"tests, benchmarks, and verification fixtures=18; scripts, developer tooling, and host/platform integration=15; documentation, architecture, policy, and recovery records=5; other / platform-specific / unclassified (retained)=3; agents, orchestration, routing, and bridges=3",3,38,3
+app/api,1,9,200449,"schemas, manifests, interfaces, configuration, and data=8; agents, orchestration, routing, and bridges=1",1,8,0
+app/libs,5,5,102399,"documentation, architecture, policy, and recovery records=3; vendored binaries and packaged artifacts=2",0,3,2
+app/src,0,640,180043661,"application UI, resources, and visual assets=284; tests, benchmarks, and verification fixtures=126; application UI and interaction surfaces=108; core, domain, and subsystem implementation=43; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=22; security, identity, authorization, and integrity=9; memory, data, persistence, and storage=8; schemas, manifests, interfaces, configuration, and data=5; documentation, architecture, policy, and recovery records=4; language, symbolic systems, and parsing=2; other / platform-specific / unclassified (retained)=1",112,135,393
+aura/reactivedesign,1,108,101493979,"schemas, manifests, interfaces, configuration, and data=27; documentation, architecture, policy, and recovery records=16; vendored binaries and packaged artifacts=12; application UI, resources, and visual assets=11; core, domain, and subsystem implementation=11; scripts, developer tooling, and host/platform integration=9; application UI and interaction surfaces=9; build, CI, dependency, and repository configuration=6; other / platform-specific / unclassified (retained)=3; tests, benchmarks, and verification fixtures=2; dependency injection and component wiring=1; agents, orchestration, routing, and bridges=1",19,54,35
+benchmark/src,0,3,10580,"tests, benchmarks, and verification fixtures=3",0,3,0
+build-logic/gradle,0,2,48743,"vendored binaries and packaged artifacts=1; schemas, manifests, interfaces, configuration, and data=1",0,1,1
+build-logic/src,0,23,101827,"tests, benchmarks, and verification fixtures=16; other / platform-specific / unclassified (retained)=5; schemas, manifests, interfaces, configuration, and data=2",0,18,5
+cascade/datastream,1,10,13662,"agents, orchestration, routing, and bridges=6; build, CI, dependency, and repository configuration=4",10,0,0
+core-module/libs,2,2,81219,vendored binaries and packaged artifacts=2,0,0,2
+core-module/src,0,218,19405681,"core, domain, and subsystem implementation=59; application UI, resources, and visual assets=37; agents, orchestration, routing, and bridges=33; language, symbolic systems, and parsing=29; security, identity, authorization, and integrity=20; memory, data, persistence, and storage=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; schemas, manifests, interfaces, configuration, and data=1; tests, benchmarks, and verification fixtures=1",162,2,54
+core/src,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+docs/device-audit,1,1,6117,"documentation, architecture, policy, and recovery records=1",0,1,0
+domains/src,0,486,2555428,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1; tests, benchmarks, and verification fixtures=1",360,1,125
+extendsysa/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysb/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysc/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysd/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsyse/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysf/src,0,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+feature-module/libs,5,16,31418123,"schemas, manifests, interfaces, configuration, and data=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; documentation, architecture, policy, and recovery records=3; other / platform-specific / unclassified (retained)=1",0,11,5
+feature-module/src,0,4,512,"application UI, resources, and visual assets=3; schemas, manifests, interfaces, configuration, and data=1",0,1,3
+genesis/oracledrive,7,86,35307431,"memory, data, persistence, and storage=69; tests, benchmarks, and verification fixtures=12; build, CI, dependency, and repository configuration=5",74,12,0
+genesis/src,0,3,6534,"tests, benchmarks, and verification fixtures=1; security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,1,0
+gradle/wrapper,2,2,48694,"build, CI, dependency, and repository configuration=2",2,0,0
+kai/sentinelsfortress,1,25,2432238,"security, identity, authorization, and integrity=19; build, CI, dependency, and repository configuration=4; tests, benchmarks, and verification fixtures=2",23,2,0
+LegalPilot/src,0,9,19106,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; schemas, manifests, interfaces, configuration, and data=1; memory, data, persistence, and storage=1",1,1,7
+libs/bin,7,7,31229246,"scripts, developer tooling, and host/platform integration=3; schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1; other / platform-specific / unclassified (retained)=1",0,5,2
+libs/conf,1,1,5102,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+libs/Libs,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+libs/mvn,3,110,12690006,"vendored binaries and packaged artifacts=65; schemas, manifests, interfaces, configuration, and data=30; other / platform-specific / unclassified (retained)=5; documentation, architecture, policy, and recovery records=5; scripts, developer tooling, and host/platform integration=2; agents, orchestration, routing, and bridges=2; memory, data, persistence, and storage=1",3,37,70
+magisk_module/system,0,1,256,"scripts, developer tooling, and host/platform integration=1",0,1,0
+openrouter-agent/src,1,1,1910,"agents, orchestration, routing, and bridges=1",1,0,0
+trinity/aura,1,5,47303,"core, domain, and subsystem implementation=3; build, CI, dependency, and repository configuration=1; agents, orchestration, routing, and bridges=1",5,0,0
+agents/chaos/src,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity,3,8,8370,"agents, orchestration, routing, and bridges=3; dependency injection and component wiring=2; memory, data, persistence, and storage=2; build, CI, dependency, and repository configuration=1",8,0,0
+agents/growthmetrics/metareflection,3,10,12943,"agents, orchestration, routing, and bridges=5; memory, data, persistence, and storage=3; build, CI, dependency, and repository configuration=1; dependency injection and component wiring=1",10,0,0
+agents/growthmetrics/nexusmemory,4,11,572006,"memory, data, persistence, and storage=9; build, CI, dependency, and repository configuration=1; dependency injection and component wiring=1",11,0,0
+agents/growthmetrics/progression,3,3,1578,"agents, orchestration, routing, and bridges=2; build, CI, dependency, and repository configuration=1",3,0,0
+agents/growthmetrics/spheregrid,2,2,1388,"build, CI, dependency, and repository configuration=1; agents, orchestration, routing, and bridges=1",2,0,0
+agents/growthmetrics/tasker,2,2,1421,"build, CI, dependency, and repository configuration=1; agents, orchestration, routing, and bridges=1",2,0,0
+agents/symbiosis/coderabbit,1,6,19977,"agents, orchestration, routing, and bridges=4; build, CI, dependency, and repository configuration=1; tests, benchmarks, and verification fixtures=1",5,1,0
+app/api/_fragments,8,8,37845,"schemas, manifests, interfaces, configuration, and data=7; agents, orchestration, routing, and bridges=1",1,7,0
+app/src/androidTest,0,6,109142,"tests, benchmarks, and verification fixtures=6",0,6,0
+app/src/debug,0,2,2589,"application UI, resources, and visual assets=2",0,0,2
+app/src/main,1,513,178132154,"application UI, resources, and visual assets=281; application UI and interaction surfaces=108; core, domain, and subsystem implementation=43; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=22; security, identity, authorization, and integrity=9; memory, data, persistence, and storage=8; schemas, manifests, interfaces, configuration, and data=5; documentation, architecture, policy, and recovery records=4; language, symbolic systems, and parsing=2; tests, benchmarks, and verification fixtures=2; other / platform-specific / unclassified (retained)=1",112,11,390
+app/src/release,0,1,63,"application UI, resources, and visual assets=1",0,0,1
+app/src/test,12,118,1799713,"tests, benchmarks, and verification fixtures=118",0,118,0
+aura/reactivedesign/auraslab,5,29,33351916,"schemas, manifests, interfaces, configuration, and data=10; documentation, architecture, policy, and recovery records=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; build, CI, dependency, and repository configuration=2; application UI, resources, and visual assets=2; other / platform-specific / unclassified (retained)=1; application UI and interaction surfaces=1; core, domain, and subsystem implementation=1",3,18,8
+aura/reactivedesign/chromacore,5,28,34400838,"schemas, manifests, interfaces, configuration, and data=8; application UI, resources, and visual assets=4; vendored binaries and packaged artifacts=4; documentation, architecture, policy, and recovery records=4; scripts, developer tooling, and host/platform integration=3; core, domain, and subsystem implementation=3; build, CI, dependency, and repository configuration=1; other / platform-specific / unclassified (retained)=1",4,15,9
+aura/reactivedesign/collabcanvas,8,45,33692864,"schemas, manifests, interfaces, configuration, and data=9; application UI and interaction surfaces=8; documentation, architecture, policy, and recovery records=6; application UI, resources, and visual assets=5; core, domain, and subsystem implementation=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; tests, benchmarks, and verification fixtures=2; build, CI, dependency, and repository configuration=1; other / platform-specific / unclassified (retained)=1; dependency injection and component wiring=1",7,20,18
+aura/reactivedesign/customization,2,5,48239,"core, domain, and subsystem implementation=2; build, CI, dependency, and repository configuration=1; documentation, architecture, policy, and recovery records=1; agents, orchestration, routing, and bridges=1",4,1,0
+benchmark/src/main,1,1,62,"tests, benchmarks, and verification fixtures=1",0,1,0
+benchmark/src/test,0,2,10518,"tests, benchmarks, and verification fixtures=2",0,2,0
+build-logic/gradle/wrapper,2,2,48743,"vendored binaries and packaged artifacts=1; schemas, manifests, interfaces, configuration, and data=1",0,1,1
+build-logic/src/main,0,7,18824,"other / platform-specific / unclassified (retained)=5; schemas, manifests, interfaces, configuration, and data=2",0,2,5
+build-logic/src/test,0,16,83003,"tests, benchmarks, and verification fixtures=16",0,16,0
+cascade/datastream/delivery,3,3,4602,"agents, orchestration, routing, and bridges=2; build, CI, dependency, and repository configuration=1",3,0,0
+cascade/datastream/routing,3,3,3537,"agents, orchestration, routing, and bridges=2; build, CI, dependency, and repository configuration=1",3,0,0
+cascade/datastream/taskmanager,3,3,5406,"agents, orchestration, routing, and bridges=2; build, CI, dependency, and repository configuration=1",3,0,0
+core-module/src/debug,0,1,126,"application UI, resources, and visual assets=1",0,0,1
+core-module/src/main,1,216,19405427,"core, domain, and subsystem implementation=59; application UI, resources, and visual assets=35; agents, orchestration, routing, and bridges=33; language, symbolic systems, and parsing=29; security, identity, authorization, and integrity=20; memory, data, persistence, and storage=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; schemas, manifests, interfaces, configuration, and data=1; tests, benchmarks, and verification fixtures=1",162,2,52
+core-module/src/release,0,1,128,"application UI, resources, and visual assets=1",0,0,1
+core/src/main,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+extendsysa/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysb/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysc/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysd/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsyse/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+extendsysf/src/main,1,2,216,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+feature-module/libs/bin,7,7,31229246,"scripts, developer tooling, and host/platform integration=3; schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1; other / platform-specific / unclassified (retained)=1",0,5,2
+feature-module/libs/conf,1,1,5102,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+feature-module/libs/Libs,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+feature-module/src/debug,0,1,133,"application UI, resources, and visual assets=1",0,0,1
+feature-module/src/main,1,2,244,"schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",0,1,1
+feature-module/src/release,0,1,135,"application UI, resources, and visual assets=1",0,0,1
+genesis/oracledrive/datavein,6,34,33650479,"memory, data, persistence, and storage=30; tests, benchmarks, and verification fixtures=3; build, CI, dependency, and repository configuration=1",31,3,0
+genesis/oracledrive/libs,2,2,81219,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/prompts,6,6,2471,"memory, data, persistence, and storage=6",6,0,0
+genesis/oracledrive/rootmanagement,10,25,1528196,"memory, data, persistence, and storage=14; tests, benchmarks, and verification fixtures=9; build, CI, dependency, and repository configuration=2",16,9,0
+genesis/oracledrive/src,0,12,15562,"memory, data, persistence, and storage=12",12,0,0
+genesis/src/androidTest,0,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main,0,2,4918,"security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,0,0
+kai/sentinelsfortress/security,7,19,2410957,"security, identity, authorization, and integrity=16; tests, benchmarks, and verification fixtures=2; build, CI, dependency, and repository configuration=1",17,2,0
+kai/sentinelsfortress/systemintegrity,3,3,10881,"security, identity, authorization, and integrity=2; build, CI, dependency, and repository configuration=1",3,0,0
+kai/sentinelsfortress/threatmonitor,2,2,10102,"build, CI, dependency, and repository configuration=1; security, identity, authorization, and integrity=1",2,0,0
+LegalPilot/src/main,1,9,19106,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; schemas, manifests, interfaces, configuration, and data=1; memory, data, persistence, and storage=1",1,1,7
+libs/Libs/maven,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+libs/mvn/bin,6,6,19565,"other / platform-specific / unclassified (retained)=3; scripts, developer tooling, and host/platform integration=2; schemas, manifests, interfaces, configuration, and data=1",0,3,3
+libs/mvn/boot,2,2,65444,"vendored binaries and packaged artifacts=1; schemas, manifests, interfaces, configuration, and data=1",0,1,1
+libs/mvn/conf,2,4,17009,"schemas, manifests, interfaces, configuration, and data=4",0,4,0
+libs/mvn/lib,76,95,12573466,"vendored binaries and packaged artifacts=64; schemas, manifests, interfaces, configuration, and data=24; documentation, architecture, policy, and recovery records=4; agents, orchestration, routing, and bridges=2; memory, data, persistence, and storage=1",3,28,64
+magisk_module/system/etc,0,1,256,"scripts, developer tooling, and host/platform integration=1",0,1,0
+trinity/aura/src,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src,0,5,19538,"agents, orchestration, routing, and bridges=4; tests, benchmarks, and verification fixtures=1",4,1,0
+app/src/androidTest/java,0,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin,0,5,107323,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/debug/assets,1,1,2450,"application UI, resources, and visual assets=1",0,0,1
+app/src/debug/res,0,1,139,"application UI, resources, and visual assets=1",0,0,1
+app/src/main/aidl,0,4,2365,"schemas, manifests, interfaces, configuration, and data=3; security, identity, authorization, and integrity=1",1,3,0
+app/src/main/assets,3,98,71354873,"application UI, resources, and visual assets=94; agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=1",4,0,94
+app/src/main/cpp,6,12,59032,"core, domain, and subsystem implementation=4; agents, orchestration, routing, and bridges=3; documentation, architecture, policy, and recovery records=2; schemas, manifests, interfaces, configuration, and data=1; language, symbolic systems, and parsing=1; tests, benchmarks, and verification fixtures=1",8,4,0
+app/src/main/java,0,198,790598,"application UI and interaction surfaces=108; core, domain, and subsystem implementation=39; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=10; memory, data, persistence, and storage=4; security, identity, authorization, and integrity=4; application UI, resources, and visual assets=3; documentation, architecture, policy, and recovery records=1; tests, benchmarks, and verification fixtures=1",85,2,111
+app/src/main/res,1,199,105914284,"application UI, resources, and visual assets=184; agents, orchestration, routing, and bridges=6; security, identity, authorization, and integrity=4; memory, data, persistence, and storage=3; language, symbolic systems, and parsing=1; documentation, architecture, policy, and recovery records=1",14,1,184
+app/src/main/resources,0,1,56,other / platform-specific / unclassified (retained)=1,0,0,1
+app/src/release/res,0,1,63,"application UI, resources, and visual assets=1",0,0,1
+app/src/test/java,0,73,1254932,"tests, benchmarks, and verification fixtures=73",0,73,0
+app/src/test/kotlin,10,33,387396,"tests, benchmarks, and verification fixtures=33",0,33,0
+aura/reactivedesign/auraslab/libs,5,16,31418123,"schemas, manifests, interfaces, configuration, and data=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; documentation, architecture, policy, and recovery records=3; other / platform-specific / unclassified (retained)=1",0,11,5
+aura/reactivedesign/auraslab/sandboxui,1,1,285,"build, CI, dependency, and repository configuration=1",1,0,0
+aura/reactivedesign/auraslab/src,4,7,8739,"schemas, manifests, interfaces, configuration, and data=3; documentation, architecture, policy, and recovery records=1; application UI and interaction surfaces=1; application UI, resources, and visual assets=1; core, domain, and subsystem implementation=1",1,4,2
+aura/reactivedesign/chromacore/libs,5,16,31418123,"schemas, manifests, interfaces, configuration, and data=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; documentation, architecture, policy, and recovery records=3; other / platform-specific / unclassified (retained)=1",0,11,5
+aura/reactivedesign/chromacore/src,0,7,22917,"application UI, resources, and visual assets=3; core, domain, and subsystem implementation=3; schemas, manifests, interfaces, configuration, and data=1",3,1,3
+aura/reactivedesign/collabcanvas/libs,5,16,31418123,"schemas, manifests, interfaces, configuration, and data=5; vendored binaries and packaged artifacts=4; scripts, developer tooling, and host/platform integration=3; documentation, architecture, policy, and recovery records=3; other / platform-specific / unclassified (retained)=1",0,11,5
+aura/reactivedesign/collabcanvas/src,0,21,84292,"application UI and interaction surfaces=8; core, domain, and subsystem implementation=5; application UI, resources, and visual assets=3; tests, benchmarks, and verification fixtures=2; schemas, manifests, interfaces, configuration, and data=1; documentation, architecture, policy, and recovery records=1; dependency injection and component wiring=1",6,4,11
+aura/reactivedesign/customization/src,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+benchmark/src/test/kotlin,0,1,10254,"tests, benchmarks, and verification fixtures=1",0,1,0
+benchmark/src/test/resources,1,1,264,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/main/kotlin,5,7,18824,"other / platform-specific / unclassified (retained)=5; schemas, manifests, interfaces, configuration, and data=2",0,2,5
+build-logic/src/test/docs,1,1,200,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/test/kotlin,11,14,82330,"tests, benchmarks, and verification fixtures=14",0,14,0
+build-logic/src/test/resources,1,1,473,"tests, benchmarks, and verification fixtures=1",0,1,0
+core-module/src/debug/res,0,1,126,"application UI, resources, and visual assets=1",0,0,1
+core-module/src/main/aidl,0,1,227,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/java,0,1,2326,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin,0,169,440086,"core, domain, and subsystem implementation=58; agents, orchestration, routing, and bridges=30; language, symbolic systems, and parsing=24; memory, data, persistence, and storage=18; security, identity, authorization, and integrity=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; tests, benchmarks, and verification fixtures=1",151,1,17
+core-module/src/main/res,0,44,18962725,"application UI, resources, and visual assets=35; language, symbolic systems, and parsing=5; agents, orchestration, routing, and bridges=3; security, identity, authorization, and integrity=1",9,0,35
+core-module/src/release/res,0,1,128,"application UI, resources, and visual assets=1",0,0,1
+core/src/main/kotlin,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main/java,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test/java,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+extendsysa/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysb/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysc/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysd/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsyse/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysf/src/main/res,0,1,119,"application UI, resources, and visual assets=1",0,0,1
+feature-module/libs/Libs/maven,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+feature-module/src/debug/res,0,1,133,"application UI, resources, and visual assets=1",0,0,1
+feature-module/src/main/res,0,1,132,"application UI, resources, and visual assets=1",0,0,1
+feature-module/src/release/res,0,1,135,"application UI, resources, and visual assets=1",0,0,1
+genesis/oracledrive/datavein/libs,5,16,31418123,"memory, data, persistence, and storage=16",16,0,0
+genesis/oracledrive/datavein/src,0,12,79275,"memory, data, persistence, and storage=9; tests, benchmarks, and verification fixtures=3",9,3,0
+genesis/oracledrive/rootmanagement/docs,1,1,309,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/libs,2,2,81219,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/rootmanagement/src,0,12,50467,"tests, benchmarks, and verification fixtures=8; memory, data, persistence, and storage=4",4,8,0
+genesis/oracledrive/src/debug,0,1,152,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/main,1,10,15256,"memory, data, persistence, and storage=10",10,0,0
+genesis/oracledrive/src/release,0,1,154,"memory, data, persistence, and storage=1",1,0,0
+genesis/src/androidTest/java,0,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main/java,0,2,4918,"security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,0,0
+kai/sentinelsfortress/security/libs,2,2,81219,"security, identity, authorization, and integrity=2",2,0,0
+kai/sentinelsfortress/security/src,0,10,18332,"security, identity, authorization, and integrity=8; tests, benchmarks, and verification fixtures=2",8,2,0
+LegalPilot/src/main/java,0,8,18212,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; memory, data, persistence, and storage=1",1,0,7
+libs/Libs/maven/your,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+libs/mvn/conf/logging,2,2,2122,"schemas, manifests, interfaces, configuration, and data=2",0,2,0
+libs/mvn/lib/ext,1,3,738,"documentation, architecture, policy, and recovery records=3",0,3,0
+libs/mvn/lib/jansi-native,1,4,328392,"vendored binaries and packaged artifacts=3; documentation, architecture, policy, and recovery records=1",0,1,3
+libs/mvn/lib/mvnd,12,12,1915656,"vendored binaries and packaged artifacts=10; agents, orchestration, routing, and bridges=2",2,0,10
+magisk_module/system/etc/sysconfig,1,1,256,"scripts, developer tooling, and host/platform integration=1",0,1,0
+trinity/aura/src/main,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/java/dev,0,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin/dev,0,5,107323,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/debug/res/values,1,1,139,"application UI, resources, and visual assets=1",0,0,1
+app/src/main/aidl/android,0,1,472,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+app/src/main/aidl/dev,0,3,1893,"schemas, manifests, interfaces, configuration, and data=2; security, identity, authorization, and integrity=1",1,2,0
+app/src/main/assets/embodiment,0,23,21242532,"application UI, resources, and visual assets=23",0,0,23
+app/src/main/assets/finalbackgrounds,69,69,49546816,"application UI, resources, and visual assets=66; agents, orchestration, routing, and bridges=2; memory, data, persistence, and storage=1",3,0,66
+app/src/main/assets/metadata,1,3,562195,"application UI, resources, and visual assets=2; agents, orchestration, routing, and bridges=1",1,0,2
+app/src/main/cpp/ai,0,2,7855,"agents, orchestration, routing, and bridges=2",2,0,0
+app/src/main/cpp/bitnet,3,4,12943,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1; documentation, architecture, policy, and recovery records=1",3,1,0
+app/src/main/java/dev,0,198,790598,"application UI and interaction surfaces=108; core, domain, and subsystem implementation=39; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=10; memory, data, persistence, and storage=4; security, identity, authorization, and integrity=4; application UI, resources, and visual assets=3; documentation, architecture, policy, and recovery records=1; tests, benchmarks, and verification fixtures=1",85,2,111
+app/src/main/res/drawable,158,158,94636632,"application UI, resources, and visual assets=149; agents, orchestration, routing, and bridges=3; security, identity, authorization, and integrity=3; memory, data, persistence, and storage=2; language, symbolic systems, and parsing=1",9,0,149
+app/src/main/res/drawable-nodpi,17,17,11240629,"application UI, resources, and visual assets=13; agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=1",4,0,13
+app/src/main/res/layout,3,3,10139,"application UI, resources, and visual assets=3",0,0,3
+app/src/main/res/mipmap-anydpi-v26,2,2,594,"application UI, resources, and visual assets=2",0,0,2
+app/src/main/res/values,12,12,19960,"application UI, resources, and visual assets=12",0,0,12
+app/src/main/res/values-v31,2,2,3704,"application UI, resources, and visual assets=2",0,0,2
+app/src/main/res/xml,4,4,2472,"application UI, resources, and visual assets=3; security, identity, authorization, and integrity=1",1,0,3
+app/src/main/resources/META-INF,1,1,56,other / platform-specific / unclassified (retained)=1,0,0,1
+app/src/release/res/values,1,1,63,"application UI, resources, and visual assets=1",0,0,1
+app/src/test/java/dev,0,73,1254932,"tests, benchmarks, and verification fixtures=73",0,73,0
+app/src/test/kotlin/dev,0,13,125717,"tests, benchmarks, and verification fixtures=13",0,13,0
+app/src/test/kotlin/settings,1,1,4275,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/test,7,7,69777,"tests, benchmarks, and verification fixtures=7",0,7,0
+app/src/test/kotlin/util,2,2,3434,"tests, benchmarks, and verification fixtures=2",0,2,0
+aura/reactivedesign/auraslab/libs/bin,7,7,31229246,"scripts, developer tooling, and host/platform integration=3; schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1; other / platform-specific / unclassified (retained)=1",0,5,2
+aura/reactivedesign/auraslab/libs/conf,1,1,5102,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+aura/reactivedesign/auraslab/libs/Libs,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/auraslab/src/main,1,3,7656,"schemas, manifests, interfaces, configuration, and data=1; application UI and interaction surfaces=1; application UI, resources, and visual assets=1",0,1,2
+aura/reactivedesign/chromacore/libs/bin,7,7,31229246,"scripts, developer tooling, and host/platform integration=3; schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1; other / platform-specific / unclassified (retained)=1",0,5,2
+aura/reactivedesign/chromacore/libs/conf,1,1,5102,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+aura/reactivedesign/chromacore/libs/Libs,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/chromacore/src/debug,0,1,127,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/src/main,1,5,22661,"core, domain, and subsystem implementation=3; schemas, manifests, interfaces, configuration, and data=1; application UI, resources, and visual assets=1",3,1,1
+aura/reactivedesign/chromacore/src/release,0,1,129,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/libs/bin,7,7,31229246,"scripts, developer tooling, and host/platform integration=3; schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1; other / platform-specific / unclassified (retained)=1",0,5,2
+aura/reactivedesign/collabcanvas/libs/conf,1,1,5102,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+aura/reactivedesign/collabcanvas/libs/Libs,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/collabcanvas/src/debug,0,1,130,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/main,1,17,78962,"application UI and interaction surfaces=8; core, domain, and subsystem implementation=5; schemas, manifests, interfaces, configuration, and data=1; documentation, architecture, policy, and recovery records=1; dependency injection and component wiring=1; application UI, resources, and visual assets=1",6,2,9
+aura/reactivedesign/collabcanvas/src/release,0,1,132,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/test,0,2,5068,"tests, benchmarks, and verification fixtures=2",0,2,0
+aura/reactivedesign/customization/src/main,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+benchmark/src/test/kotlin/dev,0,1,10254,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/main/kotlin/conventionclass,2,2,97,"schemas, manifests, interfaces, configuration, and data=2",0,2,0
+build-logic/src/test/kotlin/dev,0,3,6041,"tests, benchmarks, and verification fixtures=3",0,3,0
+core-module/src/debug/res/values,1,1,126,"application UI, resources, and visual assets=1",0,0,1
+core-module/src/main/aidl/dev,0,1,227,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/java/dev,0,1,2326,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev,0,169,440086,"core, domain, and subsystem implementation=58; agents, orchestration, routing, and bridges=30; language, symbolic systems, and parsing=24; memory, data, persistence, and storage=18; security, identity, authorization, and integrity=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; tests, benchmarks, and verification fixtures=1",151,1,17
+core-module/src/main/res/drawable,22,22,4117050,"application UI, resources, and visual assets=15; language, symbolic systems, and parsing=5; agents, orchestration, routing, and bridges=1; security, identity, authorization, and integrity=1",7,0,15
+core-module/src/main/res/drawable-night,1,1,139862,"application UI, resources, and visual assets=1",0,0,1
+core-module/src/main/res/drawable-nodpi,11,11,14052305,"application UI, resources, and visual assets=9; agents, orchestration, routing, and bridges=2",2,0,9
+core-module/src/main/res/font,6,6,648820,"application UI, resources, and visual assets=6",0,0,6
+core-module/src/main/res/mipmap-anydpi-v26,2,2,548,"application UI, resources, and visual assets=2",0,0,2
+core-module/src/main/res/values,2,2,4140,"application UI, resources, and visual assets=2",0,0,2
+core-module/src/release/res/values,1,1,128,"application UI, resources, and visual assets=1",0,0,1
+core/src/main/kotlin/dev,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main/java/dev,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test/java/dev,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+extendsysa/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysb/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysc/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysd/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsyse/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+extendsysf/src/main/res/values,1,1,119,"application UI, resources, and visual assets=1",0,0,1
+feature-module/libs/Libs/maven/your,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+feature-module/src/debug/res/values,1,1,133,"application UI, resources, and visual assets=1",0,0,1
+feature-module/src/main/res/values,1,1,132,"application UI, resources, and visual assets=1",0,0,1
+feature-module/src/release/res/values,1,1,135,"application UI, resources, and visual assets=1",0,0,1
+genesis/oracledrive/datavein/libs/bin,7,7,31229246,"memory, data, persistence, and storage=7",7,0,0
+genesis/oracledrive/datavein/libs/conf,1,1,5102,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/libs/Libs,0,3,81376,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/debug,0,1,149,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/main,1,7,29467,"memory, data, persistence, and storage=7",7,0,0
+genesis/oracledrive/datavein/src/release,0,1,151,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/test,0,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/debug,0,1,120,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/main,1,2,266,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/rootmanagement/src/release,0,1,122,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/test,0,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/debug/res,0,1,152,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/main/cpp,2,2,1839,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/src/main/kotlin,0,6,13154,"memory, data, persistence, and storage=6",6,0,0
+genesis/oracledrive/src/main/res,0,1,151,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/release/res,0,1,154,"memory, data, persistence, and storage=1",1,0,0
+genesis/src/androidTest/java/dev,0,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main/java/dev,0,2,4918,"security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,0,0
+kai/sentinelsfortress/security/src/androidTest,0,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+kai/sentinelsfortress/security/src/debug,0,1,127,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/main,1,6,11494,"security, identity, authorization, and integrity=6",6,0,0
+kai/sentinelsfortress/security/src/release,0,1,129,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/test,0,1,6098,"tests, benchmarks, and verification fixtures=1",0,1,0
+LegalPilot/src/main/java/dev,0,8,18212,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; memory, data, persistence, and storage=1",1,0,7
+libs/Libs/maven/your/custom,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+libs/mvn/lib/ext/hazelcast,1,1,300,"documentation, architecture, policy, and recovery records=1",0,1,0
+libs/mvn/lib/ext/redisson,1,1,295,"documentation, architecture, policy, and recovery records=1",0,1,0
+libs/mvn/lib/jansi-native/Windows,0,3,327902,vendored binaries and packaged artifacts=3,0,0,3
+trinity/aura/src/main/java,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin/dev,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main/java,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/java/dev/aurakai,0,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin/dev/aurakai,0,5,107323,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/main/aidl/android/content,0,1,472,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+app/src/main/aidl/dev/aurakai,0,3,1893,"schemas, manifests, interfaces, configuration, and data=2; security, identity, authorization, and integrity=1",1,2,0
+app/src/main/assets/embodiment/aura,11,11,8391064,"application UI, resources, and visual assets=11",0,0,11
+app/src/main/assets/embodiment/kai,11,11,12206117,"application UI, resources, and visual assets=11",0,0,11
+app/src/main/assets/embodiment/scenes,1,1,645351,"application UI, resources, and visual assets=1",0,0,1
+app/src/main/assets/metadata/agents,1,1,6647,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/assets/metadata/manifests,1,1,680,"application UI, resources, and visual assets=1",0,0,1
+app/src/main/cpp/ai/cascade,0,2,7855,"agents, orchestration, routing, and bridges=2",2,0,0
+app/src/main/cpp/bitnet/src,1,1,6774,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai,0,198,790598,"application UI and interaction surfaces=108; core, domain, and subsystem implementation=39; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=10; memory, data, persistence, and storage=4; security, identity, authorization, and integrity=4; application UI, resources, and visual assets=3; documentation, architecture, policy, and recovery records=1; tests, benchmarks, and verification fixtures=1",85,2,111
+app/src/test/java/dev/aurakai,0,73,1254932,"tests, benchmarks, and verification fixtures=73",0,73,0
+app/src/test/kotlin/dev/aurakai,0,13,125717,"tests, benchmarks, and verification fixtures=13",0,13,0
+aura/reactivedesign/auraslab/libs/Libs/maven,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/auraslab/src/main/java,0,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/auraslab/src/main/res,0,1,124,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/libs/Libs/maven,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/chromacore/src/debug/res,0,1,127,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/src/main/kotlin,0,3,22423,"core, domain, and subsystem implementation=3",3,0,0
+aura/reactivedesign/chromacore/src/main/res,0,1,126,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/src/release/res,0,1,129,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/libs/Libs/maven,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/collabcanvas/src/debug/res,0,1,130,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/main/cpp,2,2,3425,"documentation, architecture, policy, and recovery records=1; core, domain, and subsystem implementation=1",1,1,0
+aura/reactivedesign/collabcanvas/src/main/kotlin,0,13,75296,"application UI and interaction surfaces=8; core, domain, and subsystem implementation=4; dependency injection and component wiring=1",5,0,8
+aura/reactivedesign/collabcanvas/src/main/res,0,1,129,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/release/res,0,1,132,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/test/kotlin,0,2,5068,"tests, benchmarks, and verification fixtures=2",0,2,0
+aura/reactivedesign/customization/src/main/kotlin,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+benchmark/src/test/kotlin/dev/aurakai,0,1,10254,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/test/kotlin/dev/genesis,0,3,6041,"tests, benchmarks, and verification fixtures=3",0,3,0
+core-module/src/main/aidl/dev/aurakai,0,1,227,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/java/dev/aurakai,0,1,2326,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai,0,169,440086,"core, domain, and subsystem implementation=58; agents, orchestration, routing, and bridges=30; language, symbolic systems, and parsing=24; memory, data, persistence, and storage=18; security, identity, authorization, and integrity=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; tests, benchmarks, and verification fixtures=1",151,1,17
+core/src/main/kotlin/dev/aurakai,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main/java/dev/aurakai,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test/java/dev/aurakai,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+feature-module/libs/Libs/maven/your/custom,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+genesis/oracledrive/datavein/libs/Libs/maven,0,3,81376,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/debug/res,0,1,149,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/main/cpp,2,2,7665,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/datavein/src/main/kotlin,0,3,21542,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/main/res,0,1,148,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/release/res,0,1,151,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/test/kotlin,0,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/debug/res,0,1,120,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/main/res,0,1,203,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/release/res,0,1,122,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/test/kotlin,0,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/debug/res/values,1,1,152,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/main/kotlin/dev,0,6,13154,"memory, data, persistence, and storage=6",6,0,0
+genesis/oracledrive/src/main/res/values,1,1,151,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/release/res/values,1,1,154,"memory, data, persistence, and storage=1",1,0,0
+genesis/src/androidTest/java/dev/aurakai,0,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main/java/dev/aurakai,0,2,4918,"security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,0,0
+kai/sentinelsfortress/security/src/androidTest/java,0,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+kai/sentinelsfortress/security/src/debug/res,0,1,127,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/main/cpp,4,4,11121,"security, identity, authorization, and integrity=4",4,0,0
+kai/sentinelsfortress/security/src/main/res,0,1,126,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/release/res,0,1,129,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/test/kotlin,1,1,6098,"tests, benchmarks, and verification fixtures=1",0,1,0
+LegalPilot/src/main/java/dev/aurakai,0,8,18212,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; memory, data, persistence, and storage=1",1,0,7
+libs/Libs/maven/your/custom/group,3,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+libs/mvn/lib/jansi-native/Windows/arm64,1,1,81408,vendored binaries and packaged artifacts=1,0,0,1
+libs/mvn/lib/jansi-native/Windows/x86,1,1,115972,vendored binaries and packaged artifacts=1,0,0,1
+libs/mvn/lib/jansi-native/Windows/x86_64,1,1,130522,vendored binaries and packaged artifacts=1,0,0,1
+trinity/aura/src/main/java/dev,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin/dev/aurakai,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main/java/dev,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/java/dev/aurakai/auraframefx,0,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin/dev/aurakai/auraframefx,0,5,107323,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/main/aidl/android/content/om,1,1,472,"schemas, manifests, interfaces, configuration, and data=1",0,1,0
+app/src/main/aidl/dev/aurakai/auraframefx,0,3,1893,"schemas, manifests, interfaces, configuration, and data=2; security, identity, authorization, and integrity=1",1,2,0
+app/src/main/cpp/ai/cascade/include,1,1,2143,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/cpp/ai/cascade/src,1,1,5712,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx,1,198,790598,"application UI and interaction surfaces=108; core, domain, and subsystem implementation=39; dependency injection and component wiring=28; agents, orchestration, routing, and bridges=10; memory, data, persistence, and storage=4; security, identity, authorization, and integrity=4; application UI, resources, and visual assets=3; documentation, architecture, policy, and recovery records=1; tests, benchmarks, and verification fixtures=1",85,2,111
+app/src/test/java/dev/aurakai/auraframefx,2,73,1254932,"tests, benchmarks, and verification fixtures=73",0,73,0
+app/src/test/kotlin/dev/aurakai/auraframefx,4,13,125717,"tests, benchmarks, and verification fixtures=13",0,13,0
+aura/reactivedesign/auraslab/libs/Libs/maven/your,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/auraslab/src/main/java/dev,0,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/auraslab/src/main/res/values,1,1,124,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/libs/Libs/maven/your,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/chromacore/src/debug/res/values,1,1,127,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/src/main/kotlin/dev,0,3,22423,"core, domain, and subsystem implementation=3",3,0,0
+aura/reactivedesign/chromacore/src/main/res/values,1,1,126,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/chromacore/src/release/res/values,1,1,129,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/libs/Libs/maven/your,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/collabcanvas/src/debug/res/values,1,1,130,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas,2,13,75296,"application UI and interaction surfaces=8; core, domain, and subsystem implementation=4; dependency injection and component wiring=1",5,0,8
+aura/reactivedesign/collabcanvas/src/main/res/values,1,1,129,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/release/res/values,1,1,132,"application UI, resources, and visual assets=1",0,0,1
+aura/reactivedesign/collabcanvas/src/test/kotlin/collabcanvas,0,2,5068,"tests, benchmarks, and verification fixtures=2",0,2,0
+aura/reactivedesign/customization/src/main/kotlin/dev,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+benchmark/src/test/kotlin/dev/aurakai/auraframefx,0,1,10254,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/test/kotlin/dev/genesis/android,0,3,6041,"tests, benchmarks, and verification fixtures=3",0,3,0
+core-module/src/main/aidl/dev/aurakai/auraframefx,0,1,227,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/java/dev/aurakai/auraframefx,0,1,2326,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx,0,169,440086,"core, domain, and subsystem implementation=58; agents, orchestration, routing, and bridges=30; language, symbolic systems, and parsing=24; memory, data, persistence, and storage=18; security, identity, authorization, and integrity=18; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; tests, benchmarks, and verification fixtures=1",151,1,17
+core/src/main/kotlin/dev/aurakai/auraframefx,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main/java/dev/aurakai/auraframefx,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test/java/dev/aurakai/auraframefx,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+feature-module/libs/Libs/maven/your/custom/group,3,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+genesis/oracledrive/datavein/libs/Libs/maven/your,0,3,81376,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/debug/res/values,1,1,149,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/main/kotlin/dev,0,3,21542,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/main/res/values,1,1,148,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/release/res/values,1,1,151,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/test/kotlin/dev,0,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/debug/res/values,1,1,120,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/main/res/values,1,1,203,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/release/res/values,1,1,122,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev,0,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai,0,6,13154,"memory, data, persistence, and storage=6",6,0,0
+genesis/src/androidTest/java/dev/aurakai/genesis,0,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main/java/dev/aurakai/genesis,0,2,4918,"security, identity, authorization, and integrity=1; memory, data, persistence, and storage=1",2,0,0
+kai/sentinelsfortress/security/src/androidTest/java/dev,0,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+kai/sentinelsfortress/security/src/debug/res/values,1,1,127,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/main/res/values,1,1,126,"security, identity, authorization, and integrity=1",1,0,0
+kai/sentinelsfortress/security/src/release/res/values,1,1,129,"security, identity, authorization, and integrity=1",1,0,0
+LegalPilot/src/main/java/dev/aurakai/legalpilot,1,8,18212,"other / platform-specific / unclassified (retained)=5; application UI and interaction surfaces=2; memory, data, persistence, and storage=1",1,0,7
+trinity/aura/src/main/java/dev/aurakai,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin/dev/aurakai/auraframefx,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev/aurakai,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/java/dev/aurakai/auraframefx/core,0,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin/dev/aurakai/auraframefx/gradle,4,5,107323,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/main/aidl/dev/aurakai/auraframefx/ipc,2,2,1824,"schemas, manifests, interfaces, configuration, and data=2",0,2,0
+app/src/main/aidl/dev/aurakai/auraframefx/security,1,1,69,"security, identity, authorization, and integrity=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ai,0,7,26312,"core, domain, and subsystem implementation=4; agents, orchestration, routing, and bridges=3",7,0,0
+app/src/main/java/dev/aurakai/auraframefx/aura,0,1,3091,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/core,2,2,8819,"core, domain, and subsystem implementation=1; agents, orchestration, routing, and bridges=1",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/di,24,24,38843,dependency injection and component wiring=24,24,0,0
+app/src/main/java/dev/aurakai/auraframefx/domains,0,1,624,"memory, data, persistence, and storage=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/externalmodels,1,1,3665,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/helpers,0,1,4406,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/hooks,0,1,1152,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/infrastructure,0,1,3765,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/integrations,0,2,26535,"agents, orchestration, routing, and bridges=1; core, domain, and subsystem implementation=1",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/kai,0,2,4212,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/logging,1,1,946,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/mcp,1,1,1854,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/navigation,1,1,412,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/oracle,0,3,6690,"core, domain, and subsystem implementation=2; memory, data, persistence, and storage=1",3,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools,11,21,177258,"core, domain, and subsystem implementation=18; application UI and interaction surfaces=2; dependency injection and component wiring=1",19,0,2
+app/src/main/java/dev/aurakai/auraframefx/rootstorage,1,1,2113,"memory, data, persistence, and storage=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/securecomm,1,3,7854,"dependency injection and component wiring=1; documentation, architecture, policy, and recovery records=1; core, domain, and subsystem implementation=1",2,1,0
+app/src/main/java/dev/aurakai/auraframefx/security,4,4,5023,"security, identity, authorization, and integrity=4",4,0,0
+app/src/main/java/dev/aurakai/auraframefx/services,2,2,1356,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/sovereignty,1,1,282,dependency injection and component wiring=1,1,0,0
+app/src/main/java/dev/aurakai/auraframefx/terminal,2,2,3355,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui,0,114,458722,"application UI and interaction surfaces=105; agents, orchestration, routing, and bridges=3; application UI, resources, and visual assets=3; memory, data, persistence, and storage=1; dependency injection and component wiring=1; tests, benchmarks, and verification fixtures=1",5,1,108
+app/src/test/java/dev/aurakai/auraframefx/agents,0,1,11901,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ai,2,15,435301,"tests, benchmarks, and verification fixtures=15",0,15,0
+app/src/test/java/dev/aurakai/auraframefx/app,0,1,33305,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/auth,1,1,12515,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/core,0,5,48136,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/test/java/dev/aurakai/auraframefx/di,4,4,70029,"tests, benchmarks, and verification fixtures=4",0,4,0
+app/src/test/java/dev/aurakai/auraframefx/domains,0,8,58991,"tests, benchmarks, and verification fixtures=8",0,8,0
+app/src/test/java/dev/aurakai/auraframefx/externalmodels,1,1,9584,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ipc,1,1,64095,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/logging,1,1,33639,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/model,2,2,12385,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/navigation,1,1,18092,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/network,1,1,27650,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracle,0,3,20553,"tests, benchmarks, and verification fixtures=3",0,3,0
+app/src/test/java/dev/aurakai/auraframefx/oracledrive,0,2,50196,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/security,4,4,49651,"tests, benchmarks, and verification fixtures=4",0,4,0
+app/src/test/java/dev/aurakai/auraframefx/services,2,2,32891,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/system,0,1,282,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/theme,1,1,26058,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui,1,13,170512,"tests, benchmarks, and verification fixtures=13",0,13,0
+app/src/test/java/dev/aurakai/auraframefx/utils,1,1,28620,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/viewmodel,1,1,18630,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/xposed,1,1,14099,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/api,0,1,8632,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/core,2,2,22014,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/kotlin/dev/aurakai/auraframefx/model,1,1,7610,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/oracle,0,1,4376,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/services,1,1,15861,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/ui,0,3,17279,"tests, benchmarks, and verification fixtures=3",0,3,0
+aura/reactivedesign/auraslab/libs/Libs/maven/your/custom,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/auraslab/src/main/java/dev/aurakai,0,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/chromacore/libs/Libs/maven/your/custom,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/chromacore/src/main/kotlin/dev/aurakai,0,3,22423,"core, domain, and subsystem implementation=3",3,0,0
+aura/reactivedesign/collabcanvas/libs/Libs/maven/your/custom,0,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/di,1,1,769,dependency injection and component wiring=1,1,0,0
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/model,1,1,4750,"core, domain, and subsystem implementation=1",1,0,0
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/ui,3,8,55236,application UI and interaction surfaces=8,0,0,8
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/util,1,1,509,"core, domain, and subsystem implementation=1",1,0,0
+aura/reactivedesign/collabcanvas/src/test/kotlin/collabcanvas/model,2,2,5068,"tests, benchmarks, and verification fixtures=2",0,2,0
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+benchmark/src/test/kotlin/dev/aurakai/auraframefx/benchmark,1,1,10254,"tests, benchmarks, and verification fixtures=1",0,1,0
+build-logic/src/test/kotlin/dev/genesis/android/test,3,3,6041,"tests, benchmarks, and verification fixtures=3",0,3,0
+core-module/src/main/aidl/dev/aurakai/auraframefx/security,1,1,227,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/java/dev/aurakai/auraframefx/core,1,1,2326,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/api,0,1,1620,"memory, data, persistence, and storage=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core,0,151,412536,"core, domain, and subsystem implementation=46; agents, orchestration, routing, and bridges=25; language, symbolic systems, and parsing=24; security, identity, authorization, and integrity=18; memory, data, persistence, and storage=17; application UI and interaction surfaces=14; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; tests, benchmarks, and verification fixtures=1",133,1,17
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains,0,17,25930,"core, domain, and subsystem implementation=12; agents, orchestration, routing, and bridges=5",17,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core,0,73,163908,"core, domain, and subsystem implementation=23; language, symbolic systems, and parsing=16; memory, data, persistence, and storage=12; application UI and interaction surfaces=6; agents, orchestration, routing, and bridges=5; tests, benchmarks, and verification fixtures=4; other / platform-specific / unclassified (retained)=3; dependency injection and component wiring=3; security, identity, authorization, and integrity=1",60,4,9
+domains/src/main/java/dev/aurakai/auraframefx/domains,0,485,2534050,"core, domain, and subsystem implementation=176; application UI and interaction surfaces=125; agents, orchestration, routing, and bridges=103; memory, data, persistence, and storage=45; security, identity, authorization, and integrity=35; dependency injection and component wiring=1",360,0,125
+domains/src/test/java/dev/aurakai/auraframefx/domains,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/datavein/libs/Libs/maven/your/custom,0,3,81376,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/main/kotlin/dev/aurakai,0,3,21542,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/test/kotlin/dev/aurakai,0,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai,0,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx,0,6,13154,"memory, data, persistence, and storage=6",6,0,0
+genesis/src/androidTest/java/dev/aurakai/genesis/security,1,1,1616,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/src/main/java/dev/aurakai/genesis/security,1,1,3140,"security, identity, authorization, and integrity=1",1,0,0
+genesis/src/main/java/dev/aurakai/genesis/storage,1,1,1778,"memory, data, persistence, and storage=1",1,0,0
+kai/sentinelsfortress/security/src/androidTest/java/dev/aurakai,0,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+LegalPilot/src/main/java/dev/aurakai/legalpilot/backend,1,1,963,"memory, data, persistence, and storage=1",1,0,0
+LegalPilot/src/main/java/dev/aurakai/legalpilot/core,3,3,6784,other / platform-specific / unclassified (retained)=3,0,0,3
+LegalPilot/src/main/java/dev/aurakai/legalpilot/sniffer,1,1,1116,other / platform-specific / unclassified (retained)=1,0,0,1
+LegalPilot/src/main/java/dev/aurakai/legalpilot/ui,0,2,3927,application UI and interaction surfaces=2,0,0,2
+trinity/aura/src/main/java/dev/aurakai/auraframefx,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin/dev/aurakai/auraframefx/agents,0,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai/auraframefx,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev/aurakai/auraframefx,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/java/dev/aurakai/auraframefx/core/crypto,1,1,1819,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/androidTest/kotlin/dev/aurakai/auraframefx/gradle/settings,1,1,4400,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/main/java/dev/aurakai/auraframefx/ai/agents,2,3,10565,"agents, orchestration, routing, and bridges=3",3,0,0
+app/src/main/java/dev/aurakai/auraframefx/ai/kai,0,1,1882,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ai/pipeline,2,2,10745,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/ai/swarm,1,1,3120,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/aura/hook,1,1,3091,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/domains/genesis,0,1,624,"memory, data, persistence, and storage=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/helpers/adapters,1,1,4406,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/hooks/system,1,1,1152,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/infrastructure/core,1,1,3765,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/integrations/grok,2,2,26535,"agents, orchestration, routing, and bridges=1; core, domain, and subsystem implementation=1",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/kai/hook,2,2,4212,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/oracle/drive,0,3,6690,"core, domain, and subsystem implementation=2; memory, data, persistence, and storage=1",3,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/backdrop,3,3,2309,"core, domain, and subsystem implementation=3",3,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/bootloader,2,2,18917,"core, domain, and subsystem implementation=2",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/checkpoint,1,1,18418,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/di,1,1,5390,dependency injection and component wiring=1,1,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/retention,1,1,20339,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/romtools/ui,2,2,26844,application UI and interaction surfaces=2,0,0,2
+app/src/main/java/dev/aurakai/auraframefx/securecomm/di,1,1,1225,dependency injection and component wiring=1,1,0,0
+app/src/main/java/dev/aurakai/auraframefx/securecomm/protocol,1,1,6440,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/agents,0,1,3936,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/animations,1,1,2514,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/assets,3,3,4125,"application UI, resources, and visual assets=3",0,0,3
+app/src/main/java/dev/aurakai/auraframefx/ui/aura,1,1,10017,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/background,2,2,30375,application UI and interaction surfaces=2,0,0,2
+app/src/main/java/dev/aurakai/auraframefx/ui/components,14,20,95134,application UI and interaction surfaces=20,0,0,20
+app/src/main/java/dev/aurakai/auraframefx/ui/dashboard,3,3,11882,application UI and interaction surfaces=3,0,0,3
+app/src/main/java/dev/aurakai/auraframefx/ui/engine,1,1,2423,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/global,3,3,10066,application UI and interaction surfaces=3,0,0,3
+app/src/main/java/dev/aurakai/auraframefx/ui/grokipedia,1,1,3361,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/mediation,1,1,3655,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/navigation,4,4,8401,application UI and interaction surfaces=4,0,0,4
+app/src/main/java/dev/aurakai/auraframefx/ui/rendering,1,1,3753,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/screens,6,18,122141,"application UI and interaction surfaces=17; memory, data, persistence, and storage=1",1,0,17
+app/src/main/java/dev/aurakai/auraframefx/ui/settings,1,1,5071,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/sidebar,1,1,15668,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/system,1,1,4714,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/theme,23,40,76327,application UI and interaction surfaces=39; dependency injection and component wiring=1,1,0,39
+app/src/main/java/dev/aurakai/auraframefx/ui/viewmodel,3,3,8923,"application UI and interaction surfaces=2; tests, benchmarks, and verification fixtures=1",0,1,2
+app/src/main/java/dev/aurakai/auraframefx/ui/visuals,8,8,36236,application UI and interaction surfaces=8,0,0,8
+app/src/test/java/dev/aurakai/auraframefx/agents/coordination,1,1,11901,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ai/agents,5,5,135527,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/test/java/dev/aurakai/auraframefx/ai/clients,1,1,63502,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ai/pipeline,2,2,34879,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/ai/services,5,5,105151,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/test/java/dev/aurakai/auraframefx/app/viewmodel,1,1,33305,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/core/soulscript,5,5,48136,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/test/java/dev/aurakai/auraframefx/domains/cascade,1,1,8508,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis,0,3,16145,"tests, benchmarks, and verification fixtures=3",0,3,0
+app/src/test/java/dev/aurakai/auraframefx/domains/ldo,0,2,17656,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/domains/nexus,0,2,16682,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive,0,3,20553,"tests, benchmarks, and verification fixtures=3",0,3,0
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis,0,2,50196,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/system/utils,1,1,282,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/animations,1,1,35422,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/arena,1,1,1112,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/components,1,2,46466,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/ui/mediation,1,1,9506,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/screens,1,1,3305,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/specialization,1,1,1045,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/theme,5,5,67305,"tests, benchmarks, and verification fixtures=5",0,5,0
+app/src/test/kotlin/dev/aurakai/auraframefx/api/client,0,1,8632,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/oracle/drive,0,1,4376,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/ui/settings,2,2,7923,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/kotlin/dev/aurakai/auraframefx/ui/theme,1,1,9356,"tests, benchmarks, and verification fixtures=1",0,1,0
+aura/reactivedesign/auraslab/libs/Libs/maven/your/custom/group,3,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/auraslab/src/main/java/dev/aurakai/auraframefx,0,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/chromacore/libs/Libs/maven/your/custom/group,3,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/chromacore/src/main/kotlin/dev/aurakai/colorblendr,3,3,22423,"core, domain, and subsystem implementation=3",3,0,0
+aura/reactivedesign/collabcanvas/libs/Libs/maven/your/custom/group,3,3,81376,"schemas, manifests, interfaces, configuration, and data=2; vendored binaries and packaged artifacts=1",0,2,1
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/ui/animation,2,2,1332,application UI and interaction surfaces=2,0,0,2
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/ui/preview,1,1,728,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/collabcanvas/src/main/kotlin/collabcanvas/ui/theme,2,2,5378,application UI and interaction surfaces=2,0,0,2
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai/auraframefx,0,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/api/client,0,1,1620,"memory, data, persistence, and storage=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/agents,0,4,5085,"agents, orchestration, routing, and bridges=4",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ai,13,15,53771,"core, domain, and subsystem implementation=10; agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=2",15,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/alchemy,2,2,2747,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/aura,0,3,2954,"core, domain, and subsystem implementation=3",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/consciousness,0,4,4366,"memory, data, persistence, and storage=3; core, domain, and subsystem implementation=1",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/core,3,3,33690,other / platform-specific / unclassified (retained)=3,0,0,3
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/crypto,2,2,5502,"security, identity, authorization, and integrity=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/database,0,11,13144,"memory, data, persistence, and storage=11",11,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/di,1,3,1959,dependency injection and component wiring=3,3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/domain,0,1,1464,"agents, orchestration, routing, and bridges=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/fusion,1,1,1031,"agents, orchestration, routing, and bridges=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/hook,2,2,1447,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/identity,3,3,11693,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/intelligence,4,4,8835,"agents, orchestration, routing, and bridges=3; core, domain, and subsystem implementation=1",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/kai,0,5,12008,"core, domain, and subsystem implementation=4; security, identity, authorization, and integrity=1",5,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ldo,0,5,18731,"core, domain, and subsystem implementation=5",5,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/logging,6,6,9138,"core, domain, and subsystem implementation=6",6,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/messaging,2,2,1308,"agents, orchestration, routing, and bridges=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/model,1,1,2255,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/models,3,3,1368,"security, identity, authorization, and integrity=3",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/orchestration,9,9,19226,"agents, orchestration, routing, and bridges=9",9,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/pipeline,1,1,2941,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/regencore,2,2,18231,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/romtools,0,1,1071,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/security,12,12,47782,"security, identity, authorization, and integrity=12",12,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript,22,24,93104,"language, symbolic systems, and parsing=24",24,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/storage,1,1,1332,"memory, data, persistence, and storage=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/system,2,2,2766,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui,0,16,27719,"application UI and interaction surfaces=14; agents, orchestration, routing, and bridges=1; tests, benchmarks, and verification fixtures=1",1,1,14
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/util,1,3,5868,"core, domain, and subsystem implementation=3",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis,0,17,25930,"core, domain, and subsystem implementation=12; agents, orchestration, routing, and bridges=5",17,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ai,0,2,5627,"core, domain, and subsystem implementation=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/binder,5,5,8728,"core, domain, and subsystem implementation=5",5,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/concurrent,1,1,2468,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/core,3,3,33690,other / platform-specific / unclassified (retained)=3,0,0,3
+core/src/main/kotlin/dev/aurakai/auraframefx/core/database,1,5,2913,"memory, data, persistence, and storage=5",5,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/di,2,3,2168,dependency injection and component wiring=3,3,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/domain,0,1,1326,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/embodiment,3,3,5686,"core, domain, and subsystem implementation=3",3,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/identity,2,2,166,"agents, orchestration, routing, and bridges=1; core, domain, and subsystem implementation=1",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/lifecycle,1,1,1000,"agents, orchestration, routing, and bridges=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/messaging,1,1,84,"agents, orchestration, routing, and bridges=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/model,1,1,80,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/orchestration,1,1,88,"agents, orchestration, routing, and bridges=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/persistence,2,2,2366,"memory, data, persistence, and storage=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/regen,6,6,15643,"core, domain, and subsystem implementation=4; tests, benchmarks, and verification fixtures=2",4,2,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/regencore,1,1,24129,"language, symbolic systems, and parsing=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/roster,1,1,2094,"agents, orchestration, routing, and bridges=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/security,1,1,411,"security, identity, authorization, and integrity=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript,13,15,21750,"language, symbolic systems, and parsing=15",15,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/storage,4,4,6526,"memory, data, persistence, and storage=4",4,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/swarm,2,2,3697,"core, domain, and subsystem implementation=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/system,1,1,477,"memory, data, persistence, and storage=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/testing,1,1,1701,"tests, benchmarks, and verification fixtures=1",0,1,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/tether,1,1,761,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui,0,7,18692,"application UI and interaction surfaces=6; tests, benchmarks, and verification fixtures=1",0,1,6
+core/src/main/kotlin/dev/aurakai/auraframefx/core/util,1,1,25,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/veto,1,1,1612,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura,25,217,1509846,"application UI and interaction surfaces=115; core, domain, and subsystem implementation=81; agents, orchestration, routing, and bridges=17; memory, data, persistence, and storage=4",102,0,115
+domains/src/main/java/dev/aurakai/auraframefx/domains/backend,3,3,3340,"core, domain, and subsystem implementation=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade,7,85,315590,"agents, orchestration, routing, and bridges=72; memory, data, persistence, and storage=13",85,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis,6,72,271493,"core, domain, and subsystem implementation=38; memory, data, persistence, and storage=23; agents, orchestration, routing, and bridges=9; application UI and interaction surfaces=2",70,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/ignition,2,2,4366,"core, domain, and subsystem implementation=1; agents, orchestration, routing, and bridges=1",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai,21,77,310335,"security, identity, authorization, and integrity=35; core, domain, and subsystem implementation=34; application UI and interaction surfaces=5; agents, orchestration, routing, and bridges=2; memory, data, persistence, and storage=1",72,0,5
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldo,0,5,19493,"core, domain, and subsystem implementation=3; memory, data, persistence, and storage=1; application UI and interaction surfaces=1",4,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldoarchitecture,0,1,7520,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus,0,22,88858,"core, domain, and subsystem implementation=16; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=2; dependency injection and component wiring=1; application UI and interaction surfaces=1",21,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/oracledrive,0,1,3209,"memory, data, persistence, and storage=1",1,0,0
+domains/src/test/java/dev/aurakai/auraframefx/domains/aura,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/datavein/libs/Libs/maven/your/custom/group,3,3,81376,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/main/kotlin/dev/aurakai/auraframefx,0,3,21542,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/test/kotlin/dev/aurakai/auraframefx,0,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai/auraframefx,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai/auraframefx,0,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/genesis,0,5,10981,"memory, data, persistence, and storage=5",5,0,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/oracledrive,0,1,2173,"memory, data, persistence, and storage=1",1,0,0
+kai/sentinelsfortress/security/src/androidTest/java/dev/aurakai/auraframefx,0,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+LegalPilot/src/main/java/dev/aurakai/legalpilot/ui/components,1,1,3530,application UI and interaction surfaces=1,0,0,1
+LegalPilot/src/main/java/dev/aurakai/legalpilot/ui/theme,1,1,397,application UI and interaction surfaces=1,0,0,1
+trinity/aura/src/main/java/dev/aurakai/auraframefx/trinity,0,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/chaos/src/main/kotlin/dev/aurakai/auraframefx/agents/chaos,3,3,11707,"agents, orchestration, routing, and bridges=3",3,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai/auraframefx/agents,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev/aurakai/auraframefx/agents,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/main/java/dev/aurakai/auraframefx/ai/agents/judgment,1,1,5289,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ai/kai/chaos,1,1,1882,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive,0,1,624,"memory, data, persistence, and storage=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/oracle/drive/service,2,2,6227,"core, domain, and subsystem implementation=1; memory, data, persistence, and storage=1",2,0,0
+app/src/main/java/dev/aurakai/auraframefx/oracle/drive/utils,1,1,463,"core, domain, and subsystem implementation=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/agents/judgment,1,1,3936,"agents, orchestration, routing, and bridges=1",1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/components/backgrounds,1,1,619,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/components/effects,1,1,723,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/components/graph,1,1,11569,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/components/immersive,1,1,18621,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/components/overlay,1,1,1888,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/components/text,1,1,816,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/screens/hubs,12,12,82699,"application UI and interaction surfaces=11; memory, data, persistence, and storage=1",1,0,11
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/di,1,1,440,dependency injection and component wiring=1,1,0,0
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/manager,2,2,358,application UI and interaction surfaces=2,0,0,2
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/model,4,4,1458,application UI and interaction surfaces=4,0,0,4
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/picker,3,3,14466,application UI and interaction surfaces=3,0,0,3
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/preview,5,5,15126,application UI and interaction surfaces=5,0,0,5
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/service,1,1,1519,application UI and interaction surfaces=1,0,0,1
+app/src/main/java/dev/aurakai/auraframefx/ui/theme/utils,1,1,3849,application UI and interaction surfaces=1,0,0,1
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis/ai,0,1,1615,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis/core,0,1,13334,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis/models,1,1,1196,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/ldo/db,1,1,9888,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/ldo/repository,1,1,7768,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/nexus/screens,1,2,16682,"tests, benchmarks, and verification fixtures=2",0,2,0
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/service,1,1,4628,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/ui,1,1,6182,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracle/drive/utils,1,1,9743,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai,0,1,34087,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/cloud,1,1,16109,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/ui/components/graph,1,1,38231,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/api/client/models,0,1,8632,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/oracle/drive/core,1,1,4376,"tests, benchmarks, and verification fixtures=1",0,1,0
+aura/reactivedesign/auraslab/src/main/java/dev/aurakai/auraframefx/sandbox,0,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai/auraframefx/aura,1,3,41229,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/api/client/models,0,1,1620,"memory, data, persistence, and storage=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/agents/growthmetrics,0,4,5085,"agents, orchestration, routing, and bridges=4",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ai/collective,1,1,2367,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ai/config,1,1,2588,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/aura/models,3,3,2954,"core, domain, and subsystem implementation=3",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/consciousness/db,4,4,4366,"memory, data, persistence, and storage=3; core, domain, and subsystem implementation=1",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/database/dao,2,2,2675,"memory, data, persistence, and storage=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/database/entity,2,2,1139,"memory, data, persistence, and storage=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/database/ldo,7,7,9330,"memory, data, persistence, and storage=7",7,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/di/qualifiers,2,2,875,dependency injection and component wiring=2,2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/domain/model,1,1,1464,"agents, orchestration, routing, and bridges=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/kai/security,1,1,7094,"security, identity, authorization, and integrity=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/kai/sentinel,4,4,4914,"core, domain, and subsystem implementation=4",4,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ldo/model,5,5,18731,"core, domain, and subsystem implementation=5",5,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/romtools/bootloader,1,1,1071,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/bridge,2,2,3215,"language, symbolic systems, and parsing=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/components,3,4,7409,application UI and interaction surfaces=4,0,0,4
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/dashboard,1,1,17,application UI and interaction surfaces=1,0,0,1
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/global,1,1,17,application UI and interaction surfaces=1,0,0,1
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/overlays,1,1,2199,application UI and interaction surfaces=1,0,0,1
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/theme,7,8,18060,"application UI and interaction surfaces=7; agents, orchestration, routing, and bridges=1",1,0,7
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/viewmodel,1,1,17,"tests, benchmarks, and verification fixtures=1",0,1,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/util/adapters,2,2,5203,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/ai,0,1,1578,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/core,0,1,2273,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/models,14,15,22079,"core, domain, and subsystem implementation=10; agents, orchestration, routing, and bridges=5",15,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ai/guardrails,1,1,2698,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ai/voice,1,1,2929,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/database/dao,2,2,1130,"memory, data, persistence, and storage=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/database/entity,2,2,679,"memory, data, persistence, and storage=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/di/qualifiers,1,1,88,dependency injection and component wiring=1,1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/domain/engine,1,1,1326,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/soulscript/bridge,2,2,184,"language, symbolic systems, and parsing=2",2,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/components,2,3,12636,application UI and interaction surfaces=3,0,0,3
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/dashboard,1,1,3375,application UI and interaction surfaces=1,0,0,1
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/global,1,1,896,application UI and interaction surfaces=1,0,0,1
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/theme,1,1,257,application UI and interaction surfaces=1,0,0,1
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/viewmodel,1,1,1528,"tests, benchmarks, and verification fixtures=1",0,1,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/bridge,1,1,697,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore,0,14,64763,"core, domain, and subsystem implementation=11; agents, orchestration, routing, and bridges=1; memory, data, persistence, and storage=1; application UI and interaction surfaces=1",13,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge,2,27,418540,"core, domain, and subsystem implementation=27",27,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/config,2,2,29223,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core,2,3,34845,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/lab,1,1,14665,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/models,14,14,11774,"core, domain, and subsystem implementation=11; application UI and interaction surfaces=3",11,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/repository,2,2,5599,"memory, data, persistence, and storage=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/resources,1,1,336,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/screens,4,4,29493,"application UI and interaction surfaces=3; agents, orchestration, routing, and bridges=1",1,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/services,2,2,6404,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/spelhooks,0,1,4889,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui,15,120,786427,"application UI and interaction surfaces=108; agents, orchestration, routing, and bridges=11; memory, data, persistence, and storage=1",12,0,108
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai,0,2,2701,"agents, orchestration, routing, and bridges=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/core,1,1,14580,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/models,7,7,3653,"agents, orchestration, routing, and bridges=6; memory, data, persistence, and storage=1",7,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/network,0,16,52437,"agents, orchestration, routing, and bridges=16",16,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/storage,2,2,12461,"memory, data, persistence, and storage=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils,21,50,218087,"agents, orchestration, routing, and bridges=41; memory, data, persistence, and storage=9",50,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/ai,0,2,15165,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/config,2,2,2722,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core,15,16,118610,"core, domain, and subsystem implementation=9; agents, orchestration, routing, and bridges=7",16,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/fusion,1,1,7737,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/grokipedia,4,4,5108,"core, domain, and subsystem implementation=3; memory, data, persistence, and storage=1",4,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/models,5,6,3959,"core, domain, and subsystem implementation=5; memory, data, persistence, and storage=1",6,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/network,7,14,16238,"core, domain, and subsystem implementation=11; application UI and interaction surfaces=2; agents, orchestration, routing, and bridges=1",12,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive,0,18,75486,"memory, data, persistence, and storage=18",18,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/repositories,2,2,8603,"memory, data, persistence, and storage=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/services,1,1,3233,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/analysis,1,1,2004,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/hooks,1,1,2539,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/lsposed,1,1,5384,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/models,2,2,1212,"security, identity, authorization, and integrity=1; core, domain, and subsystem implementation=1",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/romtools,1,1,228,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security,21,33,106883,"security, identity, authorization, and integrity=33",33,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/sentinel,4,4,52709,"core, domain, and subsystem implementation=4",4,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/services,3,3,2588,"core, domain, and subsystem implementation=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/sovereignty,2,2,2679,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/system,2,2,33869,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/viewmodels,6,6,27263,"application UI and interaction surfaces=5; security, identity, authorization, and integrity=1",1,0,5
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldo/model,2,2,13402,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldo/repository,1,1,1090,"memory, data, persistence, and storage=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldo/swarm,1,1,1611,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldo/viewmodel,1,1,3390,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/ldoarchitecture/screens,1,1,7520,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/arena,1,1,1478,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/billing,6,6,51102,"core, domain, and subsystem implementation=6",6,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/config,1,1,215,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/dcos,1,1,1002,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/di,1,1,575,dependency injection and component wiring=1,1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/helpdesk,0,3,1840,"core, domain, and subsystem implementation=2; memory, data, persistence, and storage=1",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/models,4,5,17763,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=2",5,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/preferences,2,2,3091,"memory, data, persistence, and storage=1; core, domain, and subsystem implementation=1",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/resources,1,1,492,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/screens,1,1,11300,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/oracledrive/core,1,1,3209,"memory, data, persistence, and storage=1",1,0,0
+domains/src/test/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge,0,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/datavein/src/main/kotlin/dev/aurakai/auraframefx/datavein,0,3,21542,"memory, data, persistence, and storage=3",3,0,0
+genesis/oracledrive/datavein/src/test/kotlin/dev/aurakai/auraframefx/oracledrive,2,3,49508,"tests, benchmarks, and verification fixtures=3",0,3,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai/auraframefx/romtools,0,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai/auraframefx/romtools,4,7,26966,"tests, benchmarks, and verification fixtures=7",0,7,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/genesis/oracledrive,0,5,10981,"memory, data, persistence, and storage=5",5,0,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/oracledrive/genesis,0,1,2173,"memory, data, persistence, and storage=1",1,0,0
+kai/sentinelsfortress/security/src/androidTest/java/dev/aurakai/auraframefx/securecomm,1,1,484,"tests, benchmarks, and verification fixtures=1",0,1,0
+trinity/aura/src/main/java/dev/aurakai/auraframefx/trinity/aura,4,4,46466,"core, domain, and subsystem implementation=3; agents, orchestration, routing, and bridges=1",4,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents/growthmetrics,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics,0,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai/auraframefx/agents/symbiosis,0,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev/aurakai/auraframefx/agents/symbiosis,0,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/pandora,1,1,624,"memory, data, persistence, and storage=1",1,0,0
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis/ai/clients,1,1,1615,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/genesis/core/memory,1,1,13334,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/domains/nexus/screens/ldo,1,1,7771,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/java/dev/aurakai/auraframefx/oracledrive/genesis/ai/clients,1,1,34087,"tests, benchmarks, and verification fixtures=1",0,1,0
+app/src/test/kotlin/dev/aurakai/auraframefx/api/client/models/model,1,1,8632,"tests, benchmarks, and verification fixtures=1",0,1,0
+aura/reactivedesign/auraslab/src/main/java/dev/aurakai/auraframefx/sandbox/ui,1,1,7420,application UI and interaction surfaces=1,0,0,1
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai/auraframefx/aura/reactivedesign,0,2,41155,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/api/client/models/data,0,1,1620,"memory, data, persistence, and storage=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/agents/growthmetrics/reward,3,3,3334,"agents, orchestration, routing, and bridges=3",3,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/agents/growthmetrics/thermalreward,1,1,1751,"agents, orchestration, routing, and bridges=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/components/graph,1,1,17,application UI and interaction surfaces=1,0,0,1
+core-module/src/main/kotlin/dev/aurakai/auraframefx/core/ui/theme/model,1,1,1049,application UI and interaction surfaces=1,0,0,1
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/ai/clients,1,1,1578,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/core/generator,1,1,2273,"core, domain, and subsystem implementation=1",1,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/domains/genesis/models/provenance,1,1,693,"core, domain, and subsystem implementation=1",1,0,0
+core/src/main/kotlin/dev/aurakai/auraframefx/core/ui/components/graph,1,1,11574,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/engine,4,5,14675,"core, domain, and subsystem implementation=4; agents, orchestration, routing, and bridges=1",5,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/iconify,0,7,44561,"core, domain, and subsystem implementation=7",7,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/ui,2,2,5527,"memory, data, persistence, and storage=1; application UI and interaction surfaces=1",1,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/accessibility,2,2,30820,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/components,6,6,89456,"core, domain, and subsystem implementation=6",6,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines,6,6,122639,"core, domain, and subsystem implementation=6",6,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/panels,11,11,131887,"core, domain, and subsystem implementation=11",11,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/core/transmutation,1,1,1099,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/spelhooks/sprites,1,1,4889,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/agents,2,2,28505,"agents, orchestration, routing, and bridges=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components,42,62,401082,"application UI and interaction surfaces=58; agents, orchestration, routing, and bridges=4",4,0,58
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/conference,2,2,9972,"agents, orchestration, routing, and bridges=1; application UI and interaction surfaces=1",1,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/effects,4,4,23437,application UI and interaction surfaces=4,0,0,4
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/gates,3,3,4619,application UI and interaction surfaces=3,0,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/identity,1,1,23517,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/nexus,1,1,1379,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/onboarding,1,1,4531,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/overlays,7,7,51795,"application UI and interaction surfaces=5; agents, orchestration, routing, and bridges=2",2,0,5
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/recovery,7,7,41602,application UI and interaction surfaces=7,0,0,7
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/screens,5,11,141465,"application UI and interaction surfaces=10; memory, data, persistence, and storage=1",1,0,10
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/theme,1,1,2270,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/toolkit,1,1,18580,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/viewmodels,2,2,5806,application UI and interaction surfaces=2,0,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/ai/base,2,2,2701,"agents, orchestration, routing, and bridges=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/network/apis,4,4,25960,"agents, orchestration, routing, and bridges=4",4,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/network/infrastructure,12,12,26477,"agents, orchestration, routing, and bridges=12",12,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade,5,16,125852,"agents, orchestration, routing, and bridges=12; memory, data, persistence, and storage=4",16,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/context,1,1,9700,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/logging,1,1,3119,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/memory,2,5,1658,"memory, data, persistence, and storage=5",5,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/overlay,1,1,3769,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/pipeline,5,5,24911,"agents, orchestration, routing, and bridges=5",5,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/ai/clients,2,2,15165,"core, domain, and subsystem implementation=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/core/messaging,1,1,869,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/models/provenance,1,1,103,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/network/api,4,4,2314,"core, domain, and subsystem implementation=2; agents, orchestration, routing, and bridges=1; application UI and interaction surfaces=1",3,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/network/model,3,3,1672,"core, domain, and subsystem implementation=2; application UI and interaction surfaces=1",2,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/ai,4,7,21225,"memory, data, persistence, and storage=7",7,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/api,1,1,1210,"memory, data, persistence, and storage=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/cloud,2,2,4434,"memory, data, persistence, and storage=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/pandora,1,4,28558,"memory, data, persistence, and storage=4",4,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/service,3,3,10956,"memory, data, persistence, and storage=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/ui,1,1,9103,"memory, data, persistence, and storage=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/alerts,5,5,8136,"security, identity, authorization, and integrity=5",5,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/auth,2,2,10470,"security, identity, authorization, and integrity=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/models,1,1,875,"security, identity, authorization, and integrity=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/provenance,3,3,12523,"security, identity, authorization, and integrity=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/kai/security/veto,1,1,5647,"security, identity, authorization, and integrity=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/helpdesk/data,3,3,1840,"core, domain, and subsystem implementation=2; memory, data, persistence, and storage=1",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/nexus/models/core,1,1,1082,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/test/java/dev/aurakai/auraframefx/domains/aura/chronokineticforge/engines,1,1,21378,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/datavein/src/main/kotlin/dev/aurakai/auraframefx/datavein/model,1,1,4055,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/datavein/src/main/kotlin/dev/aurakai/auraframefx/datavein/ui,2,2,17487,"memory, data, persistence, and storage=2",2,0,0
+genesis/oracledrive/datavein/src/test/kotlin/dev/aurakai/auraframefx/oracledrive/ui,1,1,13938,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/androidTest/kotlin/dev/aurakai/auraframefx/romtools/ui,1,1,22993,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai/auraframefx/romtools/bootloader,1,1,604,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai/auraframefx/romtools/retention,1,1,2574,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/rootmanagement/src/test/kotlin/dev/aurakai/auraframefx/romtools/ui,1,1,4104,"tests, benchmarks, and verification fixtures=1",0,1,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/genesis/oracledrive/core,1,1,1895,"memory, data, persistence, and storage=1",1,0,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/genesis/oracledrive/retrieval,4,4,9086,"memory, data, persistence, and storage=4",4,0,0
+genesis/oracledrive/src/main/kotlin/dev/aurakai/auraframefx/oracledrive/genesis/cloud,1,1,2173,"memory, data, persistence, and storage=1",1,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents/growthmetrics/identity,0,5,6579,"dependency injection and component wiring=2; memory, data, persistence, and storage=2; agents, orchestration, routing, and bridges=1",5,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/metareflection,1,7,11311,"agents, orchestration, routing, and bridges=3; memory, data, persistence, and storage=3; dependency injection and component wiring=1",7,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory,0,7,15001,"memory, data, persistence, and storage=6; dependency injection and component wiring=1",7,0,0
+agents/symbiosis/coderabbit/src/main/kotlin/dev/aurakai/auraframefx/agents/symbiosis/coderabbit,4,4,9780,"agents, orchestration, routing, and bridges=4",4,0,0
+agents/symbiosis/coderabbit/src/test/kotlin/dev/aurakai/auraframefx/agents/symbiosis/coderabbit,1,1,9758,"tests, benchmarks, and verification fixtures=1",0,1,0
+aura/reactivedesign/customization/src/main/kotlin/dev/aurakai/auraframefx/aura/reactivedesign/customization,2,2,41155,"core, domain, and subsystem implementation=2",2,0,0
+core-module/src/main/kotlin/dev/aurakai/auraframefx/api/client/models/data/room,1,1,1620,"memory, data, persistence, and storage=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/engine/hooks,1,1,4373,"core, domain, and subsystem implementation=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/chromacore/iconify/iconify,7,7,44561,"core, domain, and subsystem implementation=7",7,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/background,1,1,2342,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/backgrounds,3,3,16903,application UI and interaction surfaces=3,0,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/common,1,1,3748,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/effects,3,3,15501,application UI and interaction surfaces=3,0,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/graph,2,2,19157,application UI and interaction surfaces=2,0,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/hologram,2,2,26024,application UI and interaction surfaces=2,0,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/intro,1,1,4638,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/overlay,3,3,34595,application UI and interaction surfaces=3,0,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/reactor,1,1,5829,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/text,1,1,5163,application UI and interaction surfaces=1,0,0,1
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/components/unified,2,2,20698,application UI and interaction surfaces=2,0,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/screens/aura,3,3,49536,application UI and interaction surfaces=3,0,0,3
+domains/src/main/java/dev/aurakai/auraframefx/domains/aura/ui/screens/manual,3,3,24884,"application UI and interaction surfaces=2; memory, data, persistence, and storage=1",1,0,2
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade/context,1,1,1070,"agents, orchestration, routing, and bridges=1",1,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade/memory,2,2,1917,"memory, data, persistence, and storage=2",2,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/cascade/trinity,8,8,56315,"agents, orchestration, routing, and bridges=7; memory, data, persistence, and storage=1",8,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/cascade/utils/memory/models,3,3,1341,"memory, data, persistence, and storage=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/ai/services,3,3,9619,"memory, data, persistence, and storage=3",3,0,0
+domains/src/main/java/dev/aurakai/auraframefx/domains/genesis/oracledrive/pandora/ui,3,3,26539,"memory, data, persistence, and storage=3",3,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents/growthmetrics/identity/di,2,2,1583,dependency injection and component wiring=2,2,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents/growthmetrics/identity/model,1,1,729,"agents, orchestration, routing, and bridges=1",1,0,0
+agents/growthmetrics/identity/src/main/java/dev/aurakai/auraframefx/agents/growthmetrics/identity/repository,2,2,4267,"memory, data, persistence, and storage=2",2,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/metareflection/di,1,1,657,dependency injection and component wiring=1,1,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/metareflection/model,1,1,814,"agents, orchestration, routing, and bridges=1",1,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/metareflection/repository,3,3,5301,"memory, data, persistence, and storage=3",3,0,0
+agents/growthmetrics/metareflection/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/metareflection/viewmodel,1,1,2665,"agents, orchestration, routing, and bridges=1",1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/data,0,5,9682,"memory, data, persistence, and storage=5",5,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/di,1,1,3031,dependency injection and component wiring=1,1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/domain,0,1,2288,"memory, data, persistence, and storage=1",1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/data/local,2,4,4808,"memory, data, persistence, and storage=4",4,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/data/repository,1,1,4874,"memory, data, persistence, and storage=1",1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/domain/repository,1,1,2288,"memory, data, persistence, and storage=1",1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/data/local/dao,1,1,1737,"memory, data, persistence, and storage=1",1,0,0
+agents/growthmetrics/nexusmemory/src/main/kotlin/dev/aurakai/auraframefx/agents/growthmetrics/nexusmemory/data/local/entity,1,1,1163,"memory, data, persistence, and storage=1",1,0,0

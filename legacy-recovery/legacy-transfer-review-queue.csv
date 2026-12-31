@@ -1,0 +1,9 @@
+﻿priority,legacy_path_groups,possible_final_paths,review_note
+A,core/; core-module/; selected domains/,"kernel-core/.../{engine,domain,epistemic,verification,pipeline}/; shared-core/","Unresolved many-to-many; compare evidence, provenance, state, and execution contracts."
+A,"SoulScript and Unicode/symbol sources/tests across app/, core/, core-module/, domains/",language-core/; kernels/MetaRunisticGlyphography/; tools/mt-reg-validator/,"Do not equate distinct grammars/terms; compare parsers, canonicalization, ownership, conformance."
+A,agents/growthmetrics/; genesis/; cascade/; app/ai_backend/,"kernel-core/.../{brain,engine,router}/; shared-core/; desktop-bridge/","Compare role, lifecycle, persistence, and authority; no one-to-one agent/brain mapping."
+A,app/.../di/; identity/di/; nexusmemory/di/; kai/; domains/.../kai/,"homunculus-boundary/.../{authorization,contracts,privacy,router}/; kernel-core/.../router/","Reconcile scopes, qualifiers, principals, permissions, privacy, and execution admission."
+B,settings.gradle.kts; build-logic/; gradle/; module build files,target settings.gradle.kts; build-logic/; target module build files,Compare build/toolchain/dependency ownership; not source integration.
+B,mcp_bridge/; openrouter-agent/; tools/; app/ai_backend/,desktop-bridge/; tools/; target capability/integration docs,"Match protocol and authority contracts, not bridge labels."
+C,app/src/main/res/; app UI; aura/; trinity/aura/; LegalPilot/,No directly matching Android surface found in target inventory.,Preserve as platform/design lineage; destination unresolved.
+C,legal/; magisk_module/; extendsys[a-f]/; libs/ and opaque binaries,No confirmed direct target location.,Preserve; inspect purpose/license/provenance individually; do not execute opaque artifacts.
